@@ -1,4 +1,4 @@
-// Girl Rules กฎหลัก...ห้ามรักเธอ (EP.1~12 본편 48파트 · 40패턴 · 11조합)
+// Girl Rules กฎหลัก...ห้ามรักเธอ (EP.1~12 본편 48파트 · 40패턴 · 11조합 · 타임스탬프 전수검수 완료)
 window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["girl-rules"] = {
   "id": "girl-rules",
@@ -802,37 +802,6 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR004"
     },
     {
-      "pair": "prim-kornya",
-      "p": "17",
-      "ep": 1,
-      "part": 1,
-      "vid": "2NSh0zYsH_o",
-      "sec": 662,
-      "spk": "꺼야 → 프림",
-      "th": "แล้วถ้าเราจูบกันน่ะ เราจะยังเป็นพี่น้อง เป็นเพื่อนร่วมงานกันได้ใช่ป่ะ",
-      "roman": "lɛ́ɛo thâa rao jùup gan nâ, rao jà yang bpen phîi-nɔ́ɔng, bpen phʉ̂an-rûam-ngaan gan dâi châi bpà",
-      "ko": "그럼 우리 키스해도 계속 언니 동생, 직장 동료로 지낼 수 있는 거 맞죠?",
-      "vocab": [
-        [
-          "จูบกัน",
-          "jùup gan",
-          "키스하다"
-        ],
-        [
-          "เพื่อนร่วมงาน",
-          "phʉ̂an-rûam-ngaan",
-          "직장 동료"
-        ],
-        [
-          "ใช่ป่ะ",
-          "châi bpà",
-          "맞지?(구어)"
-        ]
-      ],
-      "note": "ถ้า(조건) 뒤에 จะยัง + 동사 + ได้ + ใช่ป่ะ(구어 확인 의문문)를 결합함.",
-      "id": "GR005"
-    },
-    {
       "pair": "min-praew",
       "p": "04",
       "ep": 1,
@@ -861,7 +830,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่ต้อง + ห่วง(걱정할 필요 없어) 뒤에 동사(จัดการ) + ได้(가능)를 이어 씀.",
-      "id": "GR006"
+      "id": "GR005"
     },
     {
       "pair": "min-praew",
@@ -887,7 +856,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "เดี๋ยว + 주어 + 동사 + เอง + ก็ได้로 호의를 부드럽게 사양하며 대안을 말함.",
-      "id": "GR007"
+      "id": "GR006"
     },
     {
       "pair": "prim-kornya",
@@ -918,6 +887,37 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ต้อง + แน่ใจ + ก่อนว่า(~라는 걸 먼저 확신해야 한다) 선행 조건 구조를 사용함.",
+      "id": "GR007"
+    },
+    {
+      "pair": "prim-kornya",
+      "p": "17",
+      "ep": 1,
+      "part": 2,
+      "vid": "nMDbjQ1rDf4",
+      "sec": 662,
+      "spk": "꺼야 → 프림",
+      "th": "แล้วถ้าเราจูบกันน่ะ เราจะยังเป็นพี่น้อง เป็นเพื่อนร่วมงานกันได้ใช่ป่ะ",
+      "roman": "lɛ́ɛo thâa rao jùup gan nâ, rao jà yang bpen phîi-nɔ́ɔng, bpen phʉ̂an-rûam-ngaan gan dâi châi bpà",
+      "ko": "그럼 우리 키스해도 계속 언니 동생, 직장 동료로 지낼 수 있는 거 맞죠?",
+      "vocab": [
+        [
+          "จูบกัน",
+          "jùup gan",
+          "키스하다"
+        ],
+        [
+          "เพื่อนร่วมงาน",
+          "phʉ̂an-rûam-ngaan",
+          "직장 동료"
+        ],
+        [
+          "ใช่ป่ะ",
+          "châi bpà",
+          "맞지?(구어)"
+        ]
+      ],
+      "note": "ถ้า(조건) 뒤에 จะยัง + 동사 + ได้ + ใช่ป่ะ(구어 확인 의문문)를 결합함.",
       "id": "GR008"
     },
     {
@@ -1407,7 +1407,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "ep": 2,
       "part": 4,
       "vid": "Ia6mWMPu-SU",
-      "sec": 177,
+      "sec": 167,
       "spk": "민 → 프림",
       "th": "กูให้โควต้ามึงเสียใจแค่คืนเดียวเท่านั้นนะเว้ย แล้วต่อไปเนี้ยมึงจะได้ไม่ต้องมานั่งทรมานตัวเอง",
       "roman": "guu hâi khoo-dtâa mʉng sǐa-jai khɛ̂ɛ khʉʉn diao thâo-nán ná wə́i, lɛ́ɛo dtɔ̀ɔ bpai nîa mʉng jà-dâi mâi dtɔ̂ɔng maa nâng thɔɔ-rá-maan dtua-eeng",
@@ -1433,13 +1433,13 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR025"
     },
     {
-      "pair": "prim-kornya",
+      "pair": "min-praew",
       "p": "29",
       "ep": 2,
       "part": 4,
       "vid": "Ia6mWMPu-SU",
       "sec": 245,
-      "spk": "꺼야 → 프림",
+      "spk": "프래우 → 민",
       "th": "สวยอยู่แล้ว แต่ไม่อยากให้เมาเพราะคนไม่ดีนะพี่",
       "roman": "sǔai yùu lɛ́ɛo, dtɛ̀ɛ mâi yàak hâi mao phrɔ́ khon mâi dii ná phîi",
       "ko": "원래 예쁘잖아요. 그래도 나쁜 사람 때문에 취하진 않았으면 좋겠어요 언니.",
@@ -1645,7 +1645,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "ep": 3,
       "part": 3,
       "vid": "sJuLaQdEs-I",
-      "sec": 135,
+      "sec": 129,
       "spk": "바이뻐 → 프림",
       "th": "ไม่ต้องไปโทษเขาหรอก แล้วก็อย่าไปโกรธเขาด้วย",
       "roman": "mâi dtɔ̂ɔng bpai thôot khǎo rɔ̀ɔk, lɛ́ɛo gɔ̂ɔ yàa bpai gròot khǎo dûai",
@@ -1780,58 +1780,6 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR037"
     },
     {
-      "pair": "min-praew",
-      "p": "07",
-      "ep": 3,
-      "part": 4,
-      "vid": "t-0CyIwwX80",
-      "sec": 831,
-      "spk": "민 → 프래우",
-      "th": "ให้เวลาพี่หน่อย พี่อยากมั่นใจจริงๆ",
-      "roman": "hâi wee-laa phîi nɔ̀i, phîi yàak mân-jai jing-jing",
-      "ko": "언니한테 시간 좀 줘, 정말 확실히 확신하고 싶어서 그래.",
-      "vocab": [
-        [
-          "ให้เวลา",
-          "hâi wee-laa",
-          "시간을 주다"
-        ],
-        [
-          "มั่นใจ",
-          "mân-jai",
-          "확신하다"
-        ]
-      ],
-      "note": "ให้เวลา + 목적어 + หน่อย(시간 좀 줘) 뒤에 อยาก + 형용사(มั่นใจ)로 이유를 밝힘.",
-      "id": "GR038"
-    },
-    {
-      "pair": "min-praew",
-      "p": "03",
-      "ep": 4,
-      "part": 1,
-      "vid": "daXnghV3VeU",
-      "sec": 225,
-      "spk": "민 → 프래우",
-      "th": "พี่รู้ แต่แกก็อย่าเพิ่งกดดันพี่ ให้เวลาพี่หน่อย",
-      "roman": "phîi rúu, dtɛ̀ɛ gɛɛ gɔ̂ɔ yàa-phə̂ng gòt-dan phîi, hâi wee-laa phîi nɔ̀i",
-      "ko": "언니도 알아, 근데 너도 너무 압박하지 마. 언니한테 시간 좀 줘.",
-      "vocab": [
-        [
-          "กดดัน",
-          "gòt-dan",
-          "압박하다"
-        ],
-        [
-          "หน่อย",
-          "nɔ̀i",
-          "좀(부탁 완화)"
-        ]
-      ],
-      "note": "อย่าเพิ่ง + 동사(아직 ~하지 마)로 상대의 재촉을 부드럽게 만류함.",
-      "id": "GR039"
-    },
-    {
       "pair": "chacha-kornya",
       "p": "21",
       "ep": 4,
@@ -1855,7 +1803,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ดู + น่าจะ + 동사 + ได้(~할 수 있을 것 같아 보인다)와 ไม่ได้ + 형용사(부정 완화) 조합.",
-      "id": "GR040"
+      "id": "GR038"
     },
     {
       "pair": "chacha-kornya",
@@ -1881,6 +1829,58 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อย่าเพิ่ง + คิดไปไกล(앞서 생각하지 마)와 แค่นี้เอง(별거 아니야) 일상 회화 세트.",
+      "id": "GR039"
+    },
+    {
+      "pair": "min-praew",
+      "p": "07",
+      "ep": 4,
+      "part": 2,
+      "vid": "8c7X0oUtvU4",
+      "sec": 225,
+      "spk": "민 → 프래우",
+      "th": "ให้เวลาพี่หน่อย พี่อยากมั่นใจจริงๆ",
+      "roman": "hâi wee-laa phîi nɔ̀i, phîi yàak mân-jai jing-jing",
+      "ko": "언니한테 시간 좀 줘, 정말 확실히 확신하고 싶어서 그래.",
+      "vocab": [
+        [
+          "ให้เวลา",
+          "hâi wee-laa",
+          "시간을 주다"
+        ],
+        [
+          "มั่นใจ",
+          "mân-jai",
+          "확신하다"
+        ]
+      ],
+      "note": "ให้เวลา + 목적어 + หน่อย(시간 좀 줘) 뒤에 อยาก + 형용사(มั่นใจ)로 이유를 밝힘.",
+      "id": "GR040"
+    },
+    {
+      "pair": "min-praew",
+      "p": "03",
+      "ep": 4,
+      "part": 2,
+      "vid": "8c7X0oUtvU4",
+      "sec": 225,
+      "spk": "민 → 프래우",
+      "th": "พี่รู้ แต่แกก็อย่าเพิ่งกดดันพี่ ให้เวลาพี่หน่อย",
+      "roman": "phîi rúu, dtɛ̀ɛ gɛɛ gɔ̂ɔ yàa-phə̂ng gòt-dan phîi, hâi wee-laa phîi nɔ̀i",
+      "ko": "언니도 알아, 근데 너도 너무 압박하지 마. 언니한테 시간 좀 줘.",
+      "vocab": [
+        [
+          "กดดัน",
+          "gòt-dan",
+          "압박하다"
+        ],
+        [
+          "หน่อย",
+          "nɔ̀i",
+          "좀(부탁 완화)"
+        ]
+      ],
+      "note": "อย่าเพิ่ง + 동사(아직 ~하지 마)로 상대의 재촉을 부드럽게 만류함.",
       "id": "GR041"
     },
     {
@@ -1915,37 +1915,11 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR042"
     },
     {
-      "pair": "prim-bambi",
-      "p": "06",
-      "ep": 4,
-      "part": 2,
-      "vid": "8c7X0oUtvU4",
-      "sec": 992,
-      "spk": "밤비 → 프림",
-      "th": "ฉันขอโทษนะเรื่องวันก่อนน่ะ คือฉันไม่ได้ตั้งใจจะพูดแบบนั้นน่ะ",
-      "roman": "chǎn khɔ̌ɔ-thôot ná rʉ̂ang wan-gɔ̀ɔn nâ, khʉʉ chǎn mâi dâi dtâng-jai jà phûut bɛ̀ɛp nán nâ",
-      "ko": "저번 일은 미안해. 일부러 그렇게 말하려던 건 아니었어.",
-      "vocab": [
-        [
-          "วันก่อน",
-          "wan-gɔ̀ɔn",
-          "저번, 며칠 전"
-        ],
-        [
-          "ตั้งใจ",
-          "dtâng-jai",
-          "일부러 하다, 의도하다"
-        ]
-      ],
-      "note": "ขอโทษนะ(사과) 뒤에 ไม่ได้ตั้งใจจะ + 동사(일부러 ~하려던 게 아니다) 해명 구문을 붙임.",
-      "id": "GR043"
-    },
-    {
       "pair": "min-praew",
       "p": "39",
       "ep": 4,
-      "part": 3,
-      "vid": "NNTN8XnDzhw",
+      "part": 4,
+      "vid": "E2hhEeYSFY8",
       "sec": 225,
       "spk": "프래우 → 민",
       "th": "พี่มิน แพรวอยากให้พี่รู้ไว้นะว่าพี่โคตรเจ๋งเลย",
@@ -1964,19 +1938,19 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อยากให้ + 주어 + รู้ไว้ว่า(~를 알아 두길 바라) 안에 구어 강조 โคตรเจ๋งเลย를 넣음.",
-      "id": "GR044"
+      "id": "GR043"
     },
     {
-      "pair": "chacha-kornya",
+      "pair": "min-praew",
       "p": "02",
       "ep": 4,
-      "part": 3,
-      "vid": "NNTN8XnDzhw",
-      "sec": 786,
-      "spk": "꺼야 → 샤샤",
-      "th": "อย่าเร่งรัดได้มั้ยล่ะ จริงๆ เราไม่ต้องพยายามทำความรู้จักกันแล้วก็ได้นะ",
-      "roman": "yàa rêng-rát dâi mǎi lâ, jing-jing rao mâi dtɔ̂ɔng phá-yaa-yaam tham khwaam-rúu-jàk gan lɛ́ɛo gɔ̂ɔ-dâi ná",
-      "ko": "재촉하지 말아 줄래? 사실 우리 억지로 서로 알아 가려고 애쓰지 않아도 되잖아.",
+      "part": 4,
+      "vid": "E2hhEeYSFY8",
+      "sec": 793,
+      "spk": "민 → 프래우",
+      "th": "อย่าเร่งรัดได้มั้ยล่ะ คนมันเพิ่งเรียนรู้",
+      "roman": "yàa rêng-rát dâi mǎi lâ, khon man phə̂ng rian-rúu",
+      "ko": "재촉하지 말아 줄래? 이제 막 배워 가는 중이잖아.",
       "vocab": [
         [
           "เร่งรัด",
@@ -1984,21 +1958,47 @@ window.DRAMA_DATA["girl-rules"] = {
           "재촉하다, 몰아붙이다"
         ],
         [
-          "พยายาม",
-          "phá-yaa-yaam",
-          "노력하다"
+          "เพิ่งเรียนรู้",
+          "phə̂ng rian-rúu",
+          "이제 막 배우다"
         ]
       ],
-      "note": "อย่า + 동사 + ได้มั้ยล่ะ(~하지 말아 줄래?)에 ไม่ต้อง...แล้วก็ได้(이제 ~안 해도 돼)를 결합함.",
+      "note": "อย่า + 동사 + ได้มั้ยล่ะ(~하지 말아 줄래?) 뒤에 เพิ่ง(이제 막)으로 이유를 덧붙임.",
+      "id": "GR044"
+    },
+    {
+      "pair": "prim-bambi",
+      "p": "06",
+      "ep": 4,
+      "part": 4,
+      "vid": "E2hhEeYSFY8",
+      "sec": 992,
+      "spk": "밤비 → 프림",
+      "th": "ฉันขอโทษนะเรื่องวันก่อนน่ะ คือฉันไม่ได้ตั้งใจจะพูดแบบนั้นน่ะ",
+      "roman": "chǎn khɔ̌ɔ-thôot ná rʉ̂ang wan-gɔ̀ɔn nâ, khʉʉ chǎn mâi dâi dtâng-jai jà phûut bɛ̀ɛp nán nâ",
+      "ko": "저번 일은 미안해. 일부러 그렇게 말하려던 건 아니었어.",
+      "vocab": [
+        [
+          "วันก่อน",
+          "wan-gɔ̀ɔn",
+          "저번, 며칠 전"
+        ],
+        [
+          "ตั้งใจ",
+          "dtâng-jai",
+          "일부러 하다, 의도하다"
+        ]
+      ],
+      "note": "ขอโทษนะ(사과) 뒤에 ไม่ได้ตั้งใจจะ + 동사(일부러 ~하려던 게 아니다) 해명 구문을 붙임.",
       "id": "GR045"
     },
     {
       "pair": "prim-bambi",
       "p": "31",
       "ep": 4,
-      "part": 3,
-      "vid": "NNTN8XnDzhw",
-      "sec": 1073,
+      "part": 4,
+      "vid": "E2hhEeYSFY8",
+      "sec": 1059,
       "spk": "프림 → 밤비",
       "th": "ที่นี่คือที่ฉันเคยขอแกเป็นแฟนตอนมหาลัย แล้วก็จะเป็นที่ที่ฉันจะขอแกกลับมาเป็นแฟนอีกครั้ง",
       "roman": "thîi nîi khʉʉ thîi chǎn khəəi khɔ̌ɔ gɛɛ bpen fɛɛn dtɔɔn má-hǎa-lai, lɛ́ɛo gɔ̂ɔ jà bpen thîi thîi chǎn jà khɔ̌ɔ gɛɛ glàp maa bpen fɛɛn ìik khráng",
@@ -2022,58 +2022,6 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "เคย(과거 경험)와 จะ + กลับมา + อีกครั้ง(미래 재개)을 ที่ที่(관계사절)로 대조함.",
       "id": "GR046"
-    },
-    {
-      "pair": "prim-bambi",
-      "p": "34",
-      "ep": 4,
-      "part": 4,
-      "vid": "E2hhEeYSFY8",
-      "sec": 20,
-      "spk": "밤비 → 프림",
-      "th": "ตอนนั้นมันดีมากเลยเนาะ แต่ฉันจะทำให้ตอนนี้มันดียิ่งกว่า",
-      "roman": "dtɔɔn nán man dii mâak ləəi nɔ́, dtɛ̀ɛ chǎn jà tham-hâi dtɔɔn níi man dii yîng gwàa",
-      "ko": "그때 정말 좋았지? 근데 난 지금을 그때보다 훨씬 더 좋게 만들 거야.",
-      "vocab": [
-        [
-          "ตอนนั้น",
-          "dtɔɔn nán",
-          "그때"
-        ],
-        [
-          "ดียิ่งกว่า",
-          "dii yîng gwàa",
-          "훨씬 더 좋다"
-        ]
-      ],
-      "note": "ทำให้(사역) 뒤에 형용사 + ยิ่งกว่า(한층 더 ~하다) 비교 강조를 사용함.",
-      "id": "GR047"
-    },
-    {
-      "pair": "prim-min",
-      "p": "31",
-      "ep": 5,
-      "part": 1,
-      "vid": "_lRj0osHCS0",
-      "sec": 34,
-      "spk": "민 → 프림",
-      "th": "กูไม่เคยคิดเลยว่ากูจะมีงานแต่งเป็นของตัวเองว่ะ",
-      "roman": "guu mâi khəəi khít ləəi wâa guu jà mii ngaan-dtɛ̀ng bpen khɔ̌ɔng dtua-eeng wâ",
-      "ko": "내가 내 결혼식을 올리게 될 거라곤 한 번도 생각해 본 적 없어.",
-      "vocab": [
-        [
-          "ไม่เคยคิดเลย",
-          "mâi khəəi khít ləəi",
-          "한 번도 생각해 본 적 없다"
-        ],
-        [
-          "งานแต่ง",
-          "ngaan-dtɛ̀ng",
-          "결혼식"
-        ]
-      ],
-      "note": "ไม่เคย + 동사 + เลยว่า(~라고는 단 한 번도 ...해 본 적 없다) 경험 부정 강조.",
-      "id": "GR048"
     },
     {
       "pair": "prim-bambi",
@@ -2104,7 +2052,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ถ้า + 조건 뒤에 ค่อย + 동사 + ก็ได้(그때 가서 ~해도 된다)와 ดีกว่า(~가 낫다)를 대조함.",
-      "id": "GR049"
+      "id": "GR047"
     },
     {
       "pair": "min-praew",
@@ -2130,7 +2078,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "장소 + ได้นะ(허용)와 แต่ + 장소 + ห้าม + 동사(금지)를 대조한 단문.",
-      "id": "GR050"
+      "id": "GR048"
     },
     {
       "pair": "prim-bambi",
@@ -2156,7 +2104,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "บอกแล้วว่า(~라고 이미 말했잖아) 뒤에 ไม่เคย + 동사(한 번도 ~한 적 없다)를 연결함.",
-      "id": "GR051"
+      "id": "GR049"
     },
     {
       "pair": "prim-bambi",
@@ -2182,7 +2130,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อยาก + 동사구를 연달아 배치해 바람을 직설적으로 드러냄.",
-      "id": "GR052"
+      "id": "GR050"
     },
     {
       "pair": "prim-kornya",
@@ -2190,8 +2138,8 @@ window.DRAMA_DATA["girl-rules"] = {
       "ep": 5,
       "part": 2,
       "vid": "7GBTg_DD_Ak",
-      "sec": 311,
-      "spk": "프림 → 꺼야",
+      "sec": 295,
+      "spk": "운센 → 꺼야",
       "th": "พี่อยากจะเตือนอะไรสักอย่างนะ พี่ไม่อยากให้เราอิน",
       "roman": "phîi yàak jà dtʉan à-rai sàk yàang ná, phîi mâi yàak hâi rao in",
       "ko": "언니가 하나만 조언해 줄게, 네가 너무 빠져들지 않았으면 좋겠어.",
@@ -2208,7 +2156,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อยากจะ + 동사(조언하고 싶다) 뒤에 ไม่อยากให้ + 목적어 + 동사(빠지지 않길 바라)를 이음.",
-      "id": "GR053"
+      "id": "GR051"
     },
     {
       "pair": "prim-bambi",
@@ -2234,7 +2182,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ถ้า...รู้ว่า(~인 줄 알았더라면) 반사실 조건문과 ตั้งนานแล้ว(진작에) 완료 강조.",
-      "id": "GR054"
+      "id": "GR052"
     },
     {
       "pair": "chacha-kornya",
@@ -2260,7 +2208,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "형용사(นาน) + เกินไป(지나치게 ~하다) + แล้วนะ로 기다림이 한계임을 강조함.",
-      "id": "GR055"
+      "id": "GR053"
     },
     {
       "pair": "chacha-kornya",
@@ -2286,7 +2234,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ถ้า(조건) 뒤에 ต้อง + 동사 + ให้ได้(반드시 ~해 내야 한다) 의무·결단 구문을 씀.",
-      "id": "GR056"
+      "id": "GR054"
     },
     {
       "pair": "kornya-bambi",
@@ -2294,7 +2242,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "ep": 5,
       "part": 3,
       "vid": "mzSA-RKX7vE",
-      "sec": 279,
+      "sec": 288,
       "spk": "꺼야 → 밤비",
       "th": "แต่ที่เธอคอยตามหาเรื่องฉันแบบนี้ เพราะไม่มั่นใจหรือเปล่า",
       "roman": "dtɛ̀ɛ thîi thəə khɔɔi dtaam hǎa rʉ̂ang chǎn bɛ̀ɛp níi, phrɔ́ mâi mân-jai rʉ̌ʉ-bplào",
@@ -2317,7 +2265,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ที่...เพราะ...หรือเปล่า(~하는 건 ...때문 아닌가?) 원인 확인 의문문.",
-      "id": "GR057"
+      "id": "GR055"
     },
     {
       "pair": "kornya-bambi",
@@ -2343,7 +2291,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่ได้ + 동사(부정) 뒤에 แค่ + อยาก + 동사(단순 의도)를 바로 붙이는 회화 패턴.",
-      "id": "GR058"
+      "id": "GR056"
     },
     {
       "pair": "min-praew",
@@ -2351,7 +2299,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "ep": 5,
       "part": 3,
       "vid": "mzSA-RKX7vE",
-      "sec": 430,
+      "sec": 420,
       "spk": "프래우 → 민",
       "th": "เรียกแพรวว่าแฟน แล้วก็ต้องเป็นแฟนทั้งคืนนะ",
       "roman": "rîak phrɛɛo wâa fɛɛn, lɛ́ɛo gɔ̂ɔ dtɔ̂ɔng bpen fɛɛn tháng khʉʉn ná",
@@ -2369,7 +2317,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "เรียก A ว่า B 뒤에 แล้วก็ต้อง(그러니 ~해야 해)로 조건에 따른 약속을 이끌어 냄.",
-      "id": "GR059"
+      "id": "GR057"
     },
     {
       "pair": "chacha-kris",
@@ -2395,7 +2343,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "รอ + 동사(ลุ้น) + อยู่นะ(진행) 뒤에 ว่า + 의문사절(ใครจะมาเป็น...)을 연결함.",
-      "id": "GR060"
+      "id": "GR058"
     },
     {
       "pair": "chacha-kornya",
@@ -2421,59 +2369,33 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ขอโทษนะที่ + 동사(사과 이유) 뒤에 동사 + อยู่(진행 상황)로 사유를 설명함.",
-      "id": "GR061"
+      "id": "GR059"
     },
     {
       "pair": "prim-bambi",
-      "p": "11",
-      "ep": 6,
-      "part": 1,
-      "vid": "k12AcnpEt68",
-      "sec": 61,
-      "spk": "프림 → 밤비",
-      "th": "ถึงเราจะไม่ได้เป็นแฟนกันแล้วอ่ะ แต่เราก็ยังเป็นเพื่อนกันนะ",
-      "roman": "thʉ̌ng rao jà mâi dâi bpen fɛɛn gan lɛ́ɛo â, dtɛ̀ɛ rao gɔ̂ɔ yang bpen phʉ̂an gan ná",
-      "ko": "비록 우리가 더 이상 연인은 아니지만 그래도 아직 친구잖아.",
-      "vocab": [
-        [
-          "ถึง...แต่",
-          "thʉ̌ng...dtɛ̀ɛ",
-          "비록 ~하지만"
-        ],
-        [
-          "ยังเป็น",
-          "yang bpen",
-          "여전히 ~이다"
-        ]
-      ],
-      "note": "ถึง(양보) + ไม่ได้...แล้ว(더 이상 ~아니다)와 แต่ + ก็ยัง(여전히 ~이다)의 대조.",
-      "id": "GR062"
-    },
-    {
-      "pair": "prim-bambi",
-      "p": "15",
-      "ep": 6,
-      "part": 1,
-      "vid": "k12AcnpEt68",
-      "sec": 484,
+      "p": "34",
+      "ep": 5,
+      "part": 4,
+      "vid": "y1IO_Hqk6_c",
+      "sec": 513,
       "spk": "밤비 → 프림",
-      "th": "แกมานอนกับฉันทุกคืนเลยได้มั้ยอ่ะ",
-      "roman": "gɛɛ maa nɔɔn gàp chǎn thúk khʉʉn ləəi dâi mǎi â",
-      "ko": "너 매일 밤 나랑 같이 자면 안 돼?",
+      "th": "ตอนนั้นมันดีมากเลยเนาะ แต่ฉันจะทำให้ตอนนี้มันดียิ่งกว่า",
+      "roman": "dtɔɔn nán man dii mâak ləəi nɔ́, dtɛ̀ɛ chǎn jà tham-hâi dtɔɔn níi man dii yîng gwàa",
+      "ko": "그때 정말 좋았지? 근데 난 지금을 그때보다 훨씬 더 좋게 만들 거야.",
       "vocab": [
         [
-          "ทุกคืน",
-          "thúk khʉʉn",
-          "매일 밤"
+          "ตอนนั้น",
+          "dtɔɔn nán",
+          "그때"
         ],
         [
-          "ได้มั้ยอ่ะ",
-          "dâi mǎi â",
-          "~해 줄 수 있어?"
+          "ดียิ่งกว่า",
+          "dii yîng gwàa",
+          "훨씬 더 좋다"
         ]
       ],
-      "note": "동사구 + เลยได้มั้ยอ่ะ로 상대에게 조르듯 부탁하는 구어 요청 패턴.",
-      "id": "GR063"
+      "note": "ทำให้(사역) 뒤에 형용사 + ยิ่งกว่า(한층 더 ~하다) 비교 강조를 사용함.",
+      "id": "GR060"
     },
     {
       "pair": "chacha-kornya",
@@ -2499,7 +2421,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อย่าคิดว่า(~라고 생각하지 마) 뒤에 구어 요청 어미 ได้ป่ะ를 붙임.",
-      "id": "GR064"
+      "id": "GR061"
     },
     {
       "pair": "min-praew",
@@ -2525,7 +2447,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "형용사(หนัก) + เกินไปแล้วนะ(지나치다) 뒤에 ต้อง + 동사 + บ้างนะ(좀 ~해야 해)를 이음.",
-      "id": "GR065"
+      "id": "GR062"
     },
     {
       "pair": "prim-bambi",
@@ -2551,7 +2473,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ถ้า(조건) 뒤에 ทำไม + 주어 + ยังอยาก(왜 여전히 ~하고 싶어?)으로 반문함.",
-      "id": "GR066"
+      "id": "GR063"
     },
     {
       "pair": "prim-bambi",
@@ -2577,14 +2499,66 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่ต้องขนาดนั้นหรอก과 ไม่ได้อยาก + 동사 + เหมือนกัน(마찬가지로 ~아니다) 결합.",
-      "id": "GR067"
+      "id": "GR064"
+    },
+    {
+      "pair": "prim-bambi",
+      "p": "11",
+      "ep": 6,
+      "part": 3,
+      "vid": "dNGHfOxoXpE",
+      "sec": 61,
+      "spk": "프림 → 밤비",
+      "th": "ถึงเราจะไม่ได้เป็นแฟนกันแล้วอ่ะ แต่เราก็ยังเป็นเพื่อนกันนะ",
+      "roman": "thʉ̌ng rao jà mâi dâi bpen fɛɛn gan lɛ́ɛo â, dtɛ̀ɛ rao gɔ̂ɔ yang bpen phʉ̂an gan ná",
+      "ko": "비록 우리가 더 이상 연인은 아니지만 그래도 아직 친구잖아.",
+      "vocab": [
+        [
+          "ถึง...แต่",
+          "thʉ̌ng...dtɛ̀ɛ",
+          "비록 ~하지만"
+        ],
+        [
+          "ยังเป็น",
+          "yang bpen",
+          "여전히 ~이다"
+        ]
+      ],
+      "note": "ถึง(양보) + ไม่ได้...แล้ว(더 이상 ~아니다)와 แต่ + ก็ยัง(여전히 ~이다)의 대조.",
+      "id": "GR065"
+    },
+    {
+      "pair": "prim-bambi",
+      "p": "15",
+      "ep": 6,
+      "part": 3,
+      "vid": "dNGHfOxoXpE",
+      "sec": 484,
+      "spk": "밤비 → 프림",
+      "th": "แกมานอนกับฉันทุกคืนเลยได้มั้ยอ่ะ",
+      "roman": "gɛɛ maa nɔɔn gàp chǎn thúk khʉʉn ləəi dâi mǎi â",
+      "ko": "너 매일 밤 나랑 같이 자면 안 돼?",
+      "vocab": [
+        [
+          "ทุกคืน",
+          "thúk khʉʉn",
+          "매일 밤"
+        ],
+        [
+          "ได้มั้ยอ่ะ",
+          "dâi mǎi â",
+          "~해 줄 수 있어?"
+        ]
+      ],
+      "note": "동사구 + เลยได้มั้ยอ่ะ로 상대에게 조르듯 부탁하는 구어 요청 패턴.",
+      "id": "GR066"
     },
     {
       "pair": "min-praew",
       "p": "38",
       "ep": 6,
-      "part": 3,
-      "vid": "dNGHfOxoXpE",
+      "part": 4,
+      "vid": "zc2zSNgrXE4",
       "sec": 112,
       "spk": "프래우 → 민",
       "th": "แพรวขอโทษนะพี่ เมื่อกี้โมโหแรงไปหน่อยอ่ะ",
@@ -2608,14 +2582,14 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "형용사(แรง) + ไปหน่อย(조금 지나쳤다)로 자신의 행동을 부드럽게 인정하며 사과함.",
-      "id": "GR068"
+      "id": "GR067"
     },
     {
       "pair": "min-praew",
       "p": "27",
       "ep": 6,
-      "part": 3,
-      "vid": "dNGHfOxoXpE",
+      "part": 4,
+      "vid": "zc2zSNgrXE4",
       "sec": 184,
       "spk": "프래우 → 민",
       "th": "กินของหวานจะได้รู้สึกดีขึ้น หยุดคิดเรื่องงานได้แล้ว",
@@ -2639,14 +2613,14 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "동사(กิน) + จะได้ + 동사(รู้สึกดีขึ้น) 목적 연결과 หยุด + 동사 + ได้แล้ว(그만 ~해) 조합.",
-      "id": "GR069"
+      "id": "GR068"
     },
     {
       "pair": "prim-bambi",
       "p": "12",
       "ep": 6,
-      "part": 3,
-      "vid": "dNGHfOxoXpE",
+      "part": 4,
+      "vid": "zc2zSNgrXE4",
       "sec": 548,
       "spk": "밤비 → 프림",
       "th": "ไม่ว่าใครจะเข้ามาด้วยวิธีไหน ยังไงฉันก็เลือกแกอยู่ดี",
@@ -2670,7 +2644,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่ว่าใคร(누구든) + ยังไง...ก็...อยู่ดี(어차피 ~한다)로 흔들림 없는 선택을 강조함.",
-      "id": "GR070"
+      "id": "GR069"
     },
     {
       "pair": "prim-bambi",
@@ -2701,7 +2675,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ต่อให้(양보) + มันไม่ใช่ว่า(~인 것은 아니다) + 동사 + แทน(~를 대신해 동사하다) 복합 구조.",
-      "id": "GR071"
+      "id": "GR070"
     },
     {
       "pair": "chacha-kornya",
@@ -2732,7 +2706,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อย่าเข้าใจผิดนะ(오해 마)와 อย่าคิดมาก(너무 생각 마) 부정 명령을 대구로 씀.",
-      "id": "GR072"
+      "id": "GR071"
     },
     {
       "pair": "chacha-kornya",
@@ -2763,33 +2737,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "แค่ + อยาก + รู้สึกว่า(~라고 느끼고 싶을 뿐)와 ใครสักคน(막연한 누군가) 표현을 씀.",
-      "id": "GR073"
-    },
-    {
-      "pair": "chacha-kornya",
-      "p": "22",
-      "ep": 6,
-      "part": 4,
-      "vid": "zc2zSNgrXE4",
-      "sec": 1092,
-      "spk": "꺼야 → 샤샤",
-      "th": "แน่ใจนะ จูบนี้อาจทำให้เราสองคนเปลี่ยนไปได้เลยนะ",
-      "roman": "nɛ̂ɛ-jai ná, jùup níi àat tham-hâi rao sɔ̌ɔng khon bplìan bpai dâi ləəi ná",
-      "ko": "확실해? 이 키스로 우리 둘 사이가 완전히 달라질 수도 있어.",
-      "vocab": [
-        [
-          "แน่ใจนะ",
-          "nɛ̂ɛ-jai ná",
-          "확실해?"
-        ],
-        [
-          "เปลี่ยนไป",
-          "bplìan bpai",
-          "달라지다, 변하다"
-        ]
-      ],
-      "note": "อาจ(จะ) + ทำให้ + 대상 + 동사 + ได้เลย로 변화의 가능성을 경고함.",
-      "id": "GR074"
+      "id": "GR072"
     },
     {
       "pair": "min-praew",
@@ -2815,7 +2763,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อย่าเพิ่ง(아직 ~하지 마)과 เพิ่ง + 동사 + เอง(이제 막 ~했을 뿐)을 자연스럽게 호응시킴.",
-      "id": "GR075"
+      "id": "GR073"
     },
     {
       "pair": "chacha-bambi",
@@ -2846,7 +2794,33 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ทำไมต้อง + 동사(왜 꼭 ~해야 해?) 반문 뒤에 ถ้า...ก็ไม่มีวัน(절대 ~없다)을 연결함.",
-      "id": "GR076"
+      "id": "GR074"
+    },
+    {
+      "pair": "chacha-bambi",
+      "p": "22",
+      "ep": 7,
+      "part": 1,
+      "vid": "VHO8poNzoBs",
+      "sec": 513,
+      "spk": "샤샤 → 밤비",
+      "th": "แน่ใจนะ จูบนี้อาจทำให้เราสองคนเปลี่ยนไปได้เลยนะ",
+      "roman": "nɛ̂ɛ-jai ná, jùup níi àat tham-hâi rao sɔ̌ɔng khon bplìan bpai dâi ləəi ná",
+      "ko": "확실해? 이 키스로 우리 둘 사이가 완전히 달라질 수도 있어.",
+      "vocab": [
+        [
+          "แน่ใจนะ",
+          "nɛ̂ɛ-jai ná",
+          "확실해?"
+        ],
+        [
+          "เปลี่ยนไป",
+          "bplìan bpai",
+          "달라지다, 변하다"
+        ]
+      ],
+      "note": "อาจ(จะ) + ทำให้ + 대상 + 동사 + ได้เลย로 변화의 가능성을 경고함.",
+      "id": "GR075"
     },
     {
       "pair": "prim-kornya",
@@ -2872,7 +2846,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ขอบคุณ + ที่ + 동사(감사 이유)와 ไม่ได้อยาก + 동사 + หรอก(완곡 부정)의 대꾸 구조.",
-      "id": "GR077"
+      "id": "GR076"
     },
     {
       "pair": "prim-bambi",
@@ -2898,7 +2872,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่ + 동사 + แล้วได้มั้ย(이제 ~안 하면 안 될까?) 화해 요청 패턴.",
-      "id": "GR078"
+      "id": "GR077"
     },
     {
       "pair": "prim-bambi",
@@ -2929,7 +2903,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ต่อให้...แค่ไหน(아무리 ~하더라도) + ก็ไม่มีวัน + 동사 + ได้ลง(차마 ~할 수 없다) 패턴.",
-      "id": "GR079"
+      "id": "GR078"
     },
     {
       "pair": "min-praew",
@@ -2939,9 +2913,9 @@ window.DRAMA_DATA["girl-rules"] = {
       "vid": "sDKf_pJ1m_s",
       "sec": 382,
       "spk": "민 → 프래우",
-      "th": "ถ้าชอบเดี๋ยวพี่ซื้อให้ ไม่ต้องทำอะไรเลย ยืนสวยๆ ข้างๆ เราก็พอ",
-      "roman": "thâa chɔ̂ɔp dǐao phîi sʉ́ʉ hâi, mâi dtɔ̂ɔng tham à-rai ləəi, yʉʉn sǔai-sǔai khâang-khâang rao gɔ̂ɔ phɔɔ",
-      "ko": "마음에 들면 언니가 사 줄게. 아무것도 안 해도 돼, 그냥 내 옆에 예쁘게 서 있기만 해.",
+      "th": "ถ้าชอบเดี๋ยวพี่ซื้อให้ ถือว่าเป็นของขวัญเข้าห้องใหม่",
+      "roman": "thâa chɔ̂ɔp dǐao phîi sʉ́ʉ hâi, thʉ̌ʉ wâa bpen khɔ̌ɔng-khwǎn khâo hɔ̂ɔng mài",
+      "ko": "마음에 들면 언니가 사 줄게, 새 방 이사 선물이라고 생각해.",
       "vocab": [
         [
           "ซื้อให้",
@@ -2949,13 +2923,13 @@ window.DRAMA_DATA["girl-rules"] = {
           "사 주다"
         ],
         [
-          "ข้างๆ",
-          "khâang-khâang",
-          "옆에"
+          "ของขวัญ",
+          "khɔ̌ɔng-khwǎn",
+          "선물"
         ]
       ],
-      "note": "ถ้า(조건) + เดี๋ยว + 주어 + 동사 + ให้(내가 ~해 줄게)로 호의를 베푸는 회화 표현.",
-      "id": "GR080"
+      "note": "ถ้า(조건) + เดี๋ยว + 주어 + 동사 + ให้(내가 ~해 줄게) 뒤에 ถือว่าเป็น(~라고 여기다)을 붙임.",
+      "id": "GR079"
     },
     {
       "pair": "min-praew",
@@ -2986,7 +2960,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "명사화 การกระทำ(행동) + 형용사 + กว่า + คำพูด(말) 비교급 구문을 씀.",
-      "id": "GR081"
+      "id": "GR080"
     },
     {
       "pair": "chacha-kornya",
@@ -3017,7 +2991,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "동사 + ให้ก็ได้(조건부 수락) 뒤에 목적어를 앞으로 뺀 ห้ามมี(있어선 안 된다) 금지를 붙임.",
-      "id": "GR082"
+      "id": "GR081"
     },
     {
       "pair": "prim-bambi",
@@ -3043,7 +3017,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อาจจะ + 동사 + ไม่ได้หรอกนะ(추측 부정)에 ไม่ต้อง + 동사 + หรอก으로 화답함.",
-      "id": "GR083"
+      "id": "GR082"
     },
     {
       "pair": "prim-baipor",
@@ -3074,7 +3048,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ฝาก + 목적어 + ช่วย + 동사(부탁)와 ถ้า...ได้เลย + ไม่ต้องเกรงใจ(부담 갖지 마) 조합.",
-      "id": "GR084"
+      "id": "GR083"
     },
     {
       "pair": "prim-min",
@@ -3100,7 +3074,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "มากกว่า(비교급)로 우선순위를 꼬집고 ดีกว่า(~하는 게 낫다)로 조언을 마무리함.",
-      "id": "GR085"
+      "id": "GR084"
     },
     {
       "pair": "prim-bambi",
@@ -3131,7 +3105,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "เพิ่งรู้(방금 알았다)에 ห้าม + 목적어 + 동사(아무도 ~금지)로 응수하는 문답.",
-      "id": "GR086"
+      "id": "GR085"
     },
     {
       "pair": "min-praew",
@@ -3162,7 +3136,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ถ้าไม่มี + จะซื้อให้(조건부 제안)에 เดี๋ยว + 주어 + 동사 + เอง으로 사양하고 หรือเปล่า로 안부를 물음.",
-      "id": "GR087"
+      "id": "GR086"
     },
     {
       "pair": "min-praew",
@@ -3188,7 +3162,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ลอง + 동사 + ดู + ก็ได้นะ(한번 ~해 봐도 돼) 뒤에 เผื่อ + จะได้(혹시 ~할 수 있도록)를 연결함.",
-      "id": "GR088"
+      "id": "GR087"
     },
     {
       "pair": "chacha-kris",
@@ -3214,7 +3188,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "งั้นถ้า(그렇다면 만약) 조건절 뒤에 ขอ + 동사 + ได้ป่ะ(허락 요청)를 연결함.",
-      "id": "GR089"
+      "id": "GR088"
     },
     {
       "pair": "chacha-kornya",
@@ -3240,7 +3214,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่อยากให้(원인)를 받아 상대가 ก็เลย + 동사 + เนี่ยนะ(그래서 ~했다고?)로 되묻는 구어 구조.",
-      "id": "GR090"
+      "id": "GR089"
     },
     {
       "pair": "chacha-kornya",
@@ -3271,7 +3245,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อย่าปล่อยให้(방치 금지) 뒤에 พร้อม + 동사 + อยู่แล้ว와 ไม่ได้ + อยู่คนเดียว를 이어 씀.",
-      "id": "GR091"
+      "id": "GR090"
     },
     {
       "pair": "min-praew",
@@ -3297,7 +3271,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่ใช่ไม่อยาก(이중 부정으로 강한 긍정 강조) 뒤에 โคตรอยากบอก(구어 강조)을 붙임.",
-      "id": "GR092"
+      "id": "GR091"
     },
     {
       "pair": "min-praew",
@@ -3323,7 +3297,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ต้อง...อยู่แล้วสิ(당연히 ~해야지) 뒤에 감정동사 + จะตาย(엄청 ~하다) 구어 강조를 붙임.",
-      "id": "GR093"
+      "id": "GR092"
     },
     {
       "pair": "prim-bambi",
@@ -3349,7 +3323,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "กำลัง + คิดว่า(생각 중) 뒤에 หรือ + จะ + 동사 + ดี(~할까?) 고민 구문을 연결함.",
-      "id": "GR094"
+      "id": "GR093"
     },
     {
       "pair": "chacha-baipor",
@@ -3375,7 +3349,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "เป็นกำลังใจให้(응원) 뒤에 관계절(เรื่องอะไรที่เคยทำให้...)로 사과 대상을 구체화함.",
-      "id": "GR095"
+      "id": "GR094"
     },
     {
       "pair": "chacha-baipor",
@@ -3406,7 +3380,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่ต้องขอโทษหรอก(사과 사양)에 바이뻐가 ห้าม + 동사 + เลยดีกว่า(아예 ~금지가 낫다)와 แค่...ก็(~하기만 해도)로 유쾌하게 받아침.",
-      "id": "GR096"
+      "id": "GR095"
     },
     {
       "pair": "chacha-kornya",
@@ -3432,7 +3406,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "동사구(นอนนี่) + ก็ได้นะ(허용) 뒤에 ...แล้วนี่(~있잖아)로 근거를 붙임.",
-      "id": "GR097"
+      "id": "GR096"
     },
     {
       "pair": "chacha-kornya",
@@ -3458,7 +3432,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "เอาไว้(보류·미루기) + ดีกว่า와 เดี๋ยว + กลับก่อนนะ(먼저 갈게)가 한 장면에 묶임.",
-      "id": "GR098"
+      "id": "GR097"
     },
     {
       "pair": "kornya-kris",
@@ -3484,7 +3458,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "문장 끝에 ด้วยหรือเปล่า를 붙여 상대방에게도 해당하는지 가볍게 확인함.",
-      "id": "GR099"
+      "id": "GR098"
     },
     {
       "pair": "kornya-kris",
@@ -3515,7 +3489,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "น่าจะ(추측) + เข้ากันได้(가능) + ง่ายกว่า(비교급)에 예시 구문 อย่าง...ไง를 붙임.",
-      "id": "GR100"
+      "id": "GR099"
     },
     {
       "pair": "chacha-kornya",
@@ -3541,7 +3515,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ต้องทำยังไง + ให้ + 절(어떻게 해야 ~하게 만들 수 있을까) 조건·방법 의문문.",
-      "id": "GR101"
+      "id": "GR100"
     },
     {
       "pair": "chacha-kornya",
@@ -3567,7 +3541,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "형용사(สนุก) + เหมือนกันเนาะ로 '생각보다 꽤 ~하네'라는 감탄 뉘앙스를 냄.",
-      "id": "GR102"
+      "id": "GR101"
     },
     {
       "pair": "min-praew",
@@ -3593,7 +3567,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ลอง + 동사(แกะ) + ดู + สิ로 상대에게 선물을 열어 보라고 권유함.",
-      "id": "GR103"
+      "id": "GR102"
     },
     {
       "pair": "min-praew",
@@ -3619,7 +3593,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "แค่ได้ + 동사 + ก็ดีแล้ว(~할 수 있는 것만으로도 좋다)로 간절한 위로를 표현함.",
-      "id": "GR104"
+      "id": "GR103"
     },
     {
       "pair": "prim-bambi",
@@ -3645,7 +3619,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "แค่อยากรู้เฉยๆ ว่า(~인지 그냥 궁금해서) 뒤에 อยู่หรือเปล่า로 상태 지속 여부를 물음.",
-      "id": "GR105"
+      "id": "GR104"
     },
     {
       "pair": "prim-bambi",
@@ -3671,7 +3645,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "กำลัง + 동사(หา) + อยู่로 현재 진행 중인 계획을 설명함.",
-      "id": "GR106"
+      "id": "GR105"
     },
     {
       "pair": "prim-bambi",
@@ -3702,7 +3676,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "สิ่งเดียวที่...ก็คือ(유일한 것은 바로 ~다) 강조 구문과 ถ้างั้นไม่ต้อง 응답.",
-      "id": "GR107"
+      "id": "GR106"
     },
     {
       "pair": "kornya-kris",
@@ -3728,7 +3702,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "โดยเฉพาะ(특히)로 대상을 한정한 뒤 อย่า + 동사 + เลย로 강하게 만류함.",
-      "id": "GR108"
+      "id": "GR107"
     },
     {
       "pair": "chacha-bambi",
@@ -3759,7 +3733,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "รบกวน + 동사(정중한 요청)와 ถือว่า + 절(~라고 여겨 달라) 구문을 사용함.",
-      "id": "GR109"
+      "id": "GR108"
     },
     {
       "pair": "prim-min",
@@ -3790,7 +3764,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อย่าโทษตัวเอง(자책하지 마) 뒤에 อะไรที่...ไม่ใช่(관계사절 + 명사 부정)를 연결함.",
-      "id": "GR110"
+      "id": "GR109"
     },
     {
       "pair": "chacha-kornya",
@@ -3816,7 +3790,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่ว่า...จะ...หรือว่า(선택 양보) + ไม่มีใคร + ทำให้ + 동등비교(เท่ากับ) + เลย 구조.",
-      "id": "GR111"
+      "id": "GR110"
     },
     {
       "pair": "prim-bambi",
@@ -3842,7 +3816,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อย่าเพิ่ง + 동사 + เลยดีกว่า(아직 ~안 하는 게 낫겠다)와 ไม่อยากให้를 결합함.",
-      "id": "GR112"
+      "id": "GR111"
     },
     {
       "pair": "prim-bambi",
@@ -3868,7 +3842,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "형용사 + เกินไป + หรือเปล่า(너무 지나친 거 아니야?) 의문형.",
-      "id": "GR113"
+      "id": "GR112"
     },
     {
       "pair": "min-praew",
@@ -3894,7 +3868,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "동사구 + บ้างหรือยัง(좀 ~했어?) 질문과 ยังเลย(아직 전혀) 짝꿍 응답.",
-      "id": "GR114"
+      "id": "GR113"
     },
     {
       "pair": "chacha-kornya",
@@ -3920,7 +3894,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อาจจะ(추측) + ลอง(시도) + ไม่ก็...ก็ได้(아니면 ~해도 되고) 세 가지 패턴이 자연스레 연결됨.",
-      "id": "GR115"
+      "id": "GR114"
     },
     {
       "pair": "prim-min",
@@ -3946,7 +3920,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "동사 + ไม่ได้จริงๆ(불가능 강조) 뒤에 ก็เห็นไงว่า(~한 걸 봤잖아)로 이유를 제시함.",
-      "id": "GR116"
+      "id": "GR115"
     },
     {
       "pair": "min-praew",
@@ -3977,7 +3951,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อยากให้ + รู้ไว้ว่า 안에 ทำให้ + 대상 + 동사 + ได้(사역·가능)를 넣은 고백 문장.",
-      "id": "GR117"
+      "id": "GR116"
     },
     {
       "pair": "chacha-kornya",
@@ -4003,7 +3977,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "จะได้(~할 수 있게) 목적 연결과 อย่าพูดแบบนี้(그렇게 말하지 마) 만류를 이어 씀.",
-      "id": "GR118"
+      "id": "GR117"
     },
     {
       "pair": "prim-bambi",
@@ -4034,7 +4008,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "บางที...ก็ต้อง...บ้าง(가끔은 ~도 해야 해) 뒤에 ห้าม + 동사 + มากกว่า(비교 금지)를 연결함.",
-      "id": "GR119"
+      "id": "GR118"
     },
     {
       "pair": "prim-min",
@@ -4065,7 +4039,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่ต้อง + 동사를 대구로 반복해 단절을 강조하고, ถ้า...ก็(조건·귀결)로 응수함.",
-      "id": "GR120"
+      "id": "GR119"
     },
     {
       "pair": "chacha-kornya",
@@ -4091,7 +4065,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "จะ + 동사 + ได้ยังไงล่ะ(어떻게 ~할 수 있겠어!) 수사적 반문으로 상대를 안심시킴.",
-      "id": "GR121"
+      "id": "GR120"
     },
     {
       "pair": "min-praew",
@@ -4117,7 +4091,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ลอง + 동사 + ดูบ้างนะ(한번 ~해 봐요)로 관점 전환을 부드럽게 권유함.",
-      "id": "GR122"
+      "id": "GR121"
     },
     {
       "pair": "kornya-bambi",
@@ -4143,7 +4117,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "เหมาะกับ + ที่สุดแล้ว(최상급) 뒤에 อย่าทิ้ง...ไปไหนนะ(어디로도 떠나지 마) 당부를 붙임.",
-      "id": "GR123"
+      "id": "GR122"
     },
     {
       "pair": "min-praew",
@@ -4151,7 +4125,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "ep": 11,
       "part": 2,
       "vid": "2pw6EPMVbKk",
-      "sec": 681,
+      "sec": 641,
       "spk": "민 → 프래우",
       "th": "ยิ่งได้มาเจอเพื่อนแพรว ได้มาเรียนรู้แพรว พี่ยิ่งรู้สึกว่าตัวเองสำคัญมากกว่าเดิมอีก",
       "roman": "yîng dâi maa jəə phʉ̂an phrɛɛo, dâi maa rian-rúu phrɛɛo, phîi yîng rúu-sʉ̀k wâa dtua-eeng sǎm-khan mâak gwàa dəəm ìik",
@@ -4174,7 +4148,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ยิ่ง...ยิ่ง 비례 구문에 มากกว่าเดิมอีก(예전보다 더) 비교 강조를 결합함.",
-      "id": "GR124"
+      "id": "GR123"
     },
     {
       "pair": "prim-min",
@@ -4200,7 +4174,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ถ้าไม่มี A ก็ไม่มี B(A가 없으면 B도 없다) 조건·귀결 구문을 씀.",
-      "id": "GR125"
+      "id": "GR124"
     },
     {
       "pair": "prim-min",
@@ -4226,7 +4200,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ก็เลย(그래서)로 창업 계기를 연결하고 ถ้าไม่มี...ตั้งนานแล้ว로 고마움을 표현함.",
-      "id": "GR126"
+      "id": "GR125"
     },
     {
       "pair": "prim-bambi",
@@ -4252,7 +4226,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่อยากเป็น(~되기 싫다)와 ไม่อยากให้(~하게 하기 싫다)를 연달아 배치함.",
-      "id": "GR127"
+      "id": "GR126"
     },
     {
       "pair": "prim-bambi",
@@ -4278,7 +4252,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "동사구 + ก็ได้อ่ะ로 상대의 결심을 돌리려는 양보·제안을 표현함.",
-      "id": "GR128"
+      "id": "GR127"
     },
     {
       "pair": "chacha-kornya",
@@ -4304,7 +4278,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่ให้ + 대상 + 동사 + ได้ยังไง(어떻게 안 시킬 수 있어!) 반어적 투정 표현.",
-      "id": "GR129"
+      "id": "GR128"
     },
     {
       "pair": "prim-min",
@@ -4335,7 +4309,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "แน่ใจแล้วใช่ป่ะว่า(~라고 확신하는 거 맞지?) 뒤에 ถ้า 조건절을 붙여 설득함.",
-      "id": "GR130"
+      "id": "GR129"
     },
     {
       "pair": "prim-min",
@@ -4366,7 +4340,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อย่าให้ + 명사 + มา + 동사(사역 금지) 뒤에 친한 사이의 어기 조사 ดิวะ를 붙임.",
-      "id": "GR131"
+      "id": "GR130"
     },
     {
       "pair": "chacha-bambi",
@@ -4397,7 +4371,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่ต้องมา + 동사 + ให้ + 결과(เสียเวลา) 뒤에 완료형 ไปแล้ว를 이어 씀.",
-      "id": "GR132"
+      "id": "GR131"
     },
     {
       "pair": "chacha-bambi",
@@ -4423,7 +4397,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "การที่(명사화)와 แต่(대조) 뒤에 โคตรจะ + ดีกว่า(비교급 강조)로 설득력을 높임.",
-      "id": "GR133"
+      "id": "GR132"
     },
     {
       "pair": "prim-bambi",
@@ -4454,7 +4428,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ต่อให้...อีกกี่ครั้ง(몇 번을 더 ~하더라도) 양보절과 ยอมหมดทุกอย่างเลย(전부 수용) 조합.",
-      "id": "GR134"
+      "id": "GR133"
     },
     {
       "pair": "chacha-kornya",
@@ -4480,7 +4454,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ทำให้ + 목적어 + 동사 + มากขึ้น(더 ~하게 만들다) 사역·방향 보어 결합.",
-      "id": "GR135"
+      "id": "GR134"
     },
     {
       "pair": "prim-baipor",
@@ -4511,7 +4485,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "อย่า + 동사 + อีกนะ(다시 ~하지 마)와 ไม่ + 동사 + แล้ว(더 이상 ~안 해)의 문답 구조.",
-      "id": "GR136"
+      "id": "GR135"
     },
     {
       "pair": "kornya-bambi",
@@ -4537,7 +4511,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ก็เลย(그래서)로 이유와 행동을 잇고 มองเป็น...มากกว่า(~로 보는 편이다)로 유쾌하게 받음.",
-      "id": "GR137"
+      "id": "GR136"
     },
     {
       "pair": "min-praew",
@@ -4563,7 +4537,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ลอง + 동사 + ดู + ดีกว่า(직접 ~해 보는 게 낫다)와 ไม่อยากให้(~하게 보이고 싶지 않다) 조합.",
-      "id": "GR138"
+      "id": "GR137"
     },
     {
       "pair": "chacha-kornya",
@@ -4594,7 +4568,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "ไม่น่า + 동사(그럴 리 없다) 추측 부정 뒤에 ไม่ว่าจะยังไง(무슨 일이 있든) 양보를 연결함.",
-      "id": "GR139"
+      "id": "GR138"
     },
     {
       "pair": "chacha-kornya",
@@ -4620,6 +4594,32 @@ window.DRAMA_DATA["girl-rules"] = {
         ]
       ],
       "note": "동사구 + หรือยัง(벌써 ~했는지) 확인 질문 뒤에 형용사 + จะตาย(엄청 ~하다)를 붙임.",
+      "id": "GR139"
+    },
+    {
+      "pair": "prim-min",
+      "p": "31",
+      "ep": 12,
+      "part": 4,
+      "vid": "O0uTfyJAKEA",
+      "sec": 34,
+      "spk": "제앤(결혼식 연설)",
+      "th": "กูไม่เคยคิดเลยว่ากูจะมีงานแต่งเป็นของตัวเองว่ะ",
+      "roman": "guu mâi khəəi khít ləəi wâa guu jà mii ngaan-dtɛ̀ng bpen khɔ̌ɔng dtua-eeng wâ",
+      "ko": "내가 내 결혼식을 올리게 될 거라곤 한 번도 생각해 본 적 없어.",
+      "vocab": [
+        [
+          "ไม่เคยคิดเลย",
+          "mâi khəəi khít ləəi",
+          "한 번도 생각해 본 적 없다"
+        ],
+        [
+          "งานแต่ง",
+          "ngaan-dtɛ̀ng",
+          "결혼식"
+        ]
+      ],
+      "note": "ไม่เคย + 동사 + เลยว่า(~라고는 단 한 번도 ...해 본 적 없다) 경험 부정 강조.",
       "id": "GR140"
     },
     {
