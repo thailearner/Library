@@ -1861,6 +1861,51 @@
       background: rgba(255, 255, 255, 0.10);
     }
 
+
+    /* 파스텔 연노랑(#fff9d6 / #fee8a9) 등 밝은 포인트 테마 고대비 가독성 */
+    .is-light-accent .btn-primary {
+      color: #3A311C;
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 4px 12px rgba(138, 118, 66, 0.14);
+    }
+    .is-light-accent .tab-btn.active {
+      color: #3A311C;
+      border-color: var(--border-strong);
+      box-shadow: 0 3px 9px rgba(138, 118, 66, 0.14);
+    }
+    .is-light-accent .sub-pill.active {
+      background: var(--btn-grad);
+      color: #3A311C;
+      border-color: var(--border-strong);
+    }
+    .is-light-accent .pattern-num-badge {
+      background: var(--accent-light);
+      color: #3A311C;
+      border: 1px solid var(--border);
+    }
+    .is-light-accent .pat-chip.active {
+      background: var(--accent-pale);
+      color: #3A311C;
+      border-color: var(--border-strong);
+    }
+    .is-light-accent .pat-chip.active .num {
+      color: var(--accent-deep);
+    }
+    .is-light-accent .ep-card.pair-home-card {
+      border-left: 3.5px solid var(--accent-light);
+    }
+    .is-light-accent .ep-bar-fill {
+      background: linear-gradient(90deg, #FEE8A9 0%, #D9BE6C 100%);
+    }
+    .is-light-accent .ep-dot.partial {
+      background: #E8CF7F;
+    }
+    .is-light-accent .progress-pill {
+      background: rgba(255, 249, 214, 0.92);
+      color: #3A311C;
+      border-color: var(--border-strong);
+    }
+
   </style>
 </head>
 <body>
@@ -2129,6 +2174,7 @@
       tab: 'patterns',        // 'patterns' | 'episodes' | 'review' | 'videos'
       patternId: 'ALL',
       pairId: 'ALL',
+      workId: 'ALL',
       ep: 1,
       reviewMode: 'unlearned' // 'unlearned' | 'bookmarked' | 'learned'
     };
@@ -2172,6 +2218,7 @@
     const ctrlSizeToggle = $('ctrlSizeToggle');
     const ctrlYoutubeExt = $('ctrlYoutubeExt');
     const tabPatterns = $('tabPatterns');
+    const tabEpisodes = $('tabEpisodes');
     const toolsBar = $('toolsBar');
     const searchInput = $('searchInput');
     const btnSearchClear = $('btnSearchClear');
@@ -2227,7 +2274,7 @@
          '--accent','--accent-deep','--accent-light','--accent-pale','--accent-tint',
          '--btn-grad','--banner-grad','--ink','--ink-muted','--ink-soft',
          '--ok','--ok-soft','--star'].forEach(k => root.removeProperty(k));
-        document.documentElement.classList.remove('is-dark-theme');
+        document.documentElement.classList.remove('is-dark-theme', 'is-light-accent');
         metaThemeColor.setAttribute('content', '#F2EFE9');
         return;
       }
@@ -2251,6 +2298,7 @@
       root.setProperty('--ok-soft', t.okSoft);
       root.setProperty('--star', t.star);
       document.documentElement.classList.toggle('is-dark-theme', Boolean(t.isDark));
+      document.documentElement.classList.toggle('is-light-accent', Boolean(t.isLightAccent));
       metaThemeColor.setAttribute('content', t.bg);
     }
 
@@ -2360,7 +2408,8 @@
             btn.style.height = (d.spineH || 95) + '%';
             btn.style.background = d.spineBg || d.spineColor || '#8A7763';
             btn.setAttribute('aria-label', d.titleEn + ' 책 선택');
-            btn.innerHTML = '<span class="spine-title">' + escHtml(d.titleEn) + '</span>';
+            const titleStyle = d.spineTextColor ? ' style="color:' + escHtml(d.spineTextColor) + ';text-shadow:none;"' : '';
+            btn.innerHTML = '<span class="spine-title"' + titleStyle + '>' + escHtml(d.titleEn) + '</span>';
             btn.addEventListener('click', e => {
               e.stopPropagation();
               if (selectedBookId === d.id) {
@@ -2724,7 +2773,7 @@
       const partCount = d.episodes.reduce((acc, e) => acc + e.parts.length, 0);
       const epRows = Math.ceil(epCount / 4);
 
-      setHeroCover(d.cover, d.coverPos || '50% 25%', d.titleEn + ' 커버 이미지');
+      setHeroCover(d.coverDataUri || d.cover, d.coverPos || '50% 25%', d.titleEn + ' 커버 이미지');
       dramaTitleEn.textContent = d.titleEn;
       dramaTitleTh.textContent = d.titleTh;
       homeProgressPill.textContent = '익힘 ' + c.learnedCount + ' / ' + c.total;
@@ -2735,10 +2784,45 @@
       dramaHomeFooter.innerHTML = escHtml(d.titleEn) + ' <span class="th">' + escHtml(d.titleTh) + '</span> 패턴 학습 | ㅇㅣㄹ ㅇㅕ';
 
       const isPairsMode = d.layoutMode === 'pairs' && Array.isArray(d.pairs);
-      homeEpGrid.classList.toggle('is-pairs', isPairsMode);
-      homeEpLabel.textContent = isPairsMode ? '세 쌍의 대화 바로가기' : '에피소드별 패턴 보기';
+      const isWorksMode = d.layoutMode === 'works' && Array.isArray(d.works);
+      homeEpGrid.classList.toggle('is-pairs', isPairsMode || isWorksMode);
+      homeEpLabel.textContent = isWorksMode ? '작품별 모아보기' : (isPairsMode ? '세 쌍의 대화 바로가기' : '에피소드별 패턴 보기');
 
-      if (isPairsMode) {
+      if (isWorksMode) {
+        homeEpSub.textContent = '총 ' + d.works.length + '작품 · ' + c.total + '장면';
+        homeVideosDesc.textContent = '총 ' + d.works.length + '작품 · ' + partCount + '파트 본편';
+        const frag = document.createDocumentFragment();
+        d.works.forEach(wk => {
+          const wScenes = d.scenes.filter(s => s.work === wk.id);
+          const wLearned = wScenes.filter(s => c.learnedSet.has(s.id)).length;
+          const pct = wScenes.length ? Math.round((wLearned / wScenes.length) * 100) : 0;
+          const dotCls = wLearned === 0 ? '' : (wLearned === wScenes.length ? 'done' : 'partial');
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'ep-card pair-home-card';
+          btn.innerHTML =
+            '<div class="pair-row-top">' +
+              '<div class="pair-row-left">' +
+                '<span class="ep-num">' + escHtml(wk.label) + '</span>' +
+                '<span class="pair-th-sub">' + escHtml(wk.sub || '') + '</span>' +
+              '</div>' +
+              '<span class="pair-row-right">' +
+                '<span>장면 ' + wScenes.length + '</span>' +
+                '<span class="ep-dot ' + dotCls + '"></span>' +
+                '<span>▸</span>' +
+              '</span>' +
+            '</div>' +
+            '<div class="ep-bar"><div class="ep-bar-fill" style="width:' + pct + '%"></div></div>';
+          btn.addEventListener('click', () => {
+            navigateTo({ view: 'study', dramaId: d.id, tab: 'episodes', workId: wk.id, patternId: 'ALL' }, true);
+          });
+          frag.appendChild(btn);
+        });
+        homeEpGrid.innerHTML = '';
+        homeEpGrid.appendChild(frag);
+        return;
+      } else if (isPairsMode) {
         const mainPairs = d.pairs.filter(p => p.main);
         homeEpSub.textContent = '클릭 시 바로 이동 · 총 ' + epCount + '화';
         const frag = document.createDocumentFragment();
@@ -2855,7 +2939,7 @@
       card.innerHTML =
         '<div class="card-header">' +
           '<div class="card-tags">' +
-            '<span class="tag-ep">EP.' + s.ep + ' · ' + fmtTime(s.sec) + '</span>' +
+            '<span class="tag-ep">' + (s.workLabel ? escHtml(s.workLabel) + ' · ' : '') + 'EP.' + s.ep + ' · ' + fmtTime(s.sec) + '</span>' +
             '<span class="tag-spk' + spkCls + '">' + escHtml(s.spk) + '</span>' +
             '<span class="tag-pat"><b>' + escHtml(pat.id) + '</b> <span class="th">' + escHtml(pat.th) + '</span></span>' +
           '</div>' +
@@ -2954,35 +3038,66 @@
 
     function renderPairDrawer() {
       const d = currentDrama;
-      if (!d || d.layoutMode !== 'pairs' || !Array.isArray(d.pairs)) return;
-      const activePair = d.pairs.find(p => p.id === nav.pairId);
-      pairDrawerTitleText.textContent = '인물 조합 (' + (activePair ? activePair.label : '전체 ' + d.pairs.length + '쌍') + ')';
+      const isWorks = d && d.layoutMode === 'works' && Array.isArray(d.works);
+      const isPairs = d && d.layoutMode === 'pairs' && Array.isArray(d.pairs);
+      if (!isWorks && !isPairs) return;
+
       const frag = document.createDocumentFragment();
-
-      const allBtn = document.createElement('button');
-      allBtn.type = 'button';
-      allBtn.className = 'pat-chip' + (nav.pairId === 'ALL' ? ' active' : '');
-      allBtn.innerHTML = '<span class="num">전체</span><span>모든 조합</span>';
-      allBtn.addEventListener('click', () => {
-        nav.pairId = 'ALL';
-        pairDrawerOpen = false;
-        renderStudy();
-      });
-      frag.appendChild(allBtn);
-
-      d.pairs.forEach(p => {
-        const cnt = d.scenes.filter(s => s.pair === p.id).length;
-        const b = document.createElement('button');
-        b.type = 'button';
-        b.className = 'pat-chip' + (nav.pairId === p.id ? ' active' : '');
-        b.innerHTML = '<span>' + escHtml(p.label) + '</span><span class="num">' + cnt + '</span>';
-        b.addEventListener('click', () => {
-          nav.pairId = p.id;
+      if (isWorks) {
+        const activeWork = d.works.find(w => w.id === nav.workId);
+        pairDrawerTitleText.textContent = '작품별 필터 (' + (activeWork ? activeWork.short : '전체 ' + d.works.length + '작품') + ')';
+        const allBtn = document.createElement('button');
+        allBtn.type = 'button';
+        allBtn.className = 'pat-chip' + (nav.workId === 'ALL' ? ' active' : '');
+        allBtn.innerHTML = '<span class="num">전체</span><span>모든 작품</span>';
+        allBtn.addEventListener('click', () => {
+          nav.workId = 'ALL';
           pairDrawerOpen = false;
           renderStudy();
         });
-        frag.appendChild(b);
-      });
+        frag.appendChild(allBtn);
+
+        d.works.forEach(w => {
+          const cnt = d.scenes.filter(s => s.work === w.id).length;
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'pat-chip' + (nav.workId === w.id ? ' active' : '');
+          b.innerHTML = '<span>' + escHtml(w.short) + '</span><span class="num">' + cnt + '</span>';
+          b.addEventListener('click', () => {
+            nav.workId = w.id;
+            pairDrawerOpen = false;
+            renderStudy();
+          });
+          frag.appendChild(b);
+        });
+      } else {
+        const activePair = d.pairs.find(p => p.id === nav.pairId);
+        pairDrawerTitleText.textContent = '인물 조합 (' + (activePair ? activePair.label : '전체 ' + d.pairs.length + '쌍') + ')';
+        const allBtn = document.createElement('button');
+        allBtn.type = 'button';
+        allBtn.className = 'pat-chip' + (nav.pairId === 'ALL' ? ' active' : '');
+        allBtn.innerHTML = '<span class="num">전체</span><span>모든 조합</span>';
+        allBtn.addEventListener('click', () => {
+          nav.pairId = 'ALL';
+          pairDrawerOpen = false;
+          renderStudy();
+        });
+        frag.appendChild(allBtn);
+
+        d.pairs.forEach(p => {
+          const cnt = d.scenes.filter(s => s.pair === p.id).length;
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'pat-chip' + (nav.pairId === p.id ? ' active' : '');
+          b.innerHTML = '<span>' + escHtml(p.label) + '</span><span class="num">' + cnt + '</span>';
+          b.addEventListener('click', () => {
+            nav.pairId = p.id;
+            pairDrawerOpen = false;
+            renderStudy();
+          });
+          frag.appendChild(b);
+        });
+      }
 
       pairDrawerContent.innerHTML = '';
       pairDrawerContent.appendChild(frag);
@@ -3044,7 +3159,9 @@
       const isVideoTab = nav.tab === 'videos';
       toolsBar.classList.toggle('is-hidden', isVideoTab);
       const isPairsMode = d.layoutMode === 'pairs' && Array.isArray(d.pairs);
-      pairDrawer.classList.toggle('is-hidden', !isPairsMode || nav.tab !== 'patterns');
+      const isWorksMode = d.layoutMode === 'works' && Array.isArray(d.works);
+      tabEpisodes.textContent = isWorksMode ? '모아보기' : '에피소드';
+      pairDrawer.classList.toggle('is-hidden', !(isPairsMode || isWorksMode) || nav.tab !== 'patterns');
       patternDrawer.classList.toggle('is-hidden', nav.tab !== 'patterns');
       subFilterBar.classList.toggle('is-hidden', nav.tab !== 'episodes' && nav.tab !== 'review');
 
@@ -3052,11 +3169,14 @@
 
       if (nav.tab === 'patterns') {
         const activePairObj = isPairsMode ? d.pairs.find(p => p.id === nav.pairId) : null;
+        const activeWorkObj = isWorksMode ? d.works.find(w => w.id === nav.workId) : null;
         const baseTitle = nav.patternId === 'ALL'
           ? '전체 패턴 (' + d.patterns.length + '개)'
           : nav.patternId + ' ' + (PATTERN_MAP[nav.patternId] ? PATTERN_MAP[nav.patternId].th : '');
-        studyTitle.textContent = activePairObj ? activePairObj.label + ' · ' + baseTitle : baseTitle;
-        if (isPairsMode) renderPairDrawer();
+        studyTitle.textContent = activeWorkObj
+          ? activeWorkObj.short + ' · ' + baseTitle
+          : (activePairObj ? activePairObj.label + ' · ' + baseTitle : baseTitle);
+        if (isPairsMode || isWorksMode) renderPairDrawer();
         renderPatternDrawer();
 
         const targetPatterns = nav.patternId === 'ALL' ? d.patterns : (PATTERN_MAP[nav.patternId] ? [PATTERN_MAP[nav.patternId]] : d.patterns);
@@ -3066,6 +3186,7 @@
           const matched = d.scenes.filter(s =>
             s.p === p.id &&
             (!isPairsMode || nav.pairId === 'ALL' || s.pair === nav.pairId) &&
+            (!isWorksMode || nav.workId === 'ALL' || s.work === nav.workId) &&
             matchesSearch(s, qNorm)
           );
           if (!matched.length) return;
@@ -3091,25 +3212,60 @@
           contentList.appendChild(frag);
         }
       } else if (nav.tab === 'episodes') {
-        studyTitle.textContent = 'EP.' + nav.ep + ' 패턴 학습';
-        const subFrag = document.createDocumentFragment();
-        d.episodes.forEach(epObj => {
-          const ep = epObj.ep;
-          const b = document.createElement('button');
-          b.type = 'button';
-          b.className = 'sub-pill ep-font' + (nav.ep === ep ? ' active' : '');
-          b.textContent = 'EP.' + ep;
-          b.addEventListener('click', () => {
-            nav.ep = ep;
+        let matched = [];
+        if (isWorksMode) {
+          const activeWorkObj = d.works.find(w => w.id === nav.workId);
+          studyTitle.textContent = activeWorkObj ? activeWorkObj.label + ' 모아보기' : '전체 작품 모아보기';
+          const subFrag = document.createDocumentFragment();
+          const allBtn = document.createElement('button');
+          allBtn.type = 'button';
+          allBtn.className = 'sub-pill' + (nav.workId === 'ALL' ? ' active' : '');
+          allBtn.textContent = '전체 (' + d.scenes.length + ')';
+          allBtn.addEventListener('click', () => {
+            nav.workId = 'ALL';
             openExpId = null;
             renderStudy();
           });
-          subFrag.appendChild(b);
-        });
-        subFilterBar.innerHTML = '';
-        subFilterBar.appendChild(subFrag);
+          subFrag.appendChild(allBtn);
 
-        const matched = d.scenes.filter(s => s.ep === nav.ep && matchesSearch(s, qNorm));
+          d.works.forEach(w => {
+            const cnt = d.scenes.filter(s => s.work === w.id).length;
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'sub-pill' + (nav.workId === w.id ? ' active' : '');
+            b.textContent = w.short + ' (' + cnt + ')';
+            b.addEventListener('click', () => {
+              nav.workId = w.id;
+              openExpId = null;
+              renderStudy();
+            });
+            subFrag.appendChild(b);
+          });
+          subFilterBar.innerHTML = '';
+          subFilterBar.appendChild(subFrag);
+
+          matched = d.scenes.filter(s => (nav.workId === 'ALL' || s.work === nav.workId) && matchesSearch(s, qNorm));
+        } else {
+          studyTitle.textContent = 'EP.' + nav.ep + ' 패턴 학습';
+          const subFrag = document.createDocumentFragment();
+          d.episodes.forEach(epObj => {
+            const ep = epObj.ep;
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'sub-pill ep-font' + (nav.ep === ep ? ' active' : '');
+            b.textContent = 'EP.' + ep;
+            b.addEventListener('click', () => {
+              nav.ep = ep;
+              openExpId = null;
+              renderStudy();
+            });
+            subFrag.appendChild(b);
+          });
+          subFilterBar.innerHTML = '';
+          subFilterBar.appendChild(subFrag);
+
+          matched = d.scenes.filter(s => s.ep === nav.ep && matchesSearch(s, qNorm));
+        }
         resultCount.textContent = matched.length + '개 장면';
         if (!matched.length) {
           contentList.innerHTML = '<div class="empty-state">조건에 맞는 장면이 없습니다.</div>';
@@ -3177,14 +3333,14 @@
           ).join('');
           box.innerHTML =
             '<div class="ep-video-head">' +
-              '<div class="ep-video-title">EP.' + epObj.ep + '</div>' +
+              '<div class="ep-video-title">' + escHtml(epObj.label || ('EP.' + epObj.ep)) + '</div>' +
               '<span class="section-sub">' + totalParts + '파트 본편</span>' +
             '</div>' +
             '<div class="ep-video-parts">' + partsHtml + '</div>';
 
           box.querySelectorAll('.part-play-btn').forEach(btn => {
             btn.addEventListener('click', () => {
-              const lbl = 'EP.' + btn.dataset.ep + ' (' + btn.dataset.part + '/' + btn.dataset.total + ') 전체 재생';
+              const lbl = (epObj.label || ('EP.' + btn.dataset.ep)) + ' (' + btn.dataset.part + '/' + btn.dataset.total + ') 전체 재생';
               playVideoAt(btn.dataset.vid, 0, null, lbl);
             });
           });
@@ -3214,7 +3370,7 @@
       try {
         const drama = await loadDramaData(dramaId);
         setActiveDrama(drama);
-        navigateTo({ view: 'dramaHome', dramaId: drama.id, ep: 1, patternId: 'ALL', pairId: 'ALL' }, true);
+        navigateTo({ view: 'dramaHome', dramaId: drama.id, ep: 1, patternId: 'ALL', pairId: 'ALL', workId: 'ALL' }, true);
       } catch (e) {
         alert('드라마 데이터를 불러오지 못했습니다. 네트워크를 확인해 주세요.');
       }
@@ -3350,7 +3506,7 @@
 
     $('btnAllPatterns').addEventListener('click', () => {
       if (!currentDrama) return;
-      navigateTo({ view: 'study', dramaId: currentDrama.id, tab: 'patterns', patternId: 'ALL', pairId: 'ALL' }, true);
+      navigateTo({ view: 'study', dramaId: currentDrama.id, tab: 'patterns', patternId: 'ALL', pairId: 'ALL', workId: 'ALL' }, true);
     });
 
     $('btnContinue').addEventListener('click', () => {
@@ -3358,7 +3514,7 @@
       const dst = getDramaState(currentDrama.id);
       const target = (dst.lastSceneId && SCENE_MAP[dst.lastSceneId]) || currentDrama.scenes[0];
       if (!target) return;
-      navigateTo({ view: 'study', dramaId: currentDrama.id, tab: 'patterns', patternId: target.p }, true);
+      navigateTo({ view: 'study', dramaId: currentDrama.id, tab: 'patterns', patternId: target.p, pairId: 'ALL', workId: 'ALL' }, true);
       const lbl = 'EP.' + target.ep + ' (' + target.part + '/' + getPartCountForEp(target.ep) + ') · ' + fmtTime(target.sec) + ' · ' + target.spk;
       playVideoAt(target.vid, target.sec, target.id, lbl);
     });
