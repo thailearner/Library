@@ -2409,7 +2409,7 @@
             btn.style.background = d.spineBg || d.spineColor || '#8A7763';
             btn.setAttribute('aria-label', d.titleEn + ' 책 선택');
             const titleStyle = d.spineTextColor ? ' style="color:' + escHtml(d.spineTextColor) + ';text-shadow:none;"' : '';
-            btn.innerHTML = '<span class="spine-title"' + titleStyle + '>' + escHtml(d.titleEn) + '</span>';
+            btn.innerHTML = '<span class="spine-title"' + titleStyle + '>' + escHtml(d.spineTitle || d.titleEn) + '</span>';
             btn.addEventListener('click', e => {
               e.stopPropagation();
               if (selectedBookId === d.id) {

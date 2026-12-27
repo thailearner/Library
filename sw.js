@@ -1,4 +1,4 @@
-const CACHE_NAME = 'library-thai-pwa-v8';
+const CACHE_NAME = 'library-thai-pwa-v12';
 const PRECACHE_ASSETS = [
   './index.html',
   './manifest.webmanifest',
@@ -9,12 +9,14 @@ const PRECACHE_ASSETS = [
   './data/us.js',
   './data/girl-rules.js',
   './data/kapook-ciize.js',
+  './data/enemies-with-benefits.js',
   './covers/loyal-pin.jpg',
   './covers/whale-store.jpg',
   './covers/pluto.jpg',
   './covers/us.jpg',
   './covers/girl-rules.jpg',
   './covers/kapook-ciize.jpg',
+  './covers/enemies-with-benefits.jpg',
   './icons/icon-512.png',
   './icons/icon-192.png',
   './icons/apple-touch-icon.png',
