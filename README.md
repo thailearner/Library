@@ -1,4 +1,4 @@
-# Library · 시청각자료실 (v2)
+# Library · 시청각자료실 (v3)
 
 태국 드라마 4편(*The Loyal Pin*, *Whale Store xoxo*, *Pluto*, *Us*)의 핵심 태국어 회화 패턴 162개와 실제 본편 장면 790개(총 50화 · 201파트)를 Kinfolk 에디토리얼 무드로 통합한 정적 PWA 웹앱입니다.
 
@@ -8,7 +8,7 @@
 .
 ├── index.html               # 통합 앱 엔진 (Kinfolk Library 서재 → 드라마 홈 → 학습 화면)
 ├── manifest.webmanifest     # 통합 PWA 매니페스트 (start_url: ./index.html)
-├── sw.js                    # 통합 서비스 워커 (v2 · covers/data 네트워크 우선 갱신 + 4단계 폴백)
+├── sw.js                    # 통합 서비스 워커 (v3 · covers/data 네트워크 우선 갱신 + 4단계 폴백)
 ├── covers/
 │   ├── loyal-pin.jpg
 │   ├── whale-store.jpg

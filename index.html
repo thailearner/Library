@@ -359,8 +359,9 @@
       min-height: 106px;
       display: flex;
       align-items: flex-end;
-      padding: 16px 5px 0 5px;
+      padding: 16px 4px 0 4px;
       gap: 1.5px;
+      overflow: hidden;
       background:
         linear-gradient(180deg,
           rgba(33, 31, 28, 0.085) 0%,
@@ -587,7 +588,7 @@
       position: relative;
       width: 100%;
       aspect-ratio: 16 / 9;
-      background: linear-gradient(135deg, #E2D5BE 0%, #F1E9D9 52%, #D7C6A8 100%);
+      background: var(--bg);
       overflow: clip;
     }
 
@@ -598,6 +599,13 @@
       object-position: 50% 25%;
       display: block;
       filter: saturate(0.95) contrast(0.99);
+      opacity: 1;
+      transition: opacity 0.16s ease;
+    }
+
+    .hero-img.is-loading {
+      opacity: 0;
+      transition: none;
     }
 
     .hero-fade {
@@ -2123,15 +2131,21 @@
     }
 
     const SHELF_SPECS = [
-      { items: ['stackA','n','n','n','n','n','n','n','n','n','n','n','n','n'], seed: 17 },
-      { items: ['n','n','n','n','n','n','n','n','n','n','n','n','n','n','n','n'], seed: 37 },
-      { items: ['n','n','n','n','n','n','n','n','n','n','n','stackB','n','n'], seed: 61 },
-      { items: ['n','n','n','n','n','n','n','n','n','n','n','n','n','n','n','n'], seed: 89 },
+      { stack: 'stackA', stackPos: 'start', stackW: 40, seed: 17 },
+      { stack: null,     stackPos: null,    stackW: 0,  seed: 37 },
+      { stack: 'stackB', stackPos: 'end',   stackW: 36, seed: 61 },
+      { stack: null,     stackPos: null,    stackW: 0,  seed: 89 },
     ];
 
     function buildBookcase() {
       libVolumeCount.textContent = String(CATALOG.length).padStart(2, '0') + ' Volumes';
       bookcaseFrame.innerHTML = '';
+
+      // 책장 실제 가로 폭 측정 (패딩/테두리 제외) — 얇은 책 권수를 자동으로 늘려 끝까지 꽉 채움
+      const frameInnerW = bookcaseFrame.clientWidth > 80
+        ? (bookcaseFrame.clientWidth - 22)
+        : 276;
+      const GAP = 1.5;
 
       const byShelf = [[], [], [], []];
       CATALOG.forEach((d, idx) => {
@@ -2143,18 +2157,53 @@
         const bay = document.createElement('div');
         bay.className = 'shelf-bay';
 
-        const seq = spec.items.slice();
-        const shelfDramas = byShelf[sIdx].slice().sort((a, b) => (a.slot || 0) - (b.slot || 0));
-        shelfDramas.forEach((d, j) => {
-          const pos = Math.min(seq.length, Math.max(0, typeof d.slot === 'number' ? d.slot : (2 + j * 3)));
-          seq.splice(pos, 0, { drama: d });
-        });
-
         let rand = spec.seed;
         const nextR = () => { rand = (rand * 9301 + 49297) % 233280; return rand / 233280; };
 
+        const shelfDramas = byShelf[sIdx].slice().sort((a, b) => (a.slot || 0) - (b.slot || 0));
+        let fixedW = spec.stack ? (spec.stackW + GAP) : 0;
+        shelfDramas.forEach(d => { fixedW += (d.spineW || 20) + GAP; });
+
+        // 남은 가로 폭을 얇은 책(5~10px) 권수로 촘촘하게 끝까지 채우기
+        const fillers = [];
+        let usedW = fixedW;
+        while (usedW + 7.5 <= frameInnerW && fillers.length < 60) {
+          const w = Math.floor(5 + nextR() * 5.8); // 5px ~ 10px 얇은 두께 유지
+          const h = Math.floor(64 + nextR() * 29);
+          const c = NEUTRAL_PALETTE[Math.floor(nextR() * NEUTRAL_PALETTE.length)];
+          const leanRoll = nextR();
+          const lean = leanRoll > 0.94 ? (nextR() > 0.5 ? 'lean-r' : 'lean-l') : '';
+          if (usedW + w + GAP > frameInnerW + 2) {
+            const rem = Math.floor(frameInnerW - usedW);
+            if (rem >= 5) {
+              fillers.push({ w: rem, h, c, lean: '' });
+              usedW += rem + GAP;
+            }
+            break;
+          }
+          fillers.push({ w, h, c, lean });
+          usedW += w + GAP;
+        }
+
+        // 시퀀스 조립: 얇은 책들 사이에 드라마 책(비율 위치)과 수평 더미 배치
+        const seq = fillers.map(f => ({ filler: f }));
+        shelfDramas.forEach((d, j) => {
+          const ratio = typeof d.slot === 'number'
+            ? Math.min(0.86, Math.max(0.08, d.slot / 14))
+            : Math.min(0.82, 0.2 + j * 0.28);
+          const pos = Math.min(seq.length, Math.max(0, Math.round(seq.length * ratio)));
+          seq.splice(pos, 0, { drama: d });
+        });
+
+        if (spec.stack === 'stackA' && spec.stackPos === 'start') {
+          seq.unshift({ stack: 'stackA' });
+        } else if (spec.stack === 'stackB' && spec.stackPos === 'end') {
+          const insertAt = Math.max(0, seq.length - 3);
+          seq.splice(insertAt, 0, { stack: 'stackB' });
+        }
+
         seq.forEach(item => {
-          if (typeof item === 'object' && item.drama) {
+          if (item.drama) {
             const d = item.drama;
             const btn = document.createElement('button');
             btn.type = 'button';
@@ -2174,18 +2223,15 @@
               }
             });
             bay.appendChild(btn);
-          } else if (item === 'stackA' || item === 'stackB') {
-            bay.insertAdjacentHTML('beforeend', makeStackHTML(item));
+          } else if (item.stack) {
+            bay.insertAdjacentHTML('beforeend', makeStackHTML(item.stack));
           } else {
-            const w = Math.floor(5.5 + nextR() * 7.5);
-            const h = Math.floor(64 + nextR() * 29);
-            const c = NEUTRAL_PALETTE[Math.floor(nextR() * NEUTRAL_PALETTE.length)];
+            const f = item.filler;
             const div = document.createElement('div');
-            div.className = 'spine';
-            if (nextR() > 0.92) div.classList.add(nextR() > 0.5 ? 'lean-r' : 'lean-l');
-            div.style.width = w + 'px';
-            div.style.height = h + '%';
-            div.style.background = c;
+            div.className = 'spine' + (f.lean ? ' ' + f.lean : '');
+            div.style.width = f.w + 'px';
+            div.style.height = f.h + '%';
+            div.style.background = f.c;
             bay.appendChild(div);
           }
         });
@@ -2240,8 +2286,15 @@
         '<circle cx="' + x2 + '" cy="' + y2 + '" r="2.2" fill="' + (d.spineColor || '#211F1C') + '"/>';
     }
 
+    let resizeTimer = null;
     window.addEventListener('resize', () => {
-      if (nav.view === 'library' && selectedBookId) positionPlacardAndLine(selectedBookId);
+      if (nav.view === 'library') {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+          buildBookcase();
+          if (selectedBookId) positionPlacardAndLine(selectedBookId);
+        }, 80);
+      }
     });
 
     // ==================== YouTube IFrame API ====================
@@ -2443,6 +2496,79 @@
       return { total, learnedCount, unlearnedCount, bookmarkCount, learnedSet, bmSet };
     }
 
+    let heroLoadToken = 0;
+    const preloadedCovers = {};
+    function preloadAllCovers() {
+      CATALOG.forEach(item => {
+        if (!item.cover || preloadedCovers[item.cover]) return;
+        const img = new Image();
+        img.decoding = 'async';
+        img.src = item.cover;
+        preloadedCovers[item.cover] = img;
+      });
+    }
+
+    function clearHeroCover() {
+      heroLoadToken++;
+      heroImg.classList.add('is-loading');
+      heroImg.removeAttribute('src');
+      heroImg.dataset.loadedSrc = '';
+    }
+
+    function setHeroCover(src, pos, alt) {
+      const token = ++heroLoadToken;
+      heroImg.style.objectPosition = pos || '50% 25%';
+      heroImg.alt = alt || '드라마 커버 이미지';
+
+      if (heroImg.dataset.loadedSrc === src && heroImg.complete && heroImg.naturalWidth > 0) {
+        heroImg.classList.remove('is-loading');
+        return;
+      }
+
+      // 직전 드라마 커버 잔상 차단: 버퍼 즉시 비우고 새 이미지 디코딩 완료 후 노출
+      heroImg.classList.add('is-loading');
+      heroImg.removeAttribute('src');
+      heroImg.dataset.loadedSrc = '';
+
+      const loader = preloadedCovers[src] || new Image();
+      if (!loader.src) loader.src = src;
+
+      const reveal = () => {
+        if (token !== heroLoadToken) return;
+        heroImg.src = src;
+        heroImg.dataset.loadedSrc = src;
+        requestAnimationFrame(() => {
+          if (token === heroLoadToken) heroImg.classList.remove('is-loading');
+        });
+      };
+
+      if (loader.complete && loader.naturalWidth > 0) {
+        if (typeof loader.decode === 'function') {
+          loader.decode().then(reveal).catch(reveal);
+        } else {
+          reveal();
+        }
+      } else {
+        const fresh = new Image();
+        fresh.decoding = 'async';
+        fresh.onload = () => {
+          preloadedCovers[src] = fresh;
+          if (typeof fresh.decode === 'function') {
+            fresh.decode().then(reveal).catch(reveal);
+          } else {
+            reveal();
+          }
+        };
+        fresh.onerror = () => {
+          if (token === heroLoadToken) {
+            heroImg.src = src;
+            heroImg.classList.remove('is-loading');
+          }
+        };
+        fresh.src = src;
+      }
+    }
+
     function renderDramaHome() {
       if (!currentDrama) return;
       const d = currentDrama;
@@ -2451,9 +2577,7 @@
       const partCount = d.episodes.reduce((acc, e) => acc + e.parts.length, 0);
       const epRows = Math.ceil(epCount / 4);
 
-      heroImg.src = d.cover;
-      heroImg.style.objectPosition = d.coverPos || '50% 25%';
-      heroImg.alt = d.titleEn + ' 커버 이미지';
+      setHeroCover(d.cover, d.coverPos || '50% 25%', d.titleEn + ' 커버 이미지');
       dramaTitleEn.textContent = d.titleEn;
       dramaTitleTh.textContent = d.titleTh;
       homeProgressPill.textContent = '익힘 ' + c.learnedCount + ' / ' + c.total;
@@ -2870,11 +2994,13 @@
       if (nav.view === 'library') {
         if (wasStudy) { stopVideo(); stopTTS(); }
         searchInput.value = '';
+        clearHeroCover();
         applyDramaTheme(null);
         document.title = 'Library · 시청각자료실';
         dramaHomeView.classList.add('is-hidden');
         studyView.classList.add('is-hidden');
         libraryView.classList.remove('is-hidden');
+        buildBookcase();
         clearSelection();
       } else {
         if (!currentDrama || currentDrama.id !== nav.dramaId) {
@@ -2890,10 +3016,10 @@
         if (nav.view === 'dramaHome') {
           if (wasStudy) { stopVideo(); stopTTS(); }
           searchInput.value = '';
+          renderDramaHome();
           libraryView.classList.add('is-hidden');
           studyView.classList.add('is-hidden');
           dramaHomeView.classList.remove('is-hidden');
-          renderDramaHome();
         } else {
           libraryView.classList.add('is-hidden');
           dramaHomeView.classList.add('is-hidden');
@@ -3105,6 +3231,7 @@
     // 초기화
     searchInput.value = '';
     buildBookcase();
+    preloadAllCovers();
     try { history.replaceState({ view: 'library' }, '', ''); } catch (e) {}
 
     // Service Worker 등록 (홈 화면 재실행 시 자동 갱신 및 캐시 우회 점검)
