@@ -1736,35 +1736,129 @@
 
     .sig-line .th { font-family: 'Sarabun', sans-serif; }
   
-    /* Girl Rules 3쌍 홈 카드 & 인물 조합 아코디언 */
+    /* Girl Rules 3쌍 홈 카드(1열 폭 맞춤) & 다크 테마 고대비 가독성 */
     .ep-grid.is-pairs {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
     }
     .ep-card.pair-home-card {
-      padding: 13px 8px;
-      text-align: center;
-      align-items: center;
-    }
-    .ep-card.pair-home-card .ep-top {
-      justify-content: center;
-      gap: 6px;
       width: 100%;
+      padding: 13px 15px;
+      gap: 7px;
+      text-align: left;
+      align-items: stretch;
+    }
+    .ep-card.pair-home-card .pair-row-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      width: 100%;
+    }
+    .ep-card.pair-home-card .pair-row-left {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      min-width: 0;
     }
     .ep-card.pair-home-card .ep-num {
       font-family: 'Noto Sans KR', sans-serif;
-      font-size: 13.5px;
+      font-size: 15px;
       font-weight: 700;
     }
     .ep-card.pair-home-card .pair-th-sub {
       font-family: 'Sarabun', sans-serif;
-      font-size: 11px;
+      font-size: 12.5px;
       color: var(--ink-muted);
-      margin-top: 2px;
+    }
+    .ep-card.pair-home-card .pair-row-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      flex-shrink: 0;
     }
     .search-input {
       width: 100%;
       min-width: 0;
+    }
+
+    /* 다크 테마 전용 고대비 보정 (기존 밝은 4개 드라마에는 영향 없음) */
+    .is-dark-theme .hero-img {
+      filter: sepia(0.28) hue-rotate(-24deg) saturate(1.35) contrast(1.04) brightness(0.86);
+    }
+    .is-dark-theme .btn-lib-float,
+    .is-dark-theme .progress-pill {
+      background: rgba(26, 12, 15, 0.80);
+      color: #FFF6F7;
+      border-color: rgba(244, 186, 195, 0.52);
+    }
+    .is-dark-theme .progress-pill::before {
+      background: #E87A8B;
+    }
+    .is-dark-theme .title-en {
+      color: #FFE4E8;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+    }
+    .is-dark-theme .title-th {
+      color: #F7CFD5;
+    }
+    .is-dark-theme .btn-secondary,
+    .is-dark-theme .btn-home,
+    .is-dark-theme .study-pill,
+    .is-dark-theme .now-playing-text,
+    .is-dark-theme .drawer-toggle,
+    .is-dark-theme .quick-title,
+    .is-dark-theme .ep-num,
+    .is-dark-theme .tts-btn,
+    .is-dark-theme .exp-btn,
+    .is-dark-theme .part-ext-link,
+    .is-dark-theme .ep-video-title,
+    .is-dark-theme .exp-block-label,
+    .is-dark-theme .pair-row-right {
+      color: #F7CFD5;
+    }
+    .is-dark-theme .sent-roman,
+    .is-dark-theme .pattern-banner-roman,
+    .is-dark-theme .vocab-chip .rm,
+    .is-dark-theme .pat-chip .num,
+    .is-dark-theme .pair-th-sub {
+      color: #E8A6B1;
+    }
+    .is-dark-theme .tag-ep {
+      color: #FFE4E8;
+      background: rgba(185, 59, 77, 0.28);
+      border-color: rgba(244, 186, 195, 0.35);
+    }
+    .is-dark-theme .tag-spk {
+      color: #F7CFD5;
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .is-dark-theme .tag-spk.alt {
+      color: #E3C8CD;
+      background: rgba(255, 255, 255, 0.05);
+    }
+    .is-dark-theme .ctrl-btn.active {
+      color: #FFE4E8;
+      border-color: #F4BAC3;
+      background: rgba(185, 59, 77, 0.32);
+    }
+    .is-dark-theme .scene-card.is-learned {
+      background: #222620;
+      border-color: rgba(156, 224, 178, 0.42);
+    }
+    .is-dark-theme .btn-reset {
+      color: #F7CFD5;
+      border-color: rgba(244, 186, 195, 0.45);
+    }
+    .is-dark-theme .ep-dot {
+      background: rgba(255, 255, 255, 0.24);
+    }
+    .is-dark-theme .ep-bar {
+      background: rgba(255, 255, 255, 0.10);
     }
 
   </style>
@@ -2133,6 +2227,7 @@
          '--accent','--accent-deep','--accent-light','--accent-pale','--accent-tint',
          '--btn-grad','--banner-grad','--ink','--ink-muted','--ink-soft',
          '--ok','--ok-soft','--star'].forEach(k => root.removeProperty(k));
+        document.documentElement.classList.remove('is-dark-theme');
         metaThemeColor.setAttribute('content', '#F2EFE9');
         return;
       }
@@ -2155,6 +2250,7 @@
       root.setProperty('--ok', t.ok);
       root.setProperty('--ok-soft', t.okSoft);
       root.setProperty('--star', t.star);
+      document.documentElement.classList.toggle('is-dark-theme', Boolean(t.isDark));
       metaThemeColor.setAttribute('content', t.bg);
     }
 
@@ -2656,15 +2752,20 @@
           btn.type = 'button';
           btn.className = 'ep-card pair-home-card';
           btn.innerHTML =
-            '<div class="ep-top">' +
-              '<span class="ep-num">' + escHtml(pair.label) + '</span>' +
-              '<span class="ep-dot ' + dotCls + '"></span>' +
+            '<div class="pair-row-top">' +
+              '<div class="pair-row-left">' +
+                '<span class="ep-num">' + escHtml(pair.label) + '</span>' +
+                '<span class="pair-th-sub">' + escHtml(pair.sub || '') + '</span>' +
+              '</div>' +
+              '<span class="pair-row-right">' +
+                '<span>장면 ' + pScenes.length + '</span>' +
+                '<span class="ep-dot ' + dotCls + '"></span>' +
+                '<span>▸</span>' +
+              '</span>' +
             '</div>' +
-            '<div class="pair-th-sub">' + escHtml(pair.sub || '') + '</div>' +
-            '<div class="ep-meta">장면 ' + pScenes.length + '</div>' +
             '<div class="ep-bar"><div class="ep-bar-fill" style="width:' + pct + '%"></div></div>';
           btn.addEventListener('click', () => {
-            navigateTo({ view: 'study', dramaId: d.id, tab: 'patterns', patternId: 'ALL', pairId: 'ALL', pairId: pair.id }, true);
+            navigateTo({ view: 'study', dramaId: d.id, tab: 'patterns', patternId: 'ALL', pairId: pair.id }, true);
           });
           frag.appendChild(btn);
         });
