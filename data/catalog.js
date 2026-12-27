@@ -75,5 +75,22 @@ window.LIBRARY_CATALOG = [
     "layoutMode": "pairs",
     "totalScenes": 141,
     "totalPatterns": 40
+  },
+  {
+    "id": "kapook-ciize",
+    "titleEn": "Kapook•Ciize",
+    "titleTh": "กระปุก • ไซซี",
+    "shelf": 2,
+    "slot": 11,
+    "spineColor": "#FEE8A9",
+    "spineBg": "linear-gradient(90deg, #E2CFA0 0%, #FFF9D6 28%, #FEE8A9 82%, #D4BF8C 100%)",
+    "spineTextColor": "#3B311B",
+    "spineW": 20,
+    "spineH": 98,
+    "cover": "./covers/kapook-ciize.jpg",
+    "dataFile": "./data/kapook-ciize.js",
+    "layoutMode": "works",
+    "totalScenes": 67,
+    "totalPatterns": 24
   }
 ];
