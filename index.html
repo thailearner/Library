@@ -1735,6 +1735,38 @@
     }
 
     .sig-line .th { font-family: 'Sarabun', sans-serif; }
+  
+    /* Girl Rules 3쌍 홈 카드 & 인물 조합 아코디언 */
+    .ep-grid.is-pairs {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .ep-card.pair-home-card {
+      padding: 13px 8px;
+      text-align: center;
+      align-items: center;
+    }
+    .ep-card.pair-home-card .ep-top {
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+    }
+    .ep-card.pair-home-card .ep-num {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+    .ep-card.pair-home-card .pair-th-sub {
+      font-family: 'Sarabun', sans-serif;
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+    .search-input {
+      width: 100%;
+      min-width: 0;
+    }
+
   </style>
 </head>
 <body>
@@ -1804,7 +1836,7 @@
 
         <section class="ep-section" aria-label="에피소드별 패턴 보기">
           <div class="section-head">
-            <div class="section-label">에피소드별 패턴 보기</div>
+            <div id="homeEpLabel" class="section-label">에피소드별 패턴 보기</div>
             <div id="homeEpSub" class="section-sub"></div>
           </div>
           <div id="homeEpGrid" class="ep-grid"></div>
@@ -1881,6 +1913,14 @@
           </div>
           <div id="resultCount" class="result-count"></div>
         </div>
+      </div>
+
+      <div id="pairDrawer" class="drawer-box is-hidden">
+        <button type="button" id="btnPairDrawerToggle" class="drawer-toggle">
+          <span id="pairDrawerTitleText">인물 조합 바로가기</span>
+          <span id="pairDrawerArrow">▾</span>
+        </button>
+        <div id="pairDrawerContent" class="drawer-content is-hidden"></div>
       </div>
 
       <div id="patternDrawer" class="drawer-box is-hidden">
@@ -1994,12 +2034,14 @@
       dramaId: null,
       tab: 'patterns',        // 'patterns' | 'episodes' | 'review' | 'videos'
       patternId: 'ALL',
+      pairId: 'ALL',
       ep: 1,
       reviewMode: 'unlearned' // 'unlearned' | 'bookmarked' | 'learned'
     };
 
     let selectedBookId = null;
     let drawerOpen = false;
+    let pairDrawerOpen = false;
     let openExpId = null;
     let currentPlaying = { vid: null, sec: 0, sceneId: null, label: '' };
 
@@ -2042,6 +2084,11 @@
     const btnToggleRoman = $('btnToggleRoman');
     const btnToggleKo = $('btnToggleKo');
     const resultCount = $('resultCount');
+    const homeEpLabel = $('homeEpLabel');
+    const pairDrawer = $('pairDrawer');
+    const pairDrawerTitleText = $('pairDrawerTitleText');
+    const pairDrawerContent = $('pairDrawerContent');
+    const pairDrawerArrow = $('pairDrawerArrow');
     const patternDrawer = $('patternDrawer');
     const drawerTitleText = $('drawerTitleText');
     const drawerContent = $('drawerContent');
@@ -2082,6 +2129,10 @@
     function applyDramaTheme(drama) {
       const root = document.documentElement.style;
       if (!drama || !drama.theme) {
+        ['--bg','--surface','--surface-soft','--border','--border-strong',
+         '--accent','--accent-deep','--accent-light','--accent-pale','--accent-tint',
+         '--btn-grad','--banner-grad','--ink','--ink-muted','--ink-soft',
+         '--ok','--ok-soft','--star'].forEach(k => root.removeProperty(k));
         metaThemeColor.setAttribute('content', '#F2EFE9');
         return;
       }
@@ -2587,6 +2638,41 @@
       homeVideosDesc.textContent = '총 ' + epCount + '화 · ' + partCount + '파트 본편';
       dramaHomeFooter.innerHTML = escHtml(d.titleEn) + ' <span class="th">' + escHtml(d.titleTh) + '</span> 패턴 학습 | ㅇㅣㄹ ㅇㅕ';
 
+      const isPairsMode = d.layoutMode === 'pairs' && Array.isArray(d.pairs);
+      homeEpGrid.classList.toggle('is-pairs', isPairsMode);
+      homeEpLabel.textContent = isPairsMode ? '세 쌍의 대화 바로가기' : '에피소드별 패턴 보기';
+
+      if (isPairsMode) {
+        const mainPairs = d.pairs.filter(p => p.main);
+        homeEpSub.textContent = '클릭 시 바로 이동 · 총 ' + epCount + '화';
+        const frag = document.createDocumentFragment();
+        mainPairs.forEach(pair => {
+          const pScenes = d.scenes.filter(s => s.pair === pair.id);
+          const pLearned = pScenes.filter(s => c.learnedSet.has(s.id)).length;
+          const pct = pScenes.length ? Math.round((pLearned / pScenes.length) * 100) : 0;
+          const dotCls = pLearned === 0 ? '' : (pLearned === pScenes.length ? 'done' : 'partial');
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'ep-card pair-home-card';
+          btn.innerHTML =
+            '<div class="ep-top">' +
+              '<span class="ep-num">' + escHtml(pair.label) + '</span>' +
+              '<span class="ep-dot ' + dotCls + '"></span>' +
+            '</div>' +
+            '<div class="pair-th-sub">' + escHtml(pair.sub || '') + '</div>' +
+            '<div class="ep-meta">장면 ' + pScenes.length + '</div>' +
+            '<div class="ep-bar"><div class="ep-bar-fill" style="width:' + pct + '%"></div></div>';
+          btn.addEventListener('click', () => {
+            navigateTo({ view: 'study', dramaId: d.id, tab: 'patterns', patternId: 'ALL', pairId: 'ALL', pairId: pair.id }, true);
+          });
+          frag.appendChild(btn);
+        });
+        homeEpGrid.innerHTML = '';
+        homeEpGrid.appendChild(frag);
+        return;
+      }
+
       homeEpGrid.style.setProperty('--ep-rows', String(epRows));
       const frag = document.createDocumentFragment();
       d.episodes.forEach(epObj => {
@@ -2765,6 +2851,44 @@
       return normalizeForSearch(hay).includes(qNorm);
     }
 
+    function renderPairDrawer() {
+      const d = currentDrama;
+      if (!d || d.layoutMode !== 'pairs' || !Array.isArray(d.pairs)) return;
+      const activePair = d.pairs.find(p => p.id === nav.pairId);
+      pairDrawerTitleText.textContent = '인물 조합 (' + (activePair ? activePair.label : '전체 ' + d.pairs.length + '쌍') + ')';
+      const frag = document.createDocumentFragment();
+
+      const allBtn = document.createElement('button');
+      allBtn.type = 'button';
+      allBtn.className = 'pat-chip' + (nav.pairId === 'ALL' ? ' active' : '');
+      allBtn.innerHTML = '<span class="num">전체</span><span>모든 조합</span>';
+      allBtn.addEventListener('click', () => {
+        nav.pairId = 'ALL';
+        pairDrawerOpen = false;
+        renderStudy();
+      });
+      frag.appendChild(allBtn);
+
+      d.pairs.forEach(p => {
+        const cnt = d.scenes.filter(s => s.pair === p.id).length;
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'pat-chip' + (nav.pairId === p.id ? ' active' : '');
+        b.innerHTML = '<span>' + escHtml(p.label) + '</span><span class="num">' + cnt + '</span>';
+        b.addEventListener('click', () => {
+          nav.pairId = p.id;
+          pairDrawerOpen = false;
+          renderStudy();
+        });
+        frag.appendChild(b);
+      });
+
+      pairDrawerContent.innerHTML = '';
+      pairDrawerContent.appendChild(frag);
+      pairDrawerContent.classList.toggle('is-hidden', !pairDrawerOpen);
+      pairDrawerArrow.textContent = pairDrawerOpen ? '▴' : '▾';
+    }
+
     function renderPatternDrawer() {
       const d = currentDrama;
       drawerTitleText.textContent = '핵심 패턴 바로가기 (' + d.patterns.length + '개)';
@@ -2776,6 +2900,7 @@
       allBtn.addEventListener('click', () => {
         nav.patternId = 'ALL';
         drawerOpen = false;
+      pairDrawerOpen = false;
         renderStudy();
       });
       frag.appendChild(allBtn);
@@ -2817,22 +2942,31 @@
 
       const isVideoTab = nav.tab === 'videos';
       toolsBar.classList.toggle('is-hidden', isVideoTab);
+      const isPairsMode = d.layoutMode === 'pairs' && Array.isArray(d.pairs);
+      pairDrawer.classList.toggle('is-hidden', !isPairsMode || nav.tab !== 'patterns');
       patternDrawer.classList.toggle('is-hidden', nav.tab !== 'patterns');
       subFilterBar.classList.toggle('is-hidden', nav.tab !== 'episodes' && nav.tab !== 'review');
 
       contentList.innerHTML = '';
 
       if (nav.tab === 'patterns') {
-        studyTitle.textContent = nav.patternId === 'ALL'
+        const activePairObj = isPairsMode ? d.pairs.find(p => p.id === nav.pairId) : null;
+        const baseTitle = nav.patternId === 'ALL'
           ? '전체 패턴 (' + d.patterns.length + '개)'
           : nav.patternId + ' ' + (PATTERN_MAP[nav.patternId] ? PATTERN_MAP[nav.patternId].th : '');
+        studyTitle.textContent = activePairObj ? activePairObj.label + ' · ' + baseTitle : baseTitle;
+        if (isPairsMode) renderPairDrawer();
         renderPatternDrawer();
 
         const targetPatterns = nav.patternId === 'ALL' ? d.patterns : (PATTERN_MAP[nav.patternId] ? [PATTERN_MAP[nav.patternId]] : d.patterns);
         let shown = 0;
         const frag = document.createDocumentFragment();
         targetPatterns.forEach(p => {
-          const matched = d.scenes.filter(s => s.p === p.id && matchesSearch(s, qNorm));
+          const matched = d.scenes.filter(s =>
+            s.p === p.id &&
+            (!isPairsMode || nav.pairId === 'ALL' || s.pair === nav.pairId) &&
+            matchesSearch(s, qNorm)
+          );
           if (!matched.length) return;
           const banner = document.createElement('div');
           banner.className = 'pattern-banner';
@@ -2979,7 +3113,7 @@
       try {
         const drama = await loadDramaData(dramaId);
         setActiveDrama(drama);
-        navigateTo({ view: 'dramaHome', dramaId: drama.id, ep: 1, patternId: 'ALL' }, true);
+        navigateTo({ view: 'dramaHome', dramaId: drama.id, ep: 1, patternId: 'ALL', pairId: 'ALL' }, true);
       } catch (e) {
         alert('드라마 데이터를 불러오지 못했습니다. 네트워크를 확인해 주세요.');
       }
@@ -3115,7 +3249,7 @@
 
     $('btnAllPatterns').addEventListener('click', () => {
       if (!currentDrama) return;
-      navigateTo({ view: 'study', dramaId: currentDrama.id, tab: 'patterns', patternId: 'ALL' }, true);
+      navigateTo({ view: 'study', dramaId: currentDrama.id, tab: 'patterns', patternId: 'ALL', pairId: 'ALL' }, true);
     });
 
     $('btnContinue').addEventListener('click', () => {
@@ -3153,6 +3287,10 @@
       });
     });
 
+    $('btnPairDrawerToggle').addEventListener('click', () => {
+      pairDrawerOpen = !pairDrawerOpen;
+      renderPairDrawer();
+    });
     $('btnDrawerToggle').addEventListener('click', () => {
       drawerOpen = !drawerOpen;
       renderPatternDrawer();
