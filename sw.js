@@ -1,4 +1,4 @@
-const CACHE_NAME = 'library-thai-pwa-v1';
+const CACHE_NAME = 'library-thai-pwa-v2';
 const PRECACHE_ASSETS = [
   './index.html',
   './manifest.webmanifest',
@@ -43,10 +43,10 @@ function offlineFallbackHtml() {
     '<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8">',
     '<meta name="viewport" content="width=device-width,initial-scale=1">',
     '<title>Library · 시청각자료실</title>',
-    '<style>body{margin:0;min-height:100dvh;display:flex;align-items:center;justify-content:center;background:#ECE8DF;color:#23211E;font-family:-apple-system,sans-serif;text-align:center;padding:24px;}',
-    '.box{background:#FAF8F4;border:1px solid rgba(35,33,30,0.16);border-radius:16px;padding:28px 22px;max-width:340px;width:100%;}',
-    'h1{font-size:18px;margin:0 0 8px;color:#23211E;}p{font-size:13px;color:#6C675E;margin:0 0 18px;line-height:1.5;}',
-    'button{background:#2D2A26;color:#FAF8F4;border:0;border-radius:10px;padding:10px 20px;font-size:13px;font-weight:600;cursor:pointer;}</style>',
+    '<style>body{margin:0;min-height:100dvh;display:flex;align-items:center;justify-content:center;background:#F2EFE9;color:#211F1C;font-family:-apple-system,sans-serif;text-align:center;padding:24px;}',
+    '.box{background:#FAF8F4;border:1px solid rgba(33,31,28,0.16);border-radius:12px;padding:28px 22px;max-width:340px;width:100%;}',
+    'h1{font-size:18px;margin:0 0 8px;color:#211F1C;}p{font-size:13px;color:#706A61;margin:0 0 18px;line-height:1.5;}',
+    'button{background:#272522;color:#FAF8F4;border:0;border-radius:8px;padding:10px 20px;font-size:13px;font-weight:600;cursor:pointer;}</style>',
     '</head><body><div class="box"><h1>잠시 연결이 지연되고 있습니다</h1>',
     '<p>네트워크 상태를 확인한 뒤 아래 버튼을 눌러 다시 열어 주세요.</p>',
     '<button type="button" onclick="location.replace(\'./index.html\')">다시 시도</button></div></body></html>'
@@ -87,6 +87,7 @@ self.addEventListener('fetch', event => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
+  // 1) 페이지 진입(홈 화면 아이콘 실행 포함): 4단계 안전 폴백
   if (req.mode === 'navigate') {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE_NAME);
@@ -117,6 +118,28 @@ self.addEventListener('fetch', event => {
     return;
   }
 
+  // 2) 커버 이미지 & 드라마 데이터: 네트워크 우선(3.5초 타임아웃) -> 캐시 폴백
+  //    (같은 파일명으로 커버를 교체해도 예전 캐시에 묶이지 않고 바로 최신 이미지 반영)
+  if (/\/(covers|data)\//.test(url.pathname)) {
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE_NAME);
+      try {
+        const netRes = await fetchWithTimeout(new Request(req.url, { cache: 'no-cache' }), null, 3500);
+        if (netRes && netRes.ok && netRes.type === 'basic') {
+          const safeRes = await cleanResponse(netRes);
+          cache.put(req, safeRes.clone()).catch(() => {});
+          return safeRes;
+        }
+      } catch (e) {}
+
+      const cached = await cache.match(req, { ignoreSearch: true });
+      if (cached) return await cleanResponse(cached);
+      return new Response('', { status: 503, statusText: 'Offline' });
+    })());
+    return;
+  }
+
+  // 3) 아이콘·매니페스트 등 기타 정적 자산: 캐시 우선 + 정상(200) 응답만 저장
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
     const cached = await cache.match(req, { ignoreSearch: true });
