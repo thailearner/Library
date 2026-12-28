@@ -2108,6 +2108,61 @@
         font-size: 10.5px;
       }
     }
+
+    /* 대사 속 패턴 하이라이트 (킨포크 톤) */
+    .pat-hl {
+      background: transparent;
+      color: inherit;
+      border-bottom: 1.5px solid var(--accent, #8B6F56);
+      padding-bottom: 1px;
+      border-radius: 1px;
+    }
+
+    /* 작은 화면 점프 시 상단 영상 가림 방지 */
+    .scene-card {
+      scroll-margin-top: 250px;
+    }
+    @media (max-width: 480px) {
+      .scene-card {
+        scroll-margin-top: 280px;
+      }
+    }
+
+    /* 패턴 모아보기 중복 묶기 작품 칩 */
+    .ph-group-card {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--paper-rule, #DED7CB);
+      border-radius: 10px;
+      background: rgba(255,255,255,0.6);
+      overflow: hidden;
+    }
+    .ph-group-card .ph-item {
+      border: none;
+      border-radius: 0;
+      background: transparent;
+    }
+    .ph-group-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 0 12px 10px;
+    }
+    .ph-drama-jump {
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--paper-rule, #D8D1C5);
+      background: #F6F3EC;
+      color: #3D3833;
+      font-size: 11.5px;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .ph-drama-jump:hover {
+      background: #272522;
+      color: #FAF8F4;
+      border-color: #272522;
+    }
   </style>
 </head>
 <body>
@@ -2246,7 +2301,9 @@
           <div id="nowPlayingText" class="now-playing-text">재생 중인 장면 없음</div>
         </div>
         <div class="player-controls">
+          <button type="button" id="btnPrevScene" class="ctrl-btn">◂ 이전</button>
           <button type="button" id="ctrlLineTime" class="ctrl-btn">대사 시점</button>
+          <button type="button" id="btnNextScene" class="ctrl-btn">다음 ▸</button>
           <button type="button" id="ctrlBack3" class="ctrl-btn">-3초</button>
           <button type="button" id="ctrlPlayToggle" class="ctrl-btn primary">재생</button>
           <button type="button" id="ctrlFwd3" class="ctrl-btn">+3초</button>
@@ -3132,6 +3189,18 @@
       return found ? found.parts.length : 4;
     }
 
+    function highlightPatternInThai(sentenceTh, patternTh) {
+      const safe = escHtml(sentenceTh);
+      if (!patternTh) return safe;
+      const cleanPat = String(patternTh).replace(/\([^)]*\)/g, '');
+      const tokens = Array.from(new Set(
+        (cleanPat.match(/[\u0E00-\u0E7F]{2,}/g) || [])
+      )).sort((a, b) => b.length - a.length);
+      if (!tokens.length) return safe;
+      const re = new RegExp('(' + tokens.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'g');
+      return safe.replace(re, '<mark class="pat-hl">$1</mark>');
+    }
+
     function buildSceneCard(s, c) {
       const pat = PATTERN_MAP[s.p];
       const isLearned = c.learnedSet.has(s.id);
@@ -3174,7 +3243,7 @@
           '</div>' +
         '</div>' +
         '<button type="button" class="sentence-box" aria-label="이 장면 재생">' +
-          '<div class="sent-th">' + escHtml(s.th) + '</div>' +
+          '<div class="sent-th">' + highlightPatternInThai(s.th, pat ? pat.th : '') + '</div>' +
           '<div class="sent-roman' + (pr.hideRoman ? ' masked-text' : '') + '">' + escHtml(s.roman) + '</div>' +
           '<div class="sent-ko' + (pr.hideKo ? ' masked-text' : '') + '">' + escHtml(s.ko) + '</div>' +
         '</button>' +
@@ -3954,6 +4023,23 @@
       renderStudy();
     });
 
+        function stepScene(delta) {
+      if (!currentDrama) return;
+      const list = pendingRenderItems.filter(it => it.type === 'scene').map(it => it.scene);
+      const pool = list.length ? list : (currentDrama.scenes || []);
+      if (!pool.length) return;
+      let idx = currentPlaying.sceneId ? pool.findIndex(s => s.id === currentPlaying.sceneId) : -1;
+      if (idx < 0) idx = delta > 0 ? 0 : pool.length - 1;
+      else idx = Math.max(0, Math.min(pool.length - 1, idx + delta));
+      const target = pool[idx];
+      if (!target) return;
+      const lbl = 'EP.' + target.ep + ' (' + target.part + '/' + getPartCountForEp(target.ep) + ') · ' + fmtTime(target.sec) + ' · ' + target.spk;
+      playVideoAt(target.vid, target.sec, target.id, lbl);
+      ensureSceneRenderedAndScroll(target.id);
+    }
+    $('btnPrevScene').addEventListener('click', () => stepScene(-1));
+    $('btnNextScene').addEventListener('click', () => stepScene(1));
+
     $('ctrlLineTime').addEventListener('click', () => {
       if (!currentPlaying.vid) return;
       try {
@@ -4236,39 +4322,80 @@
           if (!q) return true;
           return item.hay.includes(qLow) || item.hay.includes(qNorm);
         });
-        metaEl.textContent = '총 ' + hits.length + '개 패턴';
-        if (!hits.length) {
+        // 동일 패턴(th 기준) 묶기
+        const groupedMap = new Map();
+        hits.forEach(item => {
+          const key = item.pattern.th;
+          if (!groupedMap.has(key)) {
+            groupedMap.set(key, {
+              th: item.pattern.th,
+              roman: item.pattern.roman,
+              ko: item.pattern.ko,
+              totalScenes: 0,
+              entries: []
+            });
+          }
+          const g = groupedMap.get(key);
+          g.totalScenes += item.sceneCount;
+          g.entries.push(item);
+        });
+        const groups = Array.from(groupedMap.values());
+        metaEl.textContent = '총 ' + groups.length + '개 패턴 (' + hits.length + '개 작품별 항목)';
+        if (!groups.length) {
           resEl.innerHTML = '<div class="empty-state">조건에 맞는 패턴이 없습니다.</div>';
           return;
         }
+        async function jumpToDramaPattern(dramaId, patternId) {
+          try {
+            const drama = await loadDramaData(dramaId);
+            setActiveDrama(drama);
+            panel.classList.add('is-hidden');
+            btn.classList.remove('is-open');
+            btn.setAttribute('aria-expanded', 'false');
+            navigateTo({ view: 'study', dramaId: drama.id, tab: 'patterns', patternId: patternId, pairId: 'ALL', workId: 'ALL' }, true);
+          } catch (e) {}
+        }
         const frag = document.createDocumentFragment();
-        hits.forEach(item => {
-          const p = item.pattern;
+        groups.forEach(g => {
+          const wrap = document.createElement('div');
+          wrap.className = 'ph-group-card';
+          const isSingle = g.entries.length === 1;
           const b = document.createElement('button');
           b.type = 'button';
           b.className = 'ph-item';
           b.innerHTML =
             '<div class="ph-item-top">' +
-              '<span class="ph-drama-tag">' + escHtml(item.dramaTitle) + '</span>' +
-              '<span class="ph-num">' + escHtml(p.id) + '</span>' +
-              '<span class="ph-th">' + escHtml(p.th) + '</span>' +
-              '<span class="ph-roman">' + escHtml(p.roman) + '</span>' +
+              (isSingle
+                ? '<span class="ph-drama-tag">' + escHtml(g.entries[0].dramaTitle) + '</span><span class="ph-num">' + escHtml(g.entries[0].pattern.id) + '</span>'
+                : '<span class="ph-drama-tag">' + g.entries.length + '개 작품</span>') +
+              '<span class="ph-th">' + escHtml(g.th) + '</span>' +
+              '<span class="ph-roman">' + escHtml(g.roman) + '</span>' +
             '</div>' +
             '<div class="ph-ko">' +
-              '<span>' + escHtml(p.ko) + '</span>' +
-              '<span class="ph-cnt">' + item.sceneCount + '개 장면</span>' +
+              '<span>' + escHtml(g.ko) + '</span>' +
+              '<span class="ph-cnt">' + g.totalScenes + '개 장면' + (isSingle ? '' : ' ▾') + '</span>' +
             '</div>';
-          b.addEventListener('click', async () => {
-            try {
-              const drama = await loadDramaData(item.dramaId);
-              setActiveDrama(drama);
-              panel.classList.add('is-hidden');
-              btn.classList.remove('is-open');
-              btn.setAttribute('aria-expanded', 'false');
-              navigateTo({ view: 'study', dramaId: drama.id, tab: 'patterns', patternId: p.id, pairId: 'ALL', workId: 'ALL' }, true);
-            } catch (e) {}
-          });
-          frag.appendChild(b);
+          wrap.appendChild(b);
+
+          if (isSingle) {
+            b.addEventListener('click', () => jumpToDramaPattern(g.entries[0].dramaId, g.entries[0].pattern.id));
+          } else {
+            const chips = document.createElement('div');
+            chips.className = 'ph-group-chips is-hidden';
+            g.entries.forEach(ent => {
+              const cb = document.createElement('button');
+              cb.type = 'button';
+              cb.className = 'ph-drama-jump';
+              cb.textContent = ent.dramaTitle + ' (' + ent.sceneCount + ')';
+              cb.addEventListener('click', () => jumpToDramaPattern(ent.dramaId, ent.pattern.id));
+              chips.appendChild(cb);
+            });
+            wrap.appendChild(chips);
+            b.addEventListener('click', () => {
+              chips.classList.toggle('is-hidden');
+            });
+          }
+          frag.appendChild(wrap);
         });
         resEl.innerHTML = '';
         resEl.appendChild(frag);
