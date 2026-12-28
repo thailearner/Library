@@ -1906,6 +1906,75 @@
       border-color: var(--border-strong);
     }
 
+  
+    /* 책장 통합검색 (버튼 토글형 · Kinfolk 심미 유지) */
+    .lib-topbar-actions { display: inline-flex; align-items: center; gap: 6px; }
+    .lib-search-btn {
+      border: 1px solid var(--hairline-strong);
+      background: rgba(250, 248, 244, 0.55);
+      color: var(--lib-muted);
+      border-radius: 2px;
+      padding: 5px 10px;
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .lib-search-btn:hover, .lib-search-btn.is-open {
+      background: #272522;
+      color: #FAF8F4;
+      border-color: #272522;
+    }
+    .global-search-panel {
+      position: relative;
+      z-index: 18;
+      background: #FAF8F4;
+      border-bottom: 1px solid var(--hairline-strong);
+      padding: 12px 18px 14px;
+    }
+    .gs-input-row { position: relative; display: flex; align-items: center; }
+    .gs-input {
+      width: 100%;
+      padding: 9px 34px 9px 12px;
+      border: 1px solid rgba(33, 31, 28, 0.24);
+      border-radius: 4px;
+      background: #FFFFFF;
+      color: var(--lib-ink);
+      font-size: 13px;
+      outline: none;
+    }
+    .gs-input:focus { border-color: #272522; }
+    .gs-clear {
+      position: absolute; right: 7px;
+      border: none; background: #ECE8E0; color: #5C564E;
+      width: 22px; height: 22px; border-radius: 50%;
+      font-size: 12px; cursor: pointer; display: none;
+      align-items: center; justify-content: center;
+    }
+    .gs-clear.visible { display: inline-flex; }
+    .gs-meta { margin-top: 7px; font-size: 11px; color: var(--lib-muted); }
+    .gs-results {
+      margin-top: 9px; max-height: 340px; overflow-y: auto;
+      display: flex; flex-direction: column; gap: 7px;
+    }
+    .gs-card {
+      width: 100%; text-align: left; background: #FFFFFF;
+      border: 1px solid rgba(33, 31, 28, 0.13);
+      border-left: 3px solid var(--card-accent, #272522);
+      border-radius: 6px; padding: 9px 11px; cursor: pointer;
+    }
+    .gs-card:active { transform: scale(0.99); }
+    .gs-card-top {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 6px; margin-bottom: 4px; font-size: 10.5px; color: var(--lib-muted);
+    }
+    .gs-drama-badge { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; color: var(--lib-ink); }
+    .gs-dot { width: 7px; height: 7px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.18); display: inline-block; }
+    .gs-th { font-family: 'Sarabun', sans-serif; font-size: 15px; font-weight: 600; color: var(--lib-ink); line-height: 1.4; }
+    .gs-roman { font-size: 11px; color: #7A565B; margin-top: 2px; }
+    .gs-ko { font-size: 11.5px; color: var(--lib-muted); margin-top: 2px; line-height: 1.4; }
+    .gs-hl { background: #F4E6C3; color: #211F1C; padding: 0 2px; border-radius: 2px; }
   </style>
 </head>
 <body>
@@ -1918,8 +1987,20 @@
           <span class="lib-brand-sep" aria-hidden="true"></span>
           <span class="lib-brand-ko">시청각자료실</span>
         </button>
-        <button type="button" id="btnOpenBackup" class="lib-backup-btn">기록 백업</button>
+        <div class="lib-topbar-actions">
+          <button type="button" id="btnToggleGlobalSearch" class="lib-search-btn" aria-expanded="false">통합검색</button>
+          <button type="button" id="btnOpenBackup" class="lib-backup-btn">기록 백업</button>
+        </div>
       </header>
+
+      <div id="globalSearchPanel" class="global-search-panel is-hidden">
+        <div class="gs-input-row">
+          <input id="globalSearchInput" class="gs-input" type="search" placeholder="전 작품 태국어 · 로마자(성조 무시) · 한국어 통합검색">
+          <button id="globalSearchClear" class="gs-clear" type="button" aria-label="지우기">×</button>
+        </div>
+        <div id="globalSearchMeta" class="gs-meta"></div>
+        <div id="globalSearchResults" class="gs-results"></div>
+      </div>
 
       <div class="lib-editorial-strip">
         <span class="strip-left">Thai Pattern Archive</span>
@@ -3641,6 +3722,130 @@
         }).catch(() => {});
       });
     }
+  
+    // ==================== 책장 통합검색 (전 작품 지연 로딩 + 타임스탬프 바로 이동) ====================
+    (function initGlobalSearch() {
+      const btn = document.getElementById('btnToggleGlobalSearch');
+      const panel = document.getElementById('globalSearchPanel');
+      const input = document.getElementById('globalSearchInput');
+      const clearBtn = document.getElementById('globalSearchClear');
+      const metaEl = document.getElementById('globalSearchMeta');
+      const resEl = document.getElementById('globalSearchResults');
+      if (!btn || !panel || !input) return;
+
+      let allIndex = null;
+      let loadingAll = false;
+
+      function stripTone(str) {
+        return String(str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      }
+      function fmtTime(sec) {
+        const s = Math.max(0, Math.floor(sec || 0));
+        return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+      }
+      function hl(text, q) {
+        const safe = escHtml(text);
+        if (!q) return safe;
+        try {
+          const re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+          return safe.replace(re, '<span class="gs-hl">$1</span>');
+        } catch (e) { return safe; }
+      }
+
+      async function ensureAllLoaded() {
+        if (allIndex) return allIndex;
+        if (loadingAll) return null;
+        loadingAll = true;
+        metaEl.textContent = '전 작품 데이터를 불러오는 중...';
+        await Promise.allSettled(CATALOG.map(c => loadDramaData(c.id)));
+        const list = [];
+        CATALOG.forEach(c => {
+          const d = window.DRAMA_DATA && window.DRAMA_DATA[c.id];
+          if (!d || !Array.isArray(d.scenes)) return;
+          d.scenes.forEach(s => {
+            const vocabFlat = (s.vocab || []).map(v => Array.isArray(v) ? v.join(' ') : '').join(' ');
+            list.push({
+              dramaId: c.id,
+              dramaEn: c.titleEn,
+              spineColor: c.spineColor || '#272522',
+              scene: s,
+              hay: (s.th + ' ' + stripTone(s.roman) + ' ' + s.ko + ' ' + stripTone(vocabFlat) + ' ' + c.titleEn).toLowerCase()
+            });
+          });
+        });
+        allIndex = list;
+        loadingAll = false;
+        return allIndex;
+      }
+
+      async function runGlobalSearch(rawQ) {
+        const q = (rawQ || '').trim();
+        clearBtn.classList.toggle('visible', q.length > 0);
+        const idx = await ensureAllLoaded();
+        if (!idx) return;
+        if (!q) {
+          metaEl.textContent = '총 ' + CATALOG.length + '개 작품 · ' + idx.length + '개 장면 통합검색 가능';
+          resEl.innerHTML = '';
+          return;
+        }
+        const qLow = q.toLowerCase();
+        const qNorm = stripTone(q);
+        const hits = idx.filter(item => item.hay.includes(qLow) || item.hay.includes(qNorm));
+        const dramasHit = new Set(hits.map(h => h.dramaId)).size;
+        metaEl.textContent = hits.length > 0
+          ? '총 ' + hits.length + '개 장면 (' + dramasHit + '개 작품)' + (hits.length > 60 ? ' · 상위 60개 표시' : '')
+          : '일치하는 대사가 없습니다.';
+
+        resEl.innerHTML = hits.slice(0, 60).map(h => {
+          const s = h.scene;
+          return '<button type="button" class="gs-card" style="--card-accent:' + escHtml(h.spineColor) + ';" data-did="' + escHtml(h.dramaId) + '" data-sid="' + escHtml(s.id) + '">' +
+            '<div class="gs-card-top">' +
+              '<span class="gs-drama-badge"><span class="gs-dot" style="background:' + escHtml(h.spineColor) + ';"></span>' + escHtml(h.dramaEn) + '</span>' +
+              '<span>EP.' + escHtml(s.ep) + ' · ' + fmtTime(s.sec) + ' · ' + escHtml(s.spk) + ' →</span>' +
+            '</div>' +
+            '<div class="gs-th">' + hl(s.th, q) + '</div>' +
+            '<div class="gs-roman">' + hl(s.roman, q) + '</div>' +
+            '<div class="gs-ko">' + hl(s.ko, q) + '</div>' +
+          '</button>';
+        }).join('');
+
+        resEl.querySelectorAll('.gs-card').forEach(card => {
+          card.addEventListener('click', async () => {
+            const did = card.dataset.did;
+            const sid = card.dataset.sid;
+            try {
+              const drama = await loadDramaData(did);
+              setActiveDrama(drama);
+              const sc = (drama.scenes || []).find(x => x.id === sid);
+              panel.classList.add('is-hidden');
+              btn.classList.remove('is-open');
+              btn.setAttribute('aria-expanded', 'false');
+              navigateTo({ view: 'study', dramaId: drama.id, tab: 'episode', ep: sc ? sc.ep : 1, patternId: 'ALL', pairId: 'ALL', workId: 'ALL' }, true);
+              if (sc) {
+                setTimeout(() => {
+                  playVideoAt(sc.vid, sc.sec, sc.id, 'EP.' + sc.ep + (sc.part ? ' [' + sc.part + ']' : '') + ' · ' + sc.spk);
+                  const el = document.querySelector('.scene-card[data-scene-id="' + sc.id + '"]');
+                  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }, 220);
+              }
+            } catch (e) {}
+          });
+        });
+      }
+
+      btn.addEventListener('click', () => {
+        const isHidden = panel.classList.toggle('is-hidden');
+        btn.classList.toggle('is-open', !isHidden);
+        btn.setAttribute('aria-expanded', String(!isHidden));
+        if (!isHidden) {
+          input.focus();
+          runGlobalSearch(input.value);
+        }
+      });
+
+      input.addEventListener('input', e => runGlobalSearch(e.target.value));
+      clearBtn.addEventListener('click', () => { input.value = ''; runGlobalSearch(''); input.focus(); });
+    })();
   </script>
 </body>
 </html>
