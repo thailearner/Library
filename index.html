@@ -3820,7 +3820,7 @@
               panel.classList.add('is-hidden');
               btn.classList.remove('is-open');
               btn.setAttribute('aria-expanded', 'false');
-              navigateTo({ view: 'study', dramaId: drama.id, tab: 'episode', ep: sc ? sc.ep : 1, patternId: 'ALL', pairId: 'ALL', workId: 'ALL' }, true);
+              navigateTo({ view: 'study', dramaId: drama.id, tab: 'episodes', ep: sc ? sc.ep : 1, patternId: 'ALL', pairId: 'ALL', workId: (sc && sc.work) ? sc.work : 'ALL' }, true);
               if (sc) {
                 setTimeout(() => {
                   playVideoAt(sc.vid, sc.sec, sc.id, 'EP.' + sc.ep + (sc.part ? ' [' + sc.part + ']' : '') + ' · ' + sc.spk);

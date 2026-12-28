@@ -1,4 +1,4 @@
-const CACHE_NAME = 'library-thai-pwa-v15';
+const CACHE_NAME = 'library-thai-pwa-v16';
 const PRECACHE_ASSETS = [
   './index.html',
   './manifest.webmanifest',
