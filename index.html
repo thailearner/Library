@@ -4716,10 +4716,11 @@
           if (!q) return true;
           return item.hay.includes(qLow) || item.hay.includes(qNorm);
         });
-        // 동일 패턴(th 기준) 묶기
+        // 동일 패턴(표준화된 th 기준) 묶기
+        const normPatKey = (s) => String(s || '').replace(/\s+/g, ' ').replace(/มั้ย/g, 'ไหม').trim();
         const groupedMap = new Map();
         hits.forEach(item => {
-          const key = item.pattern.th;
+          const key = normPatKey(item.pattern.th);
           if (!groupedMap.has(key)) {
             groupedMap.set(key, {
               th: item.pattern.th,
