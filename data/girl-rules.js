@@ -402,40 +402,40 @@ window.DRAMA_DATA["girl-rules"] = {
   "patterns": [
     {
       "id": "01",
-      "th": "กลับมา + 동사",
-      "roman": "klàp maa + V",
+      "th": "กลับมา...",
+      "roman": "klàp maa...",
       "ko": "돌아와서 ~하다",
       "formula": "กลับมา (glàp maa) + 동사",
       "nuance": ""
     },
     {
       "id": "02",
-      "th": "~กว่า / ~มากกว่า",
-      "roman": "~ kwàa / mâak kwàa",
+      "th": "...กว่า / ...มากกว่า",
+      "roman": "...kwàa / mâak kwàa",
       "ko": "~보다 더 ~하다",
       "formula": "형용사/동사 + กว่า (gwàa) + 비교대상",
       "nuance": ""
     },
     {
       "id": "03",
-      "th": "กำลัง + 동사 (+ อยู่)",
-      "roman": "kam-lang + V (+ yùu)",
+      "th": "กำลัง...(อยู่)",
+      "roman": "kam-lang...(yùu)",
       "ko": "지금 ~하는 중이야",
       "formula": "กำลัง (gam-lang) + 동사 + (อยู่)",
       "nuance": ""
     },
     {
       "id": "04",
-      "th": "~ก็เลย~",
-      "roman": "~ kô-loei ~",
+      "th": "...ก็เลย...",
+      "roman": "...kô-loei...",
       "ko": "그래서 ~했어",
       "formula": "원인 + ก็เลย (gɔ̂ɔ-ləəi) + 결과",
       "nuance": ""
     },
     {
       "id": "05",
-      "th": "~ก็ได้",
-      "roman": "~ kô-dâi",
+      "th": "...ก็ได้",
+      "roman": "...kô-dâi",
       "ko": "~해도 돼 / ~라도 괜찮아",
       "formula": "동사/명사 + ก็ได้ (gɔ̂ɔ-dâi)",
       "nuance": ""
@@ -450,24 +450,24 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "id": "07",
-      "th": "~จะได้~",
-      "roman": "~ jà-dâi ~",
+      "th": "...จะได้...",
+      "roman": "...jà-dâi...",
       "ko": "~할 수 있도록 / 그래야 ~하지",
       "formula": "동사 A + จะได้ (jà-dâi) + 동사 B",
       "nuance": ""
     },
     {
       "id": "08",
-      "th": "~ดีกว่า",
-      "roman": "~ dii kwàa",
+      "th": "...ดีกว่า",
+      "roman": "...dii kwàa",
       "ko": "~하는 게 낫겠어",
       "formula": "동사구 + ดีกว่า (dii gwàa)",
       "nuance": ""
     },
     {
       "id": "09",
-      "th": "ต้อง + 동사",
-      "roman": "tông + V",
+      "th": "ต้อง...",
+      "roman": "tông...",
       "ko": "~해야 해 / 틀림없이 ~할 거야",
       "formula": "ต้อง (dtɔ̂ɔng) + 동사",
       "nuance": ""
@@ -490,192 +490,192 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "id": "12",
-      "th": "ทำให้ + 대상 + 상태/동사",
-      "roman": "tham-hâi + O + Adj/V",
+      "th": "ทำให้...상태 / ...",
+      "roman": "tham-hâi...Adj / ...",
       "ko": "~를 ~하게 만들다",
       "formula": "ทำให้ (tham-hâi) + 대상 + 상태/동사",
       "nuance": ""
     },
     {
       "id": "13",
-      "th": "ทำไม (ต้อง/ถึง) + 동사",
-      "roman": "tham-mai (tông/thǔeng) + V",
+      "th": "ทำไม (ต้อง / ถึง)...",
+      "roman": "tham-mai (tông / thǔeng)...",
       "ko": "왜 (꼭) ~해?",
       "formula": "ทำไม (tham-mai) + (ต้อง/ถึง) + 동사",
       "nuance": ""
     },
     {
       "id": "14",
-      "th": "น่าจะ + 동사/형용사",
-      "roman": "nâa-jà + V/Adj",
+      "th": "น่าจะ... / ...",
+      "roman": "nâa-jà... / ...dj",
       "ko": "~일 것 같아",
       "formula": "น่าจะ (nâa-jà) + 동사/형용사",
       "nuance": ""
     },
     {
       "id": "15",
-      "th": "~ยังไง / ~ได้ยังไง",
-      "roman": "~ yang-ngai / dâi yang-ngai",
+      "th": "...ยังไง / ...ได้ยังไง",
+      "roman": "...yang-ngai / dâi yang-ngai",
       "ko": "어떻게 ~해? / 어떻게 ~할 수 있어?",
       "formula": "동사 + ยังไง (yang-ngai) / ได้ยังไง",
       "nuance": ""
     },
     {
       "id": "16",
-      "th": "ลอง + 동사 + ดู",
-      "roman": "loong + V + duu",
+      "th": "ลอง...ดู",
+      "roman": "loong...duu",
       "ko": "한번 ~해 봐",
       "formula": "ลอง (lɔɔng) + 동사 + ดู (duu)",
       "nuance": ""
     },
     {
       "id": "17",
-      "th": "~หรือยัง / ~ยัง",
-      "roman": "~ rǔe-yang / yang",
+      "th": "...หรือยัง / ...ยัง",
+      "roman": "...rǔe-yang / yang",
       "ko": "벌써 ~했어?",
       "formula": "동사구 + หรือยัง (rʉ̌ʉ-yang) / ยัง",
       "nuance": ""
     },
     {
       "id": "18",
-      "th": "~หรือเปล่า",
-      "roman": "~ rǔe-plào",
+      "th": "...หรือเปล่า",
+      "roman": "...rǔe-plào",
       "ko": "~인지 아닌지 / ~야?",
       "formula": "문장 + หรือเปล่า (rʉ̌ʉ-bplào)",
       "nuance": ""
     },
     {
       "id": "19",
-      "th": "ห้าม + 동사",
-      "roman": "hâam + V",
+      "th": "ห้าม...",
+      "roman": "hâam...",
       "ko": "~금지 / 절대 ~하지 마",
       "formula": "ห้าม (hâam) + 동사",
       "nuance": ""
     },
     {
       "id": "20",
-      "th": "อยาก + 동사 / อยากให้...",
-      "roman": "yàak + V / yàak hâi...",
+      "th": "อยาก... / อยากให้...",
+      "roman": "yàak... / yàak hâi...",
       "ko": "~하고 싶어 / ~해 주길 바라",
       "formula": "อยาก (yàak) + 동사 / อยากให้ + 주어 + 동사",
       "nuance": ""
     },
     {
       "id": "21",
-      "th": "~อยู่แล้ว",
-      "roman": "~ yùu láeo",
+      "th": "...อยู่แล้ว",
+      "roman": "...yùu láeo",
       "ko": "원래 ~해 / 당연히 ~지",
       "formula": "동사/형용사 + อยู่แล้ว (yùu lɛ́ɛo)",
       "nuance": ""
     },
     {
       "id": "22",
-      "th": "อย่าเพิ่ง + 동사",
-      "roman": "yàa-phôeng + V",
+      "th": "อย่าเพิ่ง...",
+      "roman": "yàa-phôeng...",
       "ko": "아직 ~하지 마",
       "formula": "อย่าเพิ่ง (yàa-phə̂ng) + 동사",
       "nuance": ""
     },
     {
       "id": "23",
-      "th": "อย่า + 동사 (+ เลย/นะ/สิ)",
-      "roman": "yàa + V (+ loei/ná/sì)",
+      "th": "อย่า...(เลย / นะ / สิ)",
+      "roman": "yàa...(loei / ná / sì)",
       "ko": "~하지 마",
       "formula": "อย่า (yàa) + 동사 + (เลย/นะ/สิ)",
       "nuance": ""
     },
     {
       "id": "24",
-      "th": "อาจจะ + 동사/형용사",
-      "roman": "àat-jà + V/Adj",
+      "th": "อาจจะ... / ...",
+      "roman": "àat-jà... / ...dj",
       "ko": "~일지도 몰라",
       "formula": "อาจจะ (àat-jà) + 동사/형용사",
       "nuance": ""
     },
     {
       "id": "25",
-      "th": "~เกินไป / ~ไปหน่อย",
-      "roman": "~ koen-pai / pai nòi",
+      "th": "...เกินไป / ...ไปหน่อย",
+      "roman": "...koen-pai / pai nòi",
       "ko": "너무 ~하다 / 좀 지나쳐",
       "formula": "형용사/동사 + เกินไป (gəən-bpai) / ไปหน่อย",
       "nuance": ""
     },
     {
       "id": "26",
-      "th": "เคย / ไม่เคย + 동사",
-      "roman": "khoei / mâi khoei + V",
+      "th": "เคย / ไม่เคย...",
+      "roman": "khoei / mâi khoei...",
       "ko": "~한 적 있어 / 한 적 없어",
       "formula": "(ไม่) เคย (khəəi) + 동사",
       "nuance": ""
     },
     {
       "id": "27",
-      "th": "เดี๋ยว + 주어 + 동사 (+ ให้)",
-      "roman": "dǐao + S + V (+ hâi)",
+      "th": "เดี๋ยว...주어...(ให้)",
+      "roman": "dǐao...V (hâi)",
       "ko": "곧 / 내가 ~해 줄게",
       "formula": "เดี๋ยว (dǐao) + 주어 + 동사 + (ให้)",
       "nuance": ""
     },
     {
       "id": "28",
-      "th": "เพิ่ง + 동사",
-      "roman": "phôeng + V",
+      "th": "เพิ่ง...",
+      "roman": "phôeng...",
       "ko": "방금 / 이제 막 ~했어",
       "formula": "เพิ่ง (phə̂ng) + 동사",
       "nuance": ""
     },
     {
       "id": "29",
-      "th": "~เหมือนกัน",
-      "roman": "~ mǔean-kan",
+      "th": "...เหมือนกัน",
+      "roman": "...mǔean-kan",
       "ko": "~도 마찬가지야 / 꽤 ~하네",
       "formula": "문장/형용사 + เหมือนกัน (mʉ̌an-gan)",
       "nuance": ""
     },
     {
       "id": "30",
-      "th": "แค่ + 구 (+ ก็พอ/ก็...)",
-      "roman": "khâe + ... (+ kô phoo)",
+      "th": "แค่...(ก็พอ / ก็...)",
+      "roman": "khâe...(kô phoo)",
       "ko": "그저 ~뿐 / ~하기만 해도",
       "formula": "แค่ (khɛ̂ɛ) + 구 + (ก็พอ)",
       "nuance": ""
     },
     {
       "id": "31",
-      "th": "โคตร~ / ~จะตาย",
-      "roman": "khôt ~ / ~ jà taai",
+      "th": "โคตร... / ...จะตาย",
+      "roman": "khôt... / ...jà taai",
       "ko": "진짜 / 엄청 ~해",
       "formula": "โคตร (khôt) + 형용사 / 형용사 + จะตาย",
       "nuance": ""
     },
     {
       "id": "32",
-      "th": "~ใช่มั้ย / ~ใช่ป่ะ",
-      "roman": "~ châi mǎi / châi pà",
+      "th": "...ใช่มั้ย / ...ใช่ป่ะ",
+      "roman": "...châi mǎi / châi pà",
       "ko": "~맞지? / ~그렇지?",
       "formula": "문장 + ใช่มั้ย (châi mǎi) / ใช่ป่ะ (châi bpà)",
       "nuance": ""
     },
     {
       "id": "33",
-      "th": "~ได้มั้ย / ~ได้ป่ะ",
-      "roman": "~ dâi mǎi / dâi pà",
+      "th": "...ได้มั้ย / ...ได้ป่ะ",
+      "roman": "...dâi mǎi / dâi pà",
       "ko": "~해도 될까? / ~할 수 있어?",
       "formula": "동사구 + ได้มั้ย (dâi mǎi) / ได้ป่ะ (dâi bpà)",
       "nuance": ""
     },
     {
       "id": "34",
-      "th": "ไม่ต้อง + 동사 (+ หรอก/ก็ได้)",
-      "roman": "mâi tông + V",
+      "th": "ไม่ต้อง...(หรอก / ก็ได้)",
+      "roman": "mâi tông...",
       "ko": "~할 필요 없어",
       "formula": "ไม่ต้อง (mâi dtɔ̂ɔng) + 동사 + (หรอก/ก็ได้)",
       "nuance": ""
     },
     {
       "id": "35",
-      "th": "ไม่น่า + 동사 (+ เลย)",
-      "roman": "mâi nâa + V (+ loei)",
+      "th": "ไม่น่า...(เลย)",
+      "roman": "mâi nâa...(loei)",
       "ko": "~하지 말았어야 했는데 / ~할 리 없어",
       "formula": "ไม่น่า (mâi nâa) + 동사 + (เลย)",
       "nuance": ""
@@ -690,15 +690,15 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "id": "37",
-      "th": "ไม่อยาก + 동사",
-      "roman": "mâi yàak + V",
+      "th": "ไม่อยาก...",
+      "roman": "mâi yàak...",
       "ko": "~하고 싶지 않아",
       "formula": "ไม่อยาก (mâi yàak) + 동사",
       "nuance": ""
     },
     {
       "id": "38",
-      "th": "ไม่เป็นไร (+ หรอก/นะ)",
+      "th": "ไม่เป็นไร (หรอก / นะ)",
       "roman": "mâi pen rai",
       "ko": "괜찮아 / 신경 쓰지 마",
       "formula": "ไม่เป็นไร (mâi bpen rai) + (หรอก/นะ)",
@@ -706,16 +706,16 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "id": "39",
-      "th": "ไม่ได้ + 동사 (+ หรอก)",
-      "roman": "mâi dâi + V",
+      "th": "ไม่ได้...(หรอก)",
+      "roman": "mâi dâi...",
       "ko": "~한 게 아니야 / 못 ~하다",
       "formula": "ไม่ได้ (mâi dâi) + 동사 + (หรอก)",
       "nuance": ""
     },
     {
       "id": "40",
-      "th": "~ไว้ / ~ก่อน",
-      "roman": "~ wái / ~ kòon",
+      "th": "...ไว้ / ...ก่อน",
+      "roman": "...wái / ...kòon",
       "ko": "~해 두다 / 먼저 ~하다",
       "formula": "동사 + ไว้ (wái) / ก่อน (gɔ̀ɔn)",
       "nuance": ""

@@ -436,7 +436,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "01",
       "th": "...กว่า",
-      "roman": "... kwàa",
+      "roman": "...kwàa",
       "ko": "~보다 더 ~해",
       "formula": "형용사/동사 + กว่า (kwàa, ~보다 더) (+ 비교 대상)",
       "nuance": "두 대상의 정도나 마음을 비교해 우위를 나타낼 때 사용."
@@ -444,7 +444,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "02",
       "th": "...ก็เลย...",
-      "roman": "... kô loei ...",
+      "roman": "...kô loei...",
       "ko": "그래서 ~했어",
       "formula": "원인절 + ก็เลย (kô loei, 그래서) + 결과절",
       "nuance": "앞선 이유 때문에 자연스럽게 이어진 행동을 부드럽게 설명함."
@@ -452,7 +452,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "03",
       "th": "ขอแค่...",
-      "roman": "khǒo khâe ...",
+      "roman": "khǒo khâe...",
       "ko": "~하기만 한다면 / 그저 ~만 해 줘",
       "formula": "ขอ (khǒo, 바라다) + แค่ (khâe, 단지) + 동사/절",
       "nuance": "다른 것은 바라지 않고 단 한 가지만을 원하는 간절한 마음을 드러내는 표현."
@@ -460,7 +460,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "04",
       "th": "คิดถึง...",
-      "roman": "khít-thǔeng ...",
+      "roman": "khít-thǔeng...",
       "ko": "~이 보고 싶어 / 그리워요",
       "formula": "주어 + คิดถึง (khít-thǔeng, 보고 싶다/그리워하다) + 대상",
       "nuance": "사랑하는 사람을 그리워하거나 떠올릴 때 쓰는 가장 대표적인 태국어 감정 표현표현."
@@ -468,7 +468,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "05",
       "th": "จะ...",
-      "roman": "jà ...",
+      "roman": "jà...",
       "ko": "~할게 / ~할 거예요",
       "formula": "주어 + จะ (jà, ~할 것이다) + 동사",
       "nuance": "미래의 계획이나 화자의 확실한 약속과 의지를 나타내는 표현."
@@ -476,7 +476,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "06",
       "th": "...จะแย่",
-      "roman": "... jà yâe",
+      "roman": "...jà yâe",
       "ko": "~해서 미치겠어 / ~해 죽겠어",
       "formula": "형용사/감정동사 + จะแย่ (jà yâe, 못 견딜 지경이다)",
       "nuance": "그리움이나 감정이 너무 커서 견딜 수 없을 때 친근하게 강조하는 구어 표현표현."
@@ -484,7 +484,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "07",
       "th": "...จะได้...",
-      "roman": "... jà dâi ...",
+      "roman": "...jà dâi...",
       "ko": "~할 수 있게 / ~하도록",
       "formula": "앞절(수단) + 주어 + จะได้ (jà dâi, ~할 수 있도록) + 뒷절(목적)",
       "nuance": "앞선 행동의 목적이나 그로 인해 얻게 될 좋은 결과를 자연스럽게 연결함."
@@ -492,7 +492,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "08",
       "th": "...จึง...",
-      "roman": "... jueng ...",
+      "roman": "...jueng...",
       "ko": "그래서 ~했어요",
       "formula": "원인절 + 주어 + จึง (jueng, [격식어] 그래서/그리하여) + 결과절",
       "nuance": "구어 เลย (loei)의 격식·문어체 표현으로, 차분하고 정중한 인과 관계를 연결할 때 사용."
@@ -500,7 +500,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "09",
       "th": "ต่อให้...ก็...",
-      "roman": "tòo hâi ... kô ...",
+      "roman": "tòo hâi...kô...",
       "ko": "설령 ~하더라도 ~할 거야",
       "formula": "ต่อให้ (tòo hâi, 설령 ~하더라도) + 양보절 + ก็ (kô, 그래도) + 결과절",
       "nuance": "어떤 상황에서도 변하지 않는 굳은 다짐이나 양보를 강조할 때 사용."
@@ -508,7 +508,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "10",
       "th": "ต้อง...",
-      "roman": "tông ...",
+      "roman": "tông...",
       "ko": "~해야 해 / ~해야 해요",
       "formula": "ต้อง (tông, ~해야 하다) + 동사",
       "nuance": "꼭 해야 하는 일이나 피할 수 없는 상황을 나타내는 표현."
@@ -516,7 +516,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "11",
       "th": "ถ้า...",
-      "roman": "thâa ...",
+      "roman": "thâa...",
       "ko": "만약 ~라면",
       "formula": "ถ้า (thâa, 만약) + 조건절 + 결과절",
       "nuance": "일상과 격식 대화 모두에서 가장 자연스럽게 조건이나 가정을 말할 때 사용."
@@ -524,7 +524,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "12",
       "th": "ทำไม...ถึง",
-      "roman": "tham-mai ... thǔeng",
+      "roman": "tham-mai...thǔeng",
       "ko": "왜 ~하는 거야? / 어째서 ~해요?",
       "formula": "ทำไม (tham-mai, 왜) + 주어 + ถึง (thǔeng, ~에 이르러) + 동사",
       "nuance": "ถึง (thǔeng)을 함께 넣어 의아함이나 서운한 감정을 담아 이유를 물을 때 사용."
@@ -532,7 +532,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "13",
       "th": "...นัก",
-      "roman": "... nák",
+      "roman": "...nák",
       "ko": "참 ~해 / 정말 ~하네요",
       "formula": "형용사/동사 + นัก (nák, [격식·문어] 참, 매우)",
       "nuance": "문장 끝이나 형용사 뒤에 붙여 감탄이나 안타까움의 정도를 우아하게 강조하는 격식 부사표현."
@@ -540,7 +540,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "14",
       "th": "...มาตลอด / ตลอดไป",
-      "roman": "... maa tà-lòot / tà-lòot pai",
+      "roman": "...maa tà-lòot / tà-lòot pai",
       "ko": "줄곧 ~해 왔어 / 영원히 ~할게",
       "formula": "동사구 + มาตลอด (maa tà-lòot, 줄곧) / ตลอดไป (tà-lòot pai, 영원히)",
       "nuance": "과거부터 지금까지 이어진 마음에는 มาตลอด (maa tà-lòot), 앞으로의 영원한 약속에는 ตลอดไป (tà-lòot pai)를 사용."
@@ -548,7 +548,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "15",
       "th": "ยัง...อยู่",
-      "roman": "yang ... yùu",
+      "roman": "yang...yùu",
       "ko": "아직도 ~하고 있어",
       "formula": "ยัง (yang, 아직) + 동사/형용사 + อยู่ (yùu, ~하고 있다)",
       "nuance": "이전의 상태나 마음이 지금도 변함없이 이어지고 있음을 강조함."
@@ -556,7 +556,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "16",
       "th": "...ย่อม...",
-      "roman": "... yôm ...",
+      "roman": "...yôm...",
       "ko": "당연히 ~하기 마련이야 / 당연하죠",
       "formula": "주어 + ย่อม (yôm, [격식어] 당연히 ~하다) + 동사",
       "nuance": "구어 ต้อง (tông)보다 품위 있는 격식·문어체 조동사로, 당연한 이치나 확신을 나타내는 표현."
@@ -564,7 +564,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "17",
       "th": "...หรือยัง",
-      "roman": "... rǔe yang",
+      "roman": "...rǔe yang",
       "ko": "벌써 ~했어? / ~하셨나요?",
       "formula": "동사/형용사 + หรือยัง (rǔe yang, ~했는지 아직인지)",
       "nuance": "어떤 동작이나 상태가 이미 끝났는지 확인할 때 쓰는 의문 표현표현."
@@ -572,7 +572,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "18",
       "th": "...หรือเปล่า",
-      "roman": "... rǔe plào",
+      "roman": "...rǔe plào",
       "ko": "~인지 아닌지 / ~한가요?",
       "formula": "문장 + หรือเปล่า (rǔe plào, ~인지 아닌지)",
       "nuance": "상대의 상태나 사실 여부를 부드럽게 되묻는 의문 표현표현."
@@ -580,7 +580,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "19",
       "th": "...หรือไม่",
-      "roman": "... rǔe mâi",
+      "roman": "...rǔe mâi",
       "ko": "~한가요? / ~할까요?",
       "formula": "문장 + หรือไม่ (rǔe mâi, [격식어] ~인지 아닌지)",
       "nuance": "구어 ไหม (mǎi) 대신 격식 있는 대화나 문어체에서 널리 쓰이는 정중한 의문 어미표현."
@@ -588,7 +588,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "20",
       "th": "หาก...",
-      "roman": "hàak ...",
+      "roman": "hàak...",
       "ko": "만약 ~한다면",
       "formula": "หาก (hàak, [격식어] 만약) + 조건절 + 결과절",
       "nuance": "일상어 ถ้า (thâa, 만약)의 격식·문어체 표현으로, 품위 있는 대화에서 자주 사용됨."
@@ -596,7 +596,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "21",
       "th": "อยาก...",
-      "roman": "yàak ...",
+      "roman": "yàak...",
       "ko": "~하고 싶어 / ~하고 싶어요",
       "formula": "อยาก (yàak, ~하고 싶다) + 동사",
       "nuance": "화자의 솔직한 바람이나 희망을 나타내는 기본 표현표현."
@@ -604,7 +604,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "22",
       "th": "อย่า...เลย",
-      "roman": "yàa ... loei",
+      "roman": "yàa...loei",
       "ko": "제발 ~하지 마 / ~하지 말아요",
       "formula": "อย่า (yàa, ~하지 마라) + 동사 + เลย (loei, 제발/부디)",
       "nuance": "금지 표현 อย่า (yàa) 끝에 เลย (loei)를 붙여 부드럽고 애틋하게 만류할 때 사용."
@@ -612,7 +612,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "23",
       "th": "เคย...",
-      "roman": "khoei ...",
+      "roman": "khoei...",
       "ko": "~한 적이 있어 / ~했었잖아요",
       "formula": "เคย (khoei, ~한 적이 있다) + 동사",
       "nuance": "과거의 경험이나 예전에 나누었던 말과 기억을 떠올릴 때 사용."
@@ -620,7 +620,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "24",
       "th": "...เช่นนี้ / อย่างนี้",
-      "roman": "... chên níi / yàang níi",
+      "roman": "...chên níi / yàang níi",
       "ko": "이렇게 / 이처럼",
       "formula": "동사/명사 + เช่นนี้ (chên níi, [격식어] 이렇게) / อย่างนี้ (yàang níi, 이렇게)",
       "nuance": "구어 แบบนี้ (bàep níi)의 격식 표현으로, 특히 เช่นนี้ (chên níi)는 격조 있고 우아한 어감을 더함."
@@ -628,7 +628,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "25",
       "th": "...เถอะ / เถิด",
-      "roman": "... thòe / thòet",
+      "roman": "...thòe / thòet",
       "ko": "~하자 / ~해요",
       "formula": "동사구 + เถอะ (thòe, ~하자/~해) / เถิด (thòet, [격식어] ~하자/~해)",
       "nuance": "상대에게 권유하거나 달랠 때 쓰며, เถิด (thòet)은 구어 เถอะ (thòe)의 격식·문어체 형태표현."
@@ -636,7 +636,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "26",
       "th": "...เท่านั้น",
-      "roman": "... thâo-nán",
+      "roman": "...thâo-nán",
       "ko": "오직 ~뿐이야 / ~뿐이에요",
       "formula": "명사/절 + เท่านั้น (thâo-nán, 오직 ~뿐)",
       "nuance": "범위를 하나로 한정해 오직 그 대상만 해당함을 강조할 때 사용."
@@ -644,15 +644,15 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "27",
       "th": "...เสียก่อน",
-      "roman": "... sǐa kòon",
+      "roman": "...sǐa kòon",
       "ko": "먼저 ~부터 해 / ~부터 해요",
       "formula": "동사구 + เสียก่อน (sǐa kòon, [격식어] 먼저 ~부터)",
       "nuance": "일상어 ก่อน (kòon)보다 단정하고 격식 있는 어감으로, 다른 일보다 먼저 해야 할 행동을 말할 때 사용."
     },
     {
       "id": "28",
-      "th": "เหตุใด...จึง/ถึง",
-      "roman": "hèet dai ... jueng / thǔeng",
+      "th": "เหตุใด...จึง / ถึง",
+      "roman": "hèet dai...jueng / thǔeng",
       "ko": "왜 ~하는 거야? / 어째서 ~하시나요?",
       "formula": "เหตุใด (hèet dai, [격식어] 왜) + 주어 + จึง (jueng, [격식어]) / ถึง (thǔeng) + 동사",
       "nuance": "일상어 ทำไม (tham-mai, 왜)의 격식 표현표현. จึง (jueng)과 함께 쓰면 왕실·시대극 특유의 우아한 어감이 살아나는 표현."
@@ -660,7 +660,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "29",
       "th": "...เหลือเกิน",
-      "roman": "... lǔea koen",
+      "roman": "...lǔea koen",
       "ko": "너무나 ~해 / 정말 ~해요",
       "formula": "형용사/감정동사 + เหลือเกิน (lǔea koen, [격식·문어] 너무나, 더할 나위 없이)",
       "nuance": "일상어 มาก (mâak, 매우)보다 깊고 우아한 문어체 느낌으로 감정의 크기를 강조함."
@@ -668,7 +668,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "30",
       "th": "...แต่เพียงผู้เดียว",
-      "roman": "... tàe phiang phûu diao",
+      "roman": "...tàe phiang phûu diao",
       "ko": "오직 한 사람뿐",
       "formula": "ของ (khǒong, ~의 것) + 대상 + แต่เพียงผู้เดียว (tàe phiang phûu diao, [격식어] 오직 단 한 사람)",
       "nuance": "구어 คนเดียว (khon diao)의 격식·문어체 표현으로, 변치 않는 마음을 맹세할 때 자주 사용됨."
@@ -676,7 +676,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "31",
       "th": "...แล้ว",
-      "roman": "... láeo",
+      "roman": "...láeo",
       "ko": "이미 ~했어 / 이제 ~해요",
       "formula": "동사/형용사 + แล้ว (láeo, 이미/이제)",
       "nuance": "동작의 완료나 이전과 달라진 상태 변화를 나타내는 표현."
@@ -684,7 +684,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "32",
       "th": "...ใช่หรือไม่",
-      "roman": "... châi rǔe mâi",
+      "roman": "...châi rǔe mâi",
       "ko": "~맞지? / ~그렇지 않나요?",
       "formula": "문장 + ใช่ (châi, 맞다) + หรือไม่ (rǔe mâi, [격식어] ~인지 아닌지)",
       "nuance": "일상 구어체 ใช่ไหม (châi mǎi)보다 격식 있고 정중한 표현으로, 왕실·귀족 대화나 문어체에서 사실을 확인할 때 사용."
@@ -692,7 +692,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "33",
       "th": "...ให้...",
-      "roman": "... hâi ...",
+      "roman": "...hâi...",
       "ko": "~에게 ~해 주다 / ~하게 하다",
       "formula": "동사 + ให้ (hâi, ~에게/~해 주다) + 대상 (+ 동사)",
       "nuance": "상대를 위한 배려의 행동이나 사역의 뜻을 나타내는 핵심 표현표현."
@@ -700,7 +700,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "34",
       "th": "...ได้หรือไม่",
-      "roman": "... dâi rǔe mâi",
+      "roman": "...dâi rǔe mâi",
       "ko": "~해도 될까? / ~해 줄 수 있나요?",
       "formula": "동사구 + ได้ (dâi, 할 수 있다) + หรือไม่ (rǔe mâi, [격식어] ~인지 아닌지)",
       "nuance": "구어 ได้ไหม (dâi mǎi)의 격식 표현으로, 정중하게 허락을 구하거나 부탁할 때 사용."
@@ -708,7 +708,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "35",
       "th": "ได้โปรด...",
-      "roman": "dâi pròot ...",
+      "roman": "dâi pròot...",
       "ko": "부디 ~해 줘 / 제발 ~해 주세요",
       "formula": "ได้โปรด (dâi pròot, [격식어] 부디/제발) + 동사구",
       "nuance": "일상어 กรุณา (kà-rú-naa)보다 한층 정중하고 간절한 격식 청유 표현표현."
@@ -716,7 +716,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "36",
       "th": "ไม่ต้อง...",
-      "roman": "mâi tông ...",
+      "roman": "mâi tông...",
       "ko": "~할 필요 없어 / ~하지 않아도 돼",
       "formula": "ไม่ (mâi, 않다) + ต้อง (tông, 해야 하다) + 동사",
       "nuance": "상대의 부담이나 걱정을 덜어 주며 굳이 하지 않아도 된다고 달랠 때 사용."
@@ -724,7 +724,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "37",
       "th": "ไม่อยาก...",
-      "roman": "mâi yàak ...",
+      "roman": "mâi yàak...",
       "ko": "~하고 싶지 않아 / ~하고 싶지 않아요",
       "formula": "ไม่ (mâi, 않다) + อยาก (yàak, 원하다) + 동사",
       "nuance": "내키지 않거나 피하고 싶은 마음을 표현할 때 사용."
@@ -732,7 +732,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "38",
       "th": "ไม่เคย...",
-      "roman": "mâi khoei ...",
+      "roman": "mâi khoei...",
       "ko": "한 번도 ~한 적 없어",
       "formula": "ไม่ (mâi, 않다) + เคย (khoei, ~한 적이 있다) + 동사",
       "nuance": "지금까지 단 한 번도 경험하거나 한 적이 없음을 강조함."
@@ -740,7 +740,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "39",
       "th": "ไม่...เลย",
-      "roman": "mâi ... loei",
+      "roman": "mâi...loei",
       "ko": "전혀 ~하지 않다",
       "formula": "ไม่ (mâi, ~않다) + 동사/형용사 + เลย (loei, 전혀)",
       "nuance": "부정문 끝에 เลย (loei, 전혀)를 붙여 부정의 의미를 강하게 강조할 때 사용."
@@ -748,7 +748,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "40",
       "th": "...ไม่ได้",
-      "roman": "... mâi dâi",
+      "roman": "...mâi dâi",
       "ko": "~할 수 없다 / ~하면 안 돼",
       "formula": "동사 + ไม่ได้ (mâi dâi, 할 수 없다 / 안 되다)",
       "nuance": "동사 뒤에 붙어 능력 부족, 상황상 불가능, 또는 금지를 나타내는 표현."
@@ -756,7 +756,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "41",
       "th": "ไม่ได้...",
-      "roman": "mâi dâi ...",
+      "roman": "mâi dâi...",
       "ko": "~한 게 아니야 / ~하지 않았어",
       "formula": "ไม่ได้ (mâi dâi, ~하지 않다) + 동사/형용사",
       "nuance": "동사 앞에 놓여 사실이나 오해를 차분하고 분명하게 부인할 때 사용."
@@ -764,7 +764,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "42",
       "th": "...ไม่ไหว",
-      "roman": "... mâi wǎi",
+      "roman": "...mâi wǎi",
       "ko": "도저히 ~못 하겠어",
       "formula": "동사 + ไม่ไหว (mâi wǎi, 감당할 수 없다/못 하겠다)",
       "nuance": "체력이나 마음이 한계에 다다라 더 이상 버티기 어려울 때 사용."

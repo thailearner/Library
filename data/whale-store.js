@@ -280,304 +280,304 @@ window.DRAMA_DATA["whale-store"] = {
   "patterns": [
     {
       "id": "01",
-      "th": "~กันมั้ย / ~ดีมั้ย",
-      "roman": "~ kan mái / ~ di mái",
+      "th": "...กันมั้ย / ...ดีมั้ย",
+      "roman": "...kan mái / ...di mái",
       "ko": "같이 ~할까? / ~하는 게 어때?",
       "formula": "동사 + กันมั้ย (kan mái) / ดีมั้ย (di mái)",
       "nuance": ""
     },
     {
       "id": "02",
-      "th": "กำลัง~",
-      "roman": "kam-lang ~",
+      "th": "กำลัง...",
+      "roman": "kam-lang...",
       "ko": "지금 ~하는 중이야",
       "formula": "กำลัง (kam-lang) + (จะ chà) + 동사 + (อยู่ yù)",
       "nuance": ""
     },
     {
       "id": "03",
-      "th": "~ก็เลย~",
-      "roman": "~ kô loei ~",
+      "th": "...ก็เลย...",
+      "roman": "...kô loei...",
       "ko": "그래서 ~했어",
       "formula": "원인 + ก็เลย (kô loei) + 결과",
       "nuance": ""
     },
     {
       "id": "04",
-      "th": "~ก็ได้",
-      "roman": "~ kô dâi",
+      "th": "...ก็ได้",
+      "roman": "...kô dâi",
       "ko": "~해도 돼 / ~라도 괜찮아",
       "formula": "동사/명사 + ก็ได้ (kô dâi)",
       "nuance": ""
     },
     {
       "id": "05",
-      "th": "~ก่อน",
-      "roman": "~ kòn",
+      "th": "...ก่อน",
+      "roman": "...kòn",
       "ko": "먼저 ~해 / 일단 ~해",
       "formula": "동사 + ก่อน (kòn) / ไปก่อน (pai kòn)",
       "nuance": ""
     },
     {
       "id": "06",
-      "th": "คิดว่า~",
-      "roman": "khít wâ ~",
+      "th": "คิดว่า...",
+      "roman": "khít wâ...",
       "ko": "~라고 생각해",
       "formula": "คิดว่า (khít wâ) + 절",
       "nuance": ""
     },
     {
       "id": "07",
-      "th": "~จะตาย / โคตร~",
-      "roman": "~ jà tai / khôt ~",
+      "th": "...จะตาย / โคตร...",
+      "roman": "...jà tai / khôt...",
       "ko": "엄청 ~해 / 진짜 ~해",
       "formula": "형용사 + จะตาย (chà tai) / โคตร (khôt) + 형용사",
       "nuance": ""
     },
     {
       "id": "08",
-      "th": "~จัง / ~จังเลย",
-      "roman": "~ jang / ~ jang loei",
+      "th": "...จัง / ...จังเลย",
+      "roman": "...jang / ...jang loei",
       "ko": "정말 ~하다 / ~하네",
       "formula": "형용사/동사 + จัง (chang) / จังเลย (chang loei)",
       "nuance": ""
     },
     {
       "id": "09",
-      "th": "~ดีกว่า",
-      "roman": "~ di kwà",
+      "th": "...ดีกว่า",
+      "roman": "...di kwà",
       "ko": "~하는 게 낫겠어",
       "formula": "동사/구 + ดีกว่า (di kwà)",
       "nuance": ""
     },
     {
       "id": "10",
-      "th": "ต่อให้~ / ถึงแม้ว่า~",
-      "roman": "tò hâi ~ / thǔeng máe wâ ~",
+      "th": "ต่อให้... / ถึงแม้ว่า...",
+      "roman": "tò hâi... / thǔeng máe wâ...",
       "ko": "설령 ~하더라도 / 비록 ~하지만",
       "formula": "ต่อให้ (tò hâi) / ถึงแม้ว่า (thǔeng máe wâ) + 절 + แต่ (tàe) + 절",
       "nuance": ""
     },
     {
       "id": "11",
-      "th": "ต้อง + 동사",
-      "roman": "tông + V",
+      "th": "ต้อง...",
+      "roman": "tông...",
       "ko": "~해야 해 / 틀림없이 ~할 거야",
       "formula": "ต้อง (tông) + 동사",
       "nuance": ""
     },
     {
       "id": "12",
-      "th": "ถ้า~ ก็~",
-      "roman": "thâ ~ kô ~",
+      "th": "ถ้า...ก็...",
+      "roman": "thâ...kô...",
       "ko": "만약 ~하면 ~해",
       "formula": "ถ้า (thâ) / ถ้าเกิดว่า (thâ kòet wâ) + 조건 + ก็ (kô) + 결과",
       "nuance": ""
     },
     {
       "id": "13",
-      "th": "ทำไมถึง~",
-      "roman": "tham-mai thǔeng ~",
+      "th": "ทำไมถึง...",
+      "roman": "tham-mai thǔeng...",
       "ko": "왜 ~해? / 어째서 ~하는 거야?",
       "formula": "ทำไม (tham-mai) + (ถึง thǔeng) + 주어/동사",
       "nuance": ""
     },
     {
       "id": "14",
-      "th": "นึกว่า~",
-      "roman": "núek wâ ~",
+      "th": "นึกว่า...",
+      "roman": "núek wâ...",
       "ko": "~인 줄 알았어",
       "formula": "นึกว่า (núek wâ) + 절",
       "nuance": ""
     },
     {
       "id": "15",
-      "th": "น่าจะ~",
-      "roman": "nâ jà ~",
+      "th": "น่าจะ...",
+      "roman": "nâ jà...",
       "ko": "~일 것 같아 / 아마 ~할 거야",
       "formula": "น่าจะ (nâ chà) + 동사/형용사",
       "nuance": ""
     },
     {
       "id": "16",
-      "th": "พอ~ ก็~",
-      "roman": "pho ~ kô ~",
+      "th": "พอ...ก็...",
+      "roman": "pho...kô...",
       "ko": "~하자마자 / ~하니까 바로",
       "formula": "พอ (pho) + 사건 + ก็ (kô) + 결과",
       "nuance": ""
     },
     {
       "id": "17",
-      "th": "~ยังไง / ได้ยังไง",
-      "roman": "~ yang-ngai / dâi yang-ngai",
+      "th": "...ยังไง / ได้ยังไง",
+      "roman": "...yang-ngai / dâi yang-ngai",
       "ko": "어떻게 ~해? / 어떻게 ~할 수 있어?",
       "formula": "동사 + ยังไง (yang-ngai) / ได้ยังไง (dâi yang-ngai)",
       "nuance": ""
     },
     {
       "id": "18",
-      "th": "ยังไม่~ / ยัง~อยู่",
-      "roman": "yang mâi ~ / yang ~ yù",
+      "th": "ยังไม่... / ยัง...อยู่",
+      "roman": "yang mâi... / yang...yù",
       "ko": "아직 안 ~했어 / 아직 ~하고 있어",
       "formula": "ยังไม่ (yang mâi) + 동사 / ยัง (yang) + 동사 + อยู่ (yù)",
       "nuance": ""
     },
     {
       "id": "19",
-      "th": "~หรือยัง",
-      "roman": "~ rǔe yang",
+      "th": "...หรือยัง",
+      "roman": "...rǔe yang",
       "ko": "벌써 ~했어? / ~했나?",
       "formula": "동사 + หรือยัง (rǔe yang) / ยัง (yang)",
       "nuance": ""
     },
     {
       "id": "20",
-      "th": "~หรือเปล่า",
-      "roman": "~ rǔe plào",
+      "th": "...หรือเปล่า",
+      "roman": "...rǔe plào",
       "ko": "~인지 아닌지 / ~야?",
       "formula": "문장 + หรือเปล่า (rǔe plào) / ป่ะ (pà)",
       "nuance": ""
     },
     {
       "id": "21",
-      "th": "ห้าม~",
-      "roman": "hâm ~",
+      "th": "ห้าม...",
+      "roman": "hâm...",
       "ko": "절대 ~하면 안 돼 / ~금지",
       "formula": "ห้าม (hâm) + 동사",
       "nuance": ""
     },
     {
       "id": "22",
-      "th": "อยาก + 동사",
-      "roman": "yàk + V",
+      "th": "อยาก...",
+      "roman": "yàk...",
       "ko": "~하고 싶어",
       "formula": "อยาก (yàk) + 동사 / อยากให้ (yàk hâi) + 대상 + 동사",
       "nuance": ""
     },
     {
       "id": "23",
-      "th": "~อยู่แล้ว",
-      "roman": "~ yù láeo",
+      "th": "...อยู่แล้ว",
+      "roman": "...yù láeo",
       "ko": "원래 ~해 / 당연히 ~지",
       "formula": "형용사/동사 + อยู่แล้ว (yù láeo)",
       "nuance": ""
     },
     {
       "id": "24",
-      "th": "อย่า~",
-      "roman": "yà ~",
+      "th": "อย่า...",
+      "roman": "yà...",
       "ko": "~하지 마",
       "formula": "อย่า (yà) + 동사 + (นะ ná / สิ sì)",
       "nuance": ""
     },
     {
       "id": "25",
-      "th": "อาจจะ~",
-      "roman": "àt jà ~",
+      "th": "อาจจะ...",
+      "roman": "àt jà...",
       "ko": "~일지도 몰라 / ~할 수도 있어",
       "formula": "อาจจะ (àt chà) + 동사/형용사",
       "nuance": ""
     },
     {
       "id": "26",
-      "th": "เคย~ / ไม่เคย~",
-      "roman": "khoei ~ / mâi khoei ~",
+      "th": "เคย... / ไม่เคย...",
+      "roman": "khoei... / mâi khoei...",
       "ko": "~한 적 있어 / ~한 적 없어",
       "formula": "(ไม่ mâi) เคย (khoei) + 동사",
       "nuance": ""
     },
     {
       "id": "27",
-      "th": "เดี๋ยว + 동사",
-      "roman": "dǐao + V",
+      "th": "เดี๋ยว...",
+      "roman": "dǐao...",
       "ko": "곧 / 이따가 ~할게",
       "formula": "เดี๋ยว (dǐao) + 주어 + 동사",
       "nuance": ""
     },
     {
       "id": "28",
-      "th": "เพิ่ง~",
-      "roman": "phôeng ~",
+      "th": "เพิ่ง...",
+      "roman": "phôeng...",
       "ko": "방금 / 이제 막 ~했어",
       "formula": "เพิ่ง (phôeng) + 동사",
       "nuance": ""
     },
     {
       "id": "29",
-      "th": "~เลย",
-      "roman": "~ loei",
+      "th": "...เลย",
+      "roman": "...loei",
       "ko": "정말 / 바로 / 전혀 ~해",
       "formula": "형용사/동사 + เลย (loei) / มากเลย (mâk loei)",
       "nuance": ""
     },
     {
       "id": "30",
-      "th": "~เหมือนกัน",
-      "roman": "~ mǔean kan",
+      "th": "...เหมือนกัน",
+      "roman": "...mǔean kan",
       "ko": "~도 마찬가지야 / 꽤 ~하네",
       "formula": "문장/형용사 + เหมือนกัน (mǔean kan)",
       "nuance": ""
     },
     {
       "id": "31",
-      "th": "แค่~",
-      "roman": "khâe ~",
+      "th": "แค่...",
+      "roman": "khâe...",
       "ko": "그저 ~뿐 / ~하기만 해도",
       "formula": "แค่ (khâe) + 동사/구 + (ก็ kô ...)",
       "nuance": ""
     },
     {
       "id": "32",
-      "th": "~แล้ว",
-      "roman": "~ láeo",
+      "th": "...แล้ว",
+      "roman": "...láeo",
       "ko": "이미 ~했어 / 이제 ~해",
       "formula": "동사/상태 + แล้ว (láeo)",
       "nuance": ""
     },
     {
       "id": "33",
-      "th": "~ใช่มั้ย",
-      "roman": "~ châi mái",
+      "th": "...ใช่มั้ย",
+      "roman": "...châi mái",
       "ko": "~맞지? / ~그렇지?",
       "formula": "문장 + ใช่ไหม (châi mǎi) / ใช่มั้ย (châi mái)",
       "nuance": ""
     },
     {
       "id": "34",
-      "th": "ให้ + 대상 + 동사",
-      "roman": "hâi + O + V",
+      "th": "ให้...동사",
+      "roman": "hâi...V",
       "ko": "~하게 하다 / ~에게 ~해 주다",
       "formula": "동사 + ให้ (hâi) / ทำให้ (tham hâi) + 대상 + 동사",
       "nuance": ""
     },
     {
       "id": "35",
-      "th": "~ได้มั้ย",
-      "roman": "~ dâi mái",
+      "th": "...ได้มั้ย",
+      "roman": "...dâi mái",
       "ko": "~할 수 있어? / ~해도 돼?",
       "formula": "동사 + ได้มั้ย (dâi mái) / ได้หรือเปล่า (dâi rǔe plào)",
       "nuance": ""
     },
     {
       "id": "36",
-      "th": "ไม่ต้อง~",
-      "roman": "mâi tông ~",
+      "th": "ไม่ต้อง...",
+      "roman": "mâi tông...",
       "ko": "~할 필요 없어 / ~하지 마",
       "formula": "ไม่ต้อง (mâi tông) + 동사 + (หรอก ròk / นะ ná)",
       "nuance": ""
     },
     {
       "id": "37",
-      "th": "ไม่ว่า~ ก็~",
-      "roman": "mâi wâ ~ kô ~",
+      "th": "ไม่ว่า...ก็...",
+      "roman": "mâi wâ...kô...",
       "ko": "아무리 ~해도 / ~이든 상관없이",
       "formula": "ไม่ว่า (mâi wâ) + 의문사/조건 + ก็ (kô) + 결과",
       "nuance": ""
     },
     {
       "id": "38",
-      "th": "ไม่อยาก + 동사",
-      "roman": "mâi yàk + V",
+      "th": "ไม่อยาก...",
+      "roman": "mâi yàk...",
       "ko": "~하고 싶지 않아",
       "formula": "ไม่อยาก (mâi yàk) + 동사",
       "nuance": ""
@@ -592,8 +592,8 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "40",
-      "th": "ไม่ได้~ (หรอก / สักหน่อย)",
-      "roman": "mâi dâi ~ (ròk / sàk nòi)",
+      "th": "ไม่ได้...(หรอก / สักหน่อย)",
+      "roman": "mâi dâi...(ròk / sàk nòi)",
       "ko": "~한 게 아니야 / ~도 아니잖아",
       "formula": "ไม่ได้ (mâi dâi) + 동사 + (หรอก ròk / สักหน่อย sàk nòi)",
       "nuance": ""
