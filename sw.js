@@ -1,8 +1,9 @@
-const CACHE_NAME = 'library-thai-pwa-v25';
+const CACHE_NAME = 'library-thai-pwa-v26';
 const PRECACHE_ASSETS = [
   './index.html',
   './manifest.webmanifest',
   './data/catalog.js',
+  './data/words-dict.json',
   './data/loyal-pin.js',
   './data/whale-store.js',
   './data/pluto.js',

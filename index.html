@@ -2181,6 +2181,94 @@
       color: #FAF8F4;
       border-color: #272522;
     }
+
+    /* 문장 속 단어 탭 사전 팝업 (킨포크 무드) */
+    .word-tok {
+      cursor: pointer;
+      border-radius: 3px;
+      transition: background 0.14s ease;
+      padding: 0 1px;
+    }
+    .word-tok:hover, .word-tok.is-selected {
+      background: rgba(139, 111, 86, 0.22);
+    }
+    .word-tok.pat-hl {
+      background: color-mix(in srgb, var(--accent, #8B6F56) 20%, transparent);
+    }
+    .word-tok.pat-hl.is-selected {
+      background: color-mix(in srgb, var(--accent, #8B6F56) 38%, transparent);
+      outline: 1px solid color-mix(in srgb, var(--accent, #8B6F56) 55%, transparent);
+    }
+    .dict-popup {
+      position: fixed;
+      left: 50%;
+      bottom: 16px;
+      transform: translateX(-50%);
+      width: min(520px, calc(100vw - 24px));
+      background: #FAF8F4;
+      border: 1px solid var(--hairline-strong, rgba(39,37,34,0.22));
+      border-radius: 12px;
+      box-shadow: 0 12px 32px rgba(28, 25, 22, 0.18);
+      padding: 13px 15px;
+      z-index: 900;
+      color: #272522;
+      font-family: 'Noto Sans KR', sans-serif;
+    }
+    .dict-popup.is-hidden { display: none; }
+    .dict-pop-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .dict-pop-th {
+      font-family: 'Sarabun', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #1F1D1A;
+    }
+    .dict-pop-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .dict-pop-btn {
+      border: 1px solid rgba(39,37,34,0.22);
+      background: #F2EFE9;
+      color: #272522;
+      border-radius: 6px;
+      padding: 4px 9px;
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+    .dict-pop-meta {
+      font-size: 12px;
+      color: #6B645C;
+      margin-bottom: 5px;
+    }
+    .dict-pop-mean {
+      font-size: 14px;
+      font-weight: 500;
+      color: #272522;
+      line-height: 1.45;
+    }
+    .dict-pop-parts {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(39,37,34,0.16);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .dict-part-chip {
+      font-size: 11.5px;
+      background: #EFECE5;
+      border-radius: 6px;
+      padding: 3px 7px;
+      color: #46403A;
+    }
   </style>
 </head>
 <body>
@@ -3209,17 +3297,204 @@
       return found ? found.parts.length : 4;
     }
 
+    let WORDS_DICT = null;
+    let WORDS_DICT_BY_FIRST = null;
+    let WORDS_DICT_LOADING = null;
+
+    function ensureWordsDict() {
+      if (WORDS_DICT) return Promise.resolve(WORDS_DICT);
+      if (WORDS_DICT_LOADING) return WORDS_DICT_LOADING;
+      WORDS_DICT_LOADING = fetch('./data/words-dict.json')
+        .then(r => r.ok ? r.json() : {})
+        .then(obj => {
+          WORDS_DICT = obj || {};
+          const byFirst = {};
+          Object.keys(WORDS_DICT).forEach(k => {
+            if (!k) return;
+            const ch = k[0];
+            if (!byFirst[ch]) byFirst[ch] = [];
+            byFirst[ch].push(k);
+          });
+          Object.keys(byFirst).forEach(ch => {
+            byFirst[ch].sort((a, b) => b.length - a.length);
+          });
+          WORDS_DICT_BY_FIRST = byFirst;
+          return WORDS_DICT;
+        })
+        .catch(() => {
+          WORDS_DICT = {};
+          WORDS_DICT_BY_FIRST = {};
+          return WORDS_DICT;
+        });
+      return WORDS_DICT_LOADING;
+    }
+    ensureWordsDict();
+
+    function segmentThaiText(text) {
+      if (!WORDS_DICT || !WORDS_DICT_BY_FIRST) return [{ text, isWord: false }];
+      const n = text.length;
+      const dpLen = new Array(n + 1).fill(0);
+      const dpNext = new Array(n + 1).fill(1);
+      const dpHit = new Array(n + 1).fill(false);
+
+      for (let i = n - 1; i >= 0; i--) {
+        let bestLen = dpLen[i + 1];
+        let bestNext = i + 1;
+        let bestHit = false;
+        const cands = WORDS_DICT_BY_FIRST[text[i]];
+        if (cands) {
+          for (let k = 0; k < cands.length; k++) {
+            const w = cands[k];
+            if (text.startsWith(w, i)) {
+              const j = i + w.length;
+              const candLen = w.length + dpLen[j];
+              if (candLen > bestLen) {
+                bestLen = candLen;
+                bestNext = j;
+                bestHit = true;
+              }
+            }
+          }
+        }
+        dpLen[i] = bestLen;
+        dpNext[i] = bestNext;
+        dpHit[i] = bestHit;
+      }
+
+      const out = [];
+      let i = 0;
+      while (i < n) {
+        const j = dpNext[i];
+        const seg = text.slice(i, j);
+        if (dpHit[i]) {
+          out.push({ text: seg, isWord: true });
+        } else if (out.length && !out[out.length - 1].isWord && /^[\u0E00-\u0E7F]+$/.test(out[out.length - 1].text) && /^[\u0E00-\u0E7F]+$/.test(seg)) {
+          out[out.length - 1].text += seg;
+        } else {
+          out.push({ text: seg, isWord: false });
+        }
+        i = j;
+      }
+      return out;
+    }
+
     function highlightPatternInThai(sentenceTh, patternTh) {
-      const safe = escHtml(sentenceTh);
-      if (!patternTh) return safe;
-      const cleanPat = String(patternTh).replace(/\([^)]*\)/g, '');
-      const tokens = Array.from(new Set(
+      const cleanPat = String(patternTh || '').replace(/\([^)]*\)/g, '');
+      const patTokens = Array.from(new Set(
         (cleanPat.match(/[\u0E00-\u0E7F]{2,}/g) || [])
       )).sort((a, b) => b.length - a.length);
-      if (!tokens.length) return safe;
-      const re = new RegExp('(' + tokens.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'g');
-      return safe.replace(re, '<mark class="pat-hl">$1</mark>');
+
+      const patRanges = [];
+      if (patTokens.length) {
+        const re = new RegExp('(' + patTokens.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'g');
+        let m;
+        while ((m = re.exec(sentenceTh)) !== null) {
+          patRanges.push([m.index, m.index + m[0].length]);
+        }
+      }
+      function overlapsPat(start, end) {
+        return patRanges.some(([s, e]) => start < e && end > s);
+      }
+
+      const segs = segmentThaiText(sentenceTh);
+      let cursor = 0;
+      return segs.map(seg => {
+        const start = cursor;
+        const end = cursor + seg.text.length;
+        cursor = end;
+        const isHl = overlapsPat(start, end);
+        const cls = (seg.isWord ? 'word-tok ' : '') + (isHl ? 'pat-hl' : '');
+        if (seg.isWord || isHl) {
+          return '<span class="' + cls.trim() + '" data-word="' + escHtml(seg.text) + '">' + escHtml(seg.text) + '</span>';
+        }
+        return escHtml(seg.text);
+      }).join('');
     }
+
+    (function initWordPopup() {
+      const popup = $('wordDictPopup');
+      const thEl = $('dictPopTh');
+      const metaEl = $('dictPopMeta');
+      const meanEl = $('dictPopMean');
+      const partsEl = $('dictPopParts');
+      const closeBtn = $('dictPopClose');
+      const speakBtn = $('dictPopSpeak');
+      if (!popup) return;
+
+      let activeWord = '';
+      let activeEl = null;
+
+      function hidePopup() {
+        popup.classList.add('is-hidden');
+        if (activeEl) activeEl.classList.remove('is-selected');
+        activeEl = null;
+      }
+
+      function showPopup(word, targetEl) {
+        ensureWordsDict().then(dict => {
+          if (activeEl) activeEl.classList.remove('is-selected');
+          activeEl = targetEl || null;
+          if (activeEl) activeEl.classList.add('is-selected');
+          activeWord = word;
+
+          const entry = dict[word];
+          thEl.textContent = word;
+          if (entry) {
+            const [pron, roman, meaning, cat] = entry;
+            metaEl.textContent = (cat ? '[' + cat + '] ' : '') + (pron ? pron + ' · ' : '') + (roman || '');
+            meanEl.textContent = meaning || '뜻 정보 없음';
+          } else {
+            metaEl.textContent = '사전 미등록 조합';
+            meanEl.textContent = '단일 항목이 없어 구성 단어를 아래에서 확인해 보세요.';
+          }
+
+          // Sub-word breakdown for compound words
+          const parts = [];
+          for (let i = 0; i < word.length; i++) {
+            for (let len = Math.min(word.length - i, 10); len >= 2; len--) {
+              const sub = word.slice(i, i + len);
+              if (sub !== word && dict[sub]) {
+                parts.push(sub + ' (' + dict[sub][2] + ')');
+                i += len - 1;
+                break;
+              }
+            }
+          }
+          if (parts.length) {
+            partsEl.innerHTML = parts.slice(0, 6).map(p => '<span class="dict-part-chip">' + escHtml(p) + '</span>').join('');
+            partsEl.classList.remove('is-hidden');
+          } else {
+            partsEl.innerHTML = '';
+            partsEl.classList.add('is-hidden');
+          }
+
+          popup.classList.remove('is-hidden');
+        });
+      }
+
+      document.addEventListener('click', e => {
+        const tok = e.target.closest('.word-tok');
+        if (tok) {
+          e.stopPropagation();
+          const w = tok.dataset.word || tok.textContent.trim();
+          if (w) showPopup(w, tok);
+          return;
+        }
+        if (!popup.contains(e.target)) {
+          hidePopup();
+        }
+      });
+
+      closeBtn.addEventListener('click', hidePopup);
+      speakBtn.addEventListener('click', () => {
+        if (!activeWord || !('speechSynthesis' in window)) return;
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(activeWord);
+        u.lang = 'th-TH';
+        u.rate = 0.92;
+        window.speechSynthesis.speak(u);
+      });
+    })();
 
     function buildSceneCard(s, c) {
       const pat = PATTERN_MAP[s.p];
@@ -4459,5 +4734,17 @@
       });
     })();
   </script>
+  <div id="wordDictPopup" class="dict-popup is-hidden" role="dialog" aria-label="단어 사전 팝업">
+    <div class="dict-pop-head">
+      <div class="dict-pop-th" id="dictPopTh"></div>
+      <div class="dict-pop-actions">
+        <button type="button" id="dictPopSpeak" class="dict-pop-btn">🔊 듣기</button>
+        <button type="button" id="dictPopClose" class="dict-pop-btn">닫기</button>
+      </div>
+    </div>
+    <div class="dict-pop-meta" id="dictPopMeta"></div>
+    <div class="dict-pop-mean" id="dictPopMean"></div>
+    <div class="dict-pop-parts" id="dictPopParts"></div>
+  </div>
 </body>
 </html>
