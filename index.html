@@ -1995,7 +1995,7 @@
 
       <div id="globalSearchPanel" class="global-search-panel is-hidden">
         <div class="gs-input-row">
-          <input id="globalSearchInput" class="gs-input" type="search" placeholder="전 작품 태국어 · 로마자(성조 무시) · 한국어 통합검색">
+          <input id="globalSearchInput" class="gs-input" type="search" autocomplete="off" placeholder="전 작품 태국어 · 로마자(성조 무시) · 한국어 통합검색">
           <button id="globalSearchClear" class="gs-clear" type="button" aria-label="지우기">×</button>
         </div>
         <div id="globalSearchMeta" class="gs-meta"></div>
@@ -3820,6 +3820,9 @@
               panel.classList.add('is-hidden');
               btn.classList.remove('is-open');
               btn.setAttribute('aria-expanded', 'false');
+              input.value = '';
+              resEl.innerHTML = '';
+              clearBtn.classList.remove('visible');
               navigateTo({ view: 'study', dramaId: drama.id, tab: 'episodes', ep: sc ? sc.ep : 1, patternId: 'ALL', pairId: 'ALL', workId: (sc && sc.work) ? sc.work : 'ALL' }, true);
               if (sc) {
                 setTimeout(() => {
@@ -3840,6 +3843,10 @@
         if (!isHidden) {
           input.focus();
           runGlobalSearch(input.value);
+        } else {
+          input.value = '';
+          resEl.innerHTML = '';
+          clearBtn.classList.remove('visible');
         }
       });
 
