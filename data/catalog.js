@@ -142,5 +142,22 @@ window.LIBRARY_CATALOG = [
     "dataFile": "./data/broken-of-love.js",
     "totalScenes": 148,
     "totalPatterns": 45
+  },
+  {
+    "id": "rollercoaster",
+    "titleEn": "Rollercoaster the Series",
+    "spineTitle": "Rollercoaster",
+    "titleTh": "รักขบวนนี้หัวใจเกือบวาย",
+    "shelf": 0,
+    "slot": 7,
+    "spineColor": "#EFF5FA",
+    "spineBg": "linear-gradient(90deg, #DCE7F2 0%, #EFF5FA 28%, #E6EFF7 82%, #D0DFEC 100%)",
+    "spineTextColor": "#2D4A63",
+    "spineW": 20,
+    "spineH": 98,
+    "cover": "./covers/rollercoaster.jpg",
+    "dataFile": "./data/rollercoaster.js",
+    "totalScenes": 197,
+    "totalPatterns": 50
   }
 ];
