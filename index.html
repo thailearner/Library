@@ -1517,6 +1517,7 @@
       font-weight: 600;
       line-height: 1.5;
       color: var(--ink);
+      cursor: default;
     }
 
     .sent-roman {
@@ -2235,13 +2236,27 @@
       flex-shrink: 0;
     }
     .dict-pop-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
       border: 1px solid rgba(39,37,34,0.22);
       background: #F2EFE9;
       color: #272522;
       border-radius: 6px;
-      padding: 4px 9px;
+      padding: 5px 10px;
       font-size: 11.5px;
+      font-weight: 500;
+      line-height: 1;
       cursor: pointer;
+      transition: background 0.14s ease, color 0.14s ease;
+    }
+    .dict-pop-btn:hover {
+      background: #E8E3D9;
+    }
+    .dict-pop-btn:active {
+      background: #272522;
+      color: #FAF8F4;
+      border-color: #272522;
     }
     .dict-pop-meta {
       font-size: 12px;
@@ -2276,7 +2291,7 @@
     <div class="dict-pop-head">
       <div class="dict-pop-th" id="dictPopTh"></div>
       <div class="dict-pop-actions">
-        <button type="button" id="dictPopSpeak" class="dict-pop-btn">🔊 듣기</button>
+        <button type="button" id="dictPopSpeak" class="dict-pop-btn" aria-label="발음 듣기"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg><span>듣기</span></button>
         <button type="button" id="dictPopClose" class="dict-pop-btn">닫기</button>
       </div>
     </div>
@@ -3484,10 +3499,16 @@
         });
       }
 
+      window.__hideWordPopup = hidePopup;
+
       document.addEventListener('click', e => {
         const tok = e.target.closest('.word-tok');
         if (tok) {
           e.stopPropagation();
+          if (activeEl === tok && !popup.classList.contains('is-hidden')) {
+            hidePopup();
+            return;
+          }
           const w = tok.dataset.word || tok.textContent.trim();
           if (w) showPopup(w, tok);
           return;
@@ -3572,7 +3593,8 @@
           '</div>' +
         '</div>';
 
-      card.querySelector('.sentence-box').addEventListener('click', () => {
+      card.querySelector('.sentence-box').addEventListener('click', (e) => {
+        if (e.target.closest('.word-tok') || e.target.closest('.sent-th')) return;
         const lbl = 'EP.' + s.ep + ' (' + s.part + '/' + getPartCountForEp(s.ep) + ') · ' + fmtTime(s.sec) + ' · ' + s.spk;
         playVideoAt(s.vid, s.sec, s.id, lbl);
       });
@@ -4143,6 +4165,7 @@
     }
 
     function navigateTo(nextNav, push) {
+      if (typeof window.__hideWordPopup === 'function') window.__hideWordPopup();
       const merged = { ...nav, ...nextNav };
       if (push) {
         try { history.pushState(merged, '', ''); } catch (e) {}
@@ -4151,6 +4174,7 @@
     }
 
     window.addEventListener('popstate', ev => {
+      if (typeof window.__hideWordPopup === 'function') window.__hideWordPopup();
       searchInput.value = '';
       if (ev.state && ev.state.view) {
         applyNav(ev.state);
