@@ -342,126 +342,6 @@ window.DRAMA_DATA["kapook-ciize"] = {
   "patterns": [
     {
       "id": "01",
-      "th": "ถ้า... ก็...",
-      "roman": "thâa ... kô ...",
-      "ko": "‘만약 ~하면 ~하다’ 조건·가정",
-      "formula": "ถ้า + 조건 + ก็ + 결과 (thâa ... gɔ̂ɔ ...)",
-      "nuance": "구어에서 가장 자주 쓰이는 조건문. ถ้า 뒤에 상황을 두고 ก็로 결과를 자연스럽게 연결 기능."
-    },
-    {
-      "id": "02",
-      "th": "ไม่ได้... แค่...",
-      "roman": "mâi dâi ... khâe ...",
-      "ko": "‘~한 게 아니라 단지 ~일 뿐이야’ 해명·부정",
-      "formula": "ไม่ได้ + A + แค่ + B (mâi dâi ... khɛ̂ɛ ...)",
-      "nuance": "상대의 오해를 풀거나 자신의 진짜 의도를 짚어 줄 때 쓰는 핵심 반박 패턴."
-    },
-    {
-      "id": "03",
-      "th": "ไม่เคย... เลย",
-      "roman": "mâi khoei ... loei",
-      "ko": "‘한 번도 ~해 본 적 없어’ 강한 부정",
-      "formula": "ไม่เคย + 동사 + เลย (mâi khəəi ... ləəi)",
-      "nuance": "ไม่เคย(경험 부정) 끝에 เลย를 붙여 단 한 번도 그렇지 않았음을 강조 기능."
-    },
-    {
-      "id": "04",
-      "th": "ไม่อยาก(ให้)...",
-      "roman": "mâi yàak (hâi) ...",
-      "ko": "‘~하고 싶지 않아 / ~하게 두고 싶지 않아’",
-      "formula": "ไม่อยาก(ให้) + 동사 (mâi yàak (hâi) ...)",
-      "nuance": "ไม่อยาก은 본인의 바람 부정, ไม่อยากให้ + 주어 + 동사는 상대가 어떤 일을 겪지 않길 바라는 의미."
-    },
-    {
-      "id": "05",
-      "th": "ทำไม(ถึง)...",
-      "roman": "tham-mai (thǔeng) ...",
-      "ko": "‘왜 ~하는 거야?’ 이유 추궁·의문",
-      "formula": "ทำไม + 주어 + (ถึง) + 동사 (tham-mai (thʉ̌ng) ...)",
-      "nuance": "ถึง을 넣으면 ‘도대체 어째서 ~까지 하게 된 건지’ 감정과 의아함이 더 어감 심화."
-    },
-    {
-      "id": "06",
-      "th": "ขอ... (หน่อย)ได้ไหม",
-      "roman": "khǒo ... (nòi) dâi mǎi",
-      "ko": "‘~ 좀 해도 될까 / ~할 수 있을까?’ 정중한 부탁",
-      "formula": "ขอ + 명사/동사 + (หน่อย)ได้ไหม (khɔ̌ɔ ... dâi mǎi)",
-      "nuance": "หน่อย로 어감을 부드럽게 만들고 ได้ไหม로 상대의 허락을 구하는 일상 필수 패턴."
-    },
-    {
-      "id": "07",
-      "th": "แค่... ก็พอ",
-      "roman": "khâe ... kô phoo",
-      "ko": "‘그냥 ~만 하면 돼’ 최소 조건·선 긋기",
-      "formula": "แค่ + 동사/명사 + ก็พอ (khɛ̂ɛ ... gɔ̂ɔ phɔɔ)",
-      "nuance": "복잡한 요구를 줄이고 ‘딱 이것만이면 충분해’라고 선을 긋거나 안심시킬 때 사용."
-    },
-    {
-      "id": "08",
-      "th": "...ใช่ไหม / ใช่ป่ะ",
-      "roman": "... châi mǎi / châi pà",
-      "ko": "‘~이지? / ~맞지?’ 확인·동의 구하기",
-      "formula": "문장 + ใช่ไหม / ใช่ป่ะ (... châi mǎi)",
-      "nuance": "ใช่ไหม는 표준 구어, ใช่ป่ะ는 친한 사이에서 툭 던지는 캐주얼한 확인 어미."
-    },
-    {
-      "id": "09",
-      "th": "ไม่เป็นไร...",
-      "roman": "mâi pen rai ...",
-      "ko": "‘괜찮아 ~’ 위로·수용",
-      "formula": "ไม่เป็นไร + 문장 (mâi bpen rai ...)",
-      "nuance": "상대의 미안함이나 걱정을 덜어 주며 대화를 부드럽게 이어 가는 만능 표현."
-    },
-    {
-      "id": "10",
-      "th": "อย่า... เลย(นะ)",
-      "roman": "yàa ... loei (ná)",
-      "ko": "‘~하지 마 / 제발 ~하지 말아 줘’ 만류·당부",
-      "formula": "อย่า + 동사 + เลย(นะ) (yàa ... ləəi ná)",
-      "nuance": "단순 금지(อย่า) 뒤에 เลย나 นะ를 붙여 설득하거나 애원하는 뉘앙스를 뉘앙스 추가."
-    },
-    {
-      "id": "11",
-      "th": "เพราะ(ว่า)...",
-      "roman": "phró (wâa) ...",
-      "ko": "‘~이기 때문이야’ 이유·근거 설명",
-      "formula": "เพราะ(ว่า) + 이유 (phrɔ́ (wâa) ...)",
-      "nuance": "앞선 행동이나 감정의 원인을 솔직하게 밝힐 때 쓰는 가장 기본적인 인과 연결어."
-    },
-    {
-      "id": "12",
-      "th": "แต่(ว่า)...",
-      "roman": "tàe (wâa) ...",
-      "ko": "‘하지만 / 그런데 ~’ 전환·반전",
-      "formula": "แต่(ว่า) + 문장 (dtɛ̀ɛ (wâa) ...)",
-      "nuance": "상대 말을 일단 받아 준 뒤 자신의 속마음이나 반론을 꺼낼 때 사용."
-    },
-    {
-      "id": "13",
-      "th": "...ได้ไหม / ...มั้ย",
-      "roman": "... dâi mǎi / ... mǎi",
-      "ko": "‘~할래? / ~할 수 있어?’ 제안·질문",
-      "formula": "동사 + ได้ไหม / มั้ย (... dâi mǎi)",
-      "nuance": "상대의 의향이나 가능 여부를 가볍게 물을 때 문장 끝에 결합."
-    },
-    {
-      "id": "14",
-      "th": "...แล้ว (นะ/ล่ะ)",
-      "roman": "... láeo (ná / lâ)",
-      "ko": "‘이미 ~했어 / 이제 ~이야’ 완료·변화",
-      "formula": "동사/형용사 + แล้ว (... lɛ́ɛo)",
-      "nuance": "상황이 이미 바뀌었거나 결정이 끝났음을 알릴 때 쓰는 핵심 시제·상태 표지야."
-    },
-    {
-      "id": "15",
-      "th": "...อยู่ / ...สินะ",
-      "roman": "... yùu / ... sì ná",
-      "ko": "‘~한 상태야 / ~이구나’ 상태·확인",
-      "formula": "문장 + อยู่ / สินะ (... yùu / sì ná)",
-      "nuance": "อยู่는 동작·상태의 지속, สินะ는 상대의 정체나 의도를 꿰뚫어 보고 확인하는 어미."
-    },
-    {
-      "id": "16",
       "th": "...กันเถอะ / ...เหอะ",
       "roman": "... kan thòe / ... hòe",
       "ko": "‘우리 ~하자 / 그냥 ~해’ 권유·결단",
@@ -469,12 +349,132 @@ window.DRAMA_DATA["kapook-ciize"] = {
       "nuance": "함께 행동하자고 제안하거나(กันเถอะ) 상대에게 한 발 물러나 권할 때(เถอะ/เหอะ) 써."
     },
     {
-      "id": "17",
+      "id": "02",
+      "th": "ก็เลย...",
+      "roman": "kô-loei ...",
+      "ko": "‘그래서 ~하게 됐어’ 자연스러운 결과",
+      "formula": "이유 + ก็เลย + 결과 (gɔ̂ɔ-ləəi ...)",
+      "nuance": "앞선 이유 때문에 자연스럽게 이어진 행동을 말할 때 구어에서 거의 빠지지 않고 써."
+    },
+    {
+      "id": "03",
+      "th": "ขอ... (หน่อย)ได้ไหม",
+      "roman": "khǒo ... (nòi) dâi mǎi",
+      "ko": "‘~ 좀 해도 될까 / ~할 수 있을까?’ 정중한 부탁",
+      "formula": "ขอ + 명사/동사 + (หน่อย)ได้ไหม (khɔ̌ɔ ... dâi mǎi)",
+      "nuance": "หน่อย로 어감을 부드럽게 만들고 ได้ไหม로 상대의 허락을 구하는 일상 필수 패턴."
+    },
+    {
+      "id": "04",
+      "th": "ต้อง...",
+      "roman": "tông ...",
+      "ko": "‘~해야 해 / 분명 ~일 거야’ 의무·확신",
+      "formula": "ต้อง + 동사 (dtɔ̂ɔng ...)",
+      "nuance": "피할 수 없는 의무나 강한 추측(‘분명 ~일 거야’)을 나타낼 때 사용."
+    },
+    {
+      "id": "05",
+      "th": "ถ้า... ก็...",
+      "roman": "thâa ... kô ...",
+      "ko": "‘만약 ~하면 ~하다’ 조건·가정",
+      "formula": "ถ้า + 조건 + ก็ + 결과 (thâa ... gɔ̂ɔ ...)",
+      "nuance": "구어에서 가장 자주 쓰이는 조건문. ถ้า 뒤에 상황을 두고 ก็로 결과를 자연스럽게 연결 기능."
+    },
+    {
+      "id": "06",
+      "th": "ทำไม(ถึง)...",
+      "roman": "tham-mai (thǔeng) ...",
+      "ko": "‘왜 ~하는 거야?’ 이유 추궁·의문",
+      "formula": "ทำไม + 주어 + (ถึง) + 동사 (tham-mai (thʉ̌ng) ...)",
+      "nuance": "ถึง을 넣으면 ‘도대체 어째서 ~까지 하게 된 건지’ 감정과 의아함이 더 어감 심화."
+    },
+    {
+      "id": "07",
+      "th": "...มาก / ...มากๆ เลย",
+      "roman": "... mâak / ... mâak-mâak loei",
+      "ko": "‘정말 많이 ~해’ 감정 강조",
+      "formula": "형용사/동사 + มาก(ๆ เลย) (... mâak)",
+      "nuance": "형용사·동사 뒤에 มาก을 겹치고 เลย를 붙이면 진심이 듬뿍 담긴 강조의미로 전환."
+    },
+    {
+      "id": "08",
+      "th": "ยิ่ง... ยิ่ง...",
+      "roman": "yîng ... yîng ...",
+      "ko": "‘~할수록 더욱 ~해지다’ 비례 강조",
+      "formula": "ยิ่ง + A + ก็ยิ่ง + B (yîng ... gɔ̂ɔ yîng ...)",
+      "nuance": "앞의 정도가 커질수록 뒤의 결과도 깊어진다는 걸 드라마틱하게 표현."
+    },
+    {
+      "id": "09",
       "th": "อยาก(จะ)...",
       "roman": "yàak (jà) ...",
       "ko": "‘~하고 싶어’ 솔직한 소망·의지",
       "formula": "อยาก(จะ) + 동사 (yàak (jà) ...)",
       "nuance": "마음속 바람이나 다짐을 담백하게 표현할 때 가장 자주 쓰이는 조동사 패턴."
+    },
+    {
+      "id": "10",
+      "th": "...อยู่ / ...สินะ",
+      "roman": "... yùu / ... sì ná",
+      "ko": "‘~한 상태야 / ~이구나’ 상태·확인",
+      "formula": "문장 + อยู่ / สินะ (... yùu / sì ná)",
+      "nuance": "อยู่는 동작·상태의 지속, สินะ는 상대의 정체나 의도를 꿰뚫어 보고 확인하는 어미."
+    },
+    {
+      "id": "11",
+      "th": "อย่า... เลย(นะ)",
+      "roman": "yàa ... loei (ná)",
+      "ko": "‘~하지 마 / 제발 ~하지 말아 줘’ 만류·당부",
+      "formula": "อย่า + 동사 + เลย(นะ) (yàa ... ləəi ná)",
+      "nuance": "단순 금지(อย่า) 뒤에 เลย나 นะ를 붙여 설득하거나 애원하는 뉘앙스를 뉘앙스 추가."
+    },
+    {
+      "id": "12",
+      "th": "เพราะ(ว่า)...",
+      "roman": "phró (wâa) ...",
+      "ko": "‘~이기 때문이야’ 이유·근거 설명",
+      "formula": "เพราะ(ว่า) + 이유 (phrɔ́ (wâa) ...)",
+      "nuance": "앞선 행동이나 감정의 원인을 솔직하게 밝힐 때 쓰는 가장 기본적인 인과 연결어."
+    },
+    {
+      "id": "13",
+      "th": "เพื่อ(ที่จะ)...",
+      "roman": "phûea (thîi jà) ...",
+      "ko": "‘~하기 위해서’ 분명한 목적",
+      "formula": "เพื่อ(ที่จะ) + 동사 (phʉ̂a thîi jà ...)",
+      "nuance": "행동의 목표나 이유를 또렷하게 밝힐 때 쓰는 목적 전치사·접속사."
+    },
+    {
+      "id": "14",
+      "th": "แค่... ก็พอ",
+      "roman": "khâe ... kô phoo",
+      "ko": "‘그냥 ~만 하면 돼’ 최소 조건·선 긋기",
+      "formula": "แค่ + 동사/명사 + ก็พอ (khɛ̂ɛ ... gɔ̂ɔ phɔɔ)",
+      "nuance": "복잡한 요구를 줄이고 ‘딱 이것만이면 충분해’라고 선을 긋거나 안심시킬 때 사용."
+    },
+    {
+      "id": "15",
+      "th": "แต่(ว่า)...",
+      "roman": "tàe (wâa) ...",
+      "ko": "‘하지만 / 그런데 ~’ 전환·반전",
+      "formula": "แต่(ว่า) + 문장 (dtɛ̀ɛ (wâa) ...)",
+      "nuance": "상대 말을 일단 받아 준 뒤 자신의 속마음이나 반론을 꺼낼 때 사용."
+    },
+    {
+      "id": "16",
+      "th": "...แล้ว (นะ/ล่ะ)",
+      "roman": "... láeo (ná / lâ)",
+      "ko": "‘이미 ~했어 / 이제 ~이야’ 완료·변화",
+      "formula": "동사/형용사 + แล้ว (... lɛ́ɛo)",
+      "nuance": "상황이 이미 바뀌었거나 결정이 끝났음을 알릴 때 쓰는 핵심 시제·상태 표지야."
+    },
+    {
+      "id": "17",
+      "th": "...ใช่ไหม / ใช่ป่ะ",
+      "roman": "... châi mǎi / châi pà",
+      "ko": "‘~이지? / ~맞지?’ 확인·동의 구하기",
+      "formula": "문장 + ใช่ไหม / ใช่ป่ะ (... châi mǎi)",
+      "nuance": "ใช่ไหม는 표준 구어, ใช่ป่ะ는 친한 사이에서 툭 던지는 캐주얼한 확인 어미."
     },
     {
       "id": "18",
@@ -486,51 +486,51 @@ window.DRAMA_DATA["kapook-ciize"] = {
     },
     {
       "id": "19",
-      "th": "...มาก / ...มากๆ เลย",
-      "roman": "... mâak / ... mâak-mâak loei",
-      "ko": "‘정말 많이 ~해’ 감정 강조",
-      "formula": "형용사/동사 + มาก(ๆ เลย) (... mâak)",
-      "nuance": "형용사·동사 뒤에 มาก을 겹치고 เลย를 붙이면 진심이 듬뿍 담긴 강조의미로 전환."
+      "th": "...ได้ไหม / ...มั้ย",
+      "roman": "... dâi mǎi / ... mǎi",
+      "ko": "‘~할래? / ~할 수 있어?’ 제안·질문",
+      "formula": "동사 + ได้ไหม / มั้ย (... dâi mǎi)",
+      "nuance": "상대의 의향이나 가능 여부를 가볍게 물을 때 문장 끝에 결합."
     },
     {
       "id": "20",
-      "th": "ยิ่ง... ยิ่ง...",
-      "roman": "yîng ... yîng ...",
-      "ko": "‘~할수록 더욱 ~해지다’ 비례 강조",
-      "formula": "ยิ่ง + A + ก็ยิ่ง + B (yîng ... gɔ̂ɔ yîng ...)",
-      "nuance": "앞의 정도가 커질수록 뒤의 결과도 깊어진다는 걸 드라마틱하게 표현."
-    },
-    {
-      "id": "21",
-      "th": "ก็เลย...",
-      "roman": "kô-loei ...",
-      "ko": "‘그래서 ~하게 됐어’ 자연스러운 결과",
-      "formula": "이유 + ก็เลย + 결과 (gɔ̂ɔ-ləəi ...)",
-      "nuance": "앞선 이유 때문에 자연스럽게 이어진 행동을 말할 때 구어에서 거의 빠지지 않고 써."
-    },
-    {
-      "id": "22",
-      "th": "ต้อง...",
-      "roman": "tông ...",
-      "ko": "‘~해야 해 / 분명 ~일 거야’ 의무·확신",
-      "formula": "ต้อง + 동사 (dtɔ̂ɔng ...)",
-      "nuance": "피할 수 없는 의무나 강한 추측(‘분명 ~일 거야’)을 나타낼 때 사용."
-    },
-    {
-      "id": "23",
-      "th": "เพื่อ(ที่จะ)...",
-      "roman": "phûea (thîi jà) ...",
-      "ko": "‘~하기 위해서’ 분명한 목적",
-      "formula": "เพื่อ(ที่จะ) + 동사 (phʉ̂a thîi jà ...)",
-      "nuance": "행동의 목표나 이유를 또렷하게 밝힐 때 쓰는 목적 전치사·접속사."
-    },
-    {
-      "id": "24",
       "th": "ไม่รู้(หรอกนะ)ว่า...",
       "roman": "mâi rúu (ròok ná) wâa ...",
       "ko": "‘~인지는 모르겠지만’ 양보·전제",
       "formula": "ไม่รู้(หรอกนะ)ว่า + 절 (mâi rúu wâa ...)",
       "nuance": "상대의 속내는 몰라도 내 입장은 분명하다고 선을 긋거나 솔직히 모른다고 할 때 사용."
+    },
+    {
+      "id": "21",
+      "th": "ไม่อยาก(ให้)...",
+      "roman": "mâi yàak (hâi) ...",
+      "ko": "‘~하고 싶지 않아 / ~하게 두고 싶지 않아’",
+      "formula": "ไม่อยาก(ให้) + 동사 (mâi yàak (hâi) ...)",
+      "nuance": "ไม่อยาก은 본인의 바람 부정, ไม่อยากให้ + 주어 + 동사는 상대가 어떤 일을 겪지 않길 바라는 의미."
+    },
+    {
+      "id": "22",
+      "th": "ไม่เคย... เลย",
+      "roman": "mâi khoei ... loei",
+      "ko": "‘한 번도 ~해 본 적 없어’ 강한 부정",
+      "formula": "ไม่เคย + 동사 + เลย (mâi khəəi ... ləəi)",
+      "nuance": "ไม่เคย(경험 부정) 끝에 เลย를 붙여 단 한 번도 그렇지 않았음을 강조 기능."
+    },
+    {
+      "id": "23",
+      "th": "ไม่เป็นไร...",
+      "roman": "mâi pen rai ...",
+      "ko": "‘괜찮아 ~’ 위로·수용",
+      "formula": "ไม่เป็นไร + 문장 (mâi bpen rai ...)",
+      "nuance": "상대의 미안함이나 걱정을 덜어 주며 대화를 부드럽게 이어 가는 만능 표현."
+    },
+    {
+      "id": "24",
+      "th": "ไม่ได้... แค่...",
+      "roman": "mâi dâi ... khâe ...",
+      "ko": "‘~한 게 아니라 단지 ~일 뿐이야’ 해명·부정",
+      "formula": "ไม่ได้ + A + แค่ + B (mâi dâi ... khɛ̂ɛ ...)",
+      "nuance": "상대의 오해를 풀거나 자신의 진짜 의도를 짚어 줄 때 쓰는 핵심 반박 패턴."
     }
   ],
   "scenes": [
@@ -569,7 +569,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC002",
       "work": "pluto",
-      "p": "03",
+      "p": "22",
       "ep": 1,
       "part": 2,
       "vid": "R917TJeA-c4",
@@ -601,7 +601,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC003",
       "work": "pluto",
-      "p": "02",
+      "p": "24",
       "ep": 2,
       "part": 2,
       "vid": "YHIlgMAROUo",
@@ -633,7 +633,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC004",
       "work": "pluto",
-      "p": "10",
+      "p": "11",
       "ep": 2,
       "part": 2,
       "vid": "YHIlgMAROUo",
@@ -665,7 +665,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC005",
       "work": "pluto",
-      "p": "01",
+      "p": "05",
       "ep": 3,
       "part": 2,
       "vid": "y48VBVL9WCg",
@@ -697,7 +697,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC006",
       "work": "pluto",
-      "p": "01",
+      "p": "05",
       "ep": 4,
       "part": 2,
       "vid": "ZEzr6RE7QK0",
@@ -724,7 +724,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC008",
       "work": "pluto",
-      "p": "06",
+      "p": "03",
       "ep": 5,
       "part": 2,
       "vid": "Ej4siaZz9t8",
@@ -756,7 +756,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC009",
       "work": "pluto",
-      "p": "04",
+      "p": "21",
       "ep": 5,
       "part": 2,
       "vid": "Ej4siaZz9t8",
@@ -788,7 +788,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC010",
       "work": "pluto",
-      "p": "16",
+      "p": "01",
       "ep": 5,
       "part": 2,
       "vid": "Ej4siaZz9t8",
@@ -820,7 +820,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC011",
       "work": "pluto",
-      "p": "03",
+      "p": "22",
       "ep": 5,
       "part": 3,
       "vid": "64tKe5JbM4s",
@@ -847,7 +847,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC012",
       "work": "pluto",
-      "p": "20",
+      "p": "08",
       "ep": 5,
       "part": 3,
       "vid": "64tKe5JbM4s",
@@ -874,7 +874,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC013",
       "work": "pluto",
-      "p": "14",
+      "p": "16",
       "ep": 5,
       "part": 4,
       "vid": "ct98x2A1szg",
@@ -933,7 +933,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC015",
       "work": "pluto",
-      "p": "11",
+      "p": "12",
       "ep": 6,
       "part": 3,
       "vid": "AoCYvUdPpbw",
@@ -965,7 +965,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC016",
       "work": "pluto",
-      "p": "12",
+      "p": "15",
       "ep": 6,
       "part": 4,
       "vid": "8LNJlT8maCA",
@@ -997,7 +997,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC017",
       "work": "pluto",
-      "p": "17",
+      "p": "09",
       "ep": 8,
       "part": 3,
       "vid": "ASGBRtv6TGI",
@@ -1029,7 +1029,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC018",
       "work": "pluto",
-      "p": "11",
+      "p": "12",
       "ep": 8,
       "part": 3,
       "vid": "ASGBRtv6TGI",
@@ -1056,7 +1056,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC019",
       "work": "pluto",
-      "p": "12",
+      "p": "15",
       "ep": 8,
       "part": 4,
       "vid": "n6PlV7Wi0lM",
@@ -1088,7 +1088,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC020",
       "work": "pluto",
-      "p": "14",
+      "p": "16",
       "ep": 9,
       "part": 1,
       "vid": "VXm8zPxC67I",
@@ -1120,7 +1120,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC021",
       "work": "pluto",
-      "p": "01",
+      "p": "05",
       "ep": 9,
       "part": 1,
       "vid": "VXm8zPxC67I",
@@ -1147,7 +1147,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC022",
       "work": "pluto",
-      "p": "16",
+      "p": "01",
       "ep": 10,
       "part": 1,
       "vid": "avVjQtZecEs",
@@ -1179,7 +1179,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC023",
       "work": "pluto",
-      "p": "12",
+      "p": "15",
       "ep": 11,
       "part": 2,
       "vid": "lrjXhDzziJc",
@@ -1211,7 +1211,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC024",
       "work": "pluto",
-      "p": "21",
+      "p": "02",
       "ep": 11,
       "part": 2,
       "vid": "lrjXhDzziJc",
@@ -1238,7 +1238,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC025",
       "work": "pluto",
-      "p": "19",
+      "p": "07",
       "ep": 11,
       "part": 2,
       "vid": "lrjXhDzziJc",
@@ -1265,7 +1265,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC026",
       "work": "pluto",
-      "p": "01",
+      "p": "05",
       "ep": 12,
       "part": 2,
       "vid": "y0x-k7nKuGM",
@@ -1292,7 +1292,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC027",
       "work": "pluto",
-      "p": "01",
+      "p": "05",
       "ep": 12,
       "part": 2,
       "vid": "y0x-k7nKuGM",
@@ -1319,7 +1319,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC028",
       "work": "revamp",
-      "p": "14",
+      "p": "16",
       "ep": 3,
       "part": 1,
       "vid": "yCD2i-ikUkk",
@@ -1351,7 +1351,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC029",
       "work": "revamp",
-      "p": "15",
+      "p": "10",
       "ep": 3,
       "part": 1,
       "vid": "yCD2i-ikUkk",
@@ -1383,7 +1383,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC030",
       "work": "revamp",
-      "p": "13",
+      "p": "19",
       "ep": 3,
       "part": 1,
       "vid": "yCD2i-ikUkk",
@@ -1415,7 +1415,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC031",
       "work": "revamp",
-      "p": "15",
+      "p": "10",
       "ep": 3,
       "part": 1,
       "vid": "yCD2i-ikUkk",
@@ -1447,7 +1447,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC032",
       "work": "revamp",
-      "p": "05",
+      "p": "06",
       "ep": 3,
       "part": 1,
       "vid": "yCD2i-ikUkk",
@@ -1506,7 +1506,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC034",
       "work": "girl-rules",
-      "p": "07",
+      "p": "14",
       "ep": 8,
       "part": 1,
       "vid": "Sl-WdeFT0d0",
@@ -1538,7 +1538,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC035",
       "work": "girl-rules",
-      "p": "06",
+      "p": "03",
       "ep": 8,
       "part": 2,
       "vid": "vCTs24dUWcU",
@@ -1570,7 +1570,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC036",
       "work": "girl-rules",
-      "p": "22",
+      "p": "04",
       "ep": 8,
       "part": 2,
       "vid": "vCTs24dUWcU",
@@ -1602,7 +1602,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC037",
       "work": "girl-rules",
-      "p": "02",
+      "p": "24",
       "ep": 8,
       "part": 2,
       "vid": "vCTs24dUWcU",
@@ -1634,7 +1634,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC038",
       "work": "girl-rules",
-      "p": "03",
+      "p": "22",
       "ep": 9,
       "part": 1,
       "vid": "PTwz4RjZBOI",
@@ -1661,7 +1661,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC039",
       "work": "girl-rules",
-      "p": "22",
+      "p": "04",
       "ep": 9,
       "part": 1,
       "vid": "PTwz4RjZBOI",
@@ -1693,7 +1693,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC040",
       "work": "girl-rules",
-      "p": "07",
+      "p": "14",
       "ep": 9,
       "part": 2,
       "vid": "x_SuoehHioQ",
@@ -1725,7 +1725,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC041",
       "work": "girl-rules",
-      "p": "05",
+      "p": "06",
       "ep": 9,
       "part": 3,
       "vid": "UjdNgeL6DGM",
@@ -1752,7 +1752,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC042",
       "work": "girl-rules",
-      "p": "08",
+      "p": "17",
       "ep": 9,
       "part": 4,
       "vid": "a2h6TiF_wT4",
@@ -1779,7 +1779,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC043",
       "work": "enemies",
-      "p": "12",
+      "p": "15",
       "ep": 5,
       "part": 2,
       "vid": "tP2TZqtIems",
@@ -1811,7 +1811,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC044",
       "work": "enemies",
-      "p": "01",
+      "p": "05",
       "ep": 5,
       "part": 2,
       "vid": "tP2TZqtIems",
@@ -1843,7 +1843,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC045",
       "work": "enemies",
-      "p": "22",
+      "p": "04",
       "ep": 5,
       "part": 4,
       "vid": "5mH9ZWhjUEk",
@@ -1875,7 +1875,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC046",
       "work": "enemies",
-      "p": "12",
+      "p": "15",
       "ep": 5,
       "part": 4,
       "vid": "5mH9ZWhjUEk",
@@ -1934,7 +1934,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC048",
       "work": "enemies",
-      "p": "24",
+      "p": "20",
       "ep": 6,
       "part": 1,
       "vid": "m7N0L1C0nig",
@@ -1966,7 +1966,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC049",
       "work": "enemies",
-      "p": "11",
+      "p": "12",
       "ep": 6,
       "part": 1,
       "vid": "m7N0L1C0nig",
@@ -1998,7 +1998,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC050",
       "work": "enemies",
-      "p": "02",
+      "p": "24",
       "ep": 6,
       "part": 1,
       "vid": "m7N0L1C0nig",
@@ -2030,7 +2030,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC051",
       "work": "enemies",
-      "p": "13",
+      "p": "19",
       "ep": 6,
       "part": 3,
       "vid": "iFxDKFwY7VA",
@@ -2062,7 +2062,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC052",
       "work": "enemies",
-      "p": "01",
+      "p": "05",
       "ep": 6,
       "part": 3,
       "vid": "iFxDKFwY7VA",
@@ -2094,7 +2094,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC053",
       "work": "enemies",
-      "p": "01",
+      "p": "05",
       "ep": 6,
       "part": 3,
       "vid": "iFxDKFwY7VA",
@@ -2126,7 +2126,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC054",
       "work": "enemies",
-      "p": "09",
+      "p": "23",
       "ep": 7,
       "part": 1,
       "vid": "tqmuq_UmRb4",
@@ -2158,7 +2158,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC055",
       "work": "enemies",
-      "p": "05",
+      "p": "06",
       "ep": 7,
       "part": 3,
       "vid": "I00-xKlFuCE",
@@ -2190,7 +2190,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC056",
       "work": "enemies",
-      "p": "19",
+      "p": "07",
       "ep": 7,
       "part": 4,
       "vid": "1pG0SB2i0mA",
@@ -2222,7 +2222,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC057",
       "work": "enemies",
-      "p": "05",
+      "p": "06",
       "ep": 7,
       "part": 4,
       "vid": "1pG0SB2i0mA",
@@ -2254,7 +2254,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC058",
       "work": "enemies",
-      "p": "01",
+      "p": "05",
       "ep": 7,
       "part": 4,
       "vid": "1pG0SB2i0mA",
@@ -2286,7 +2286,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC059",
       "work": "enemies",
-      "p": "07",
+      "p": "14",
       "ep": 8,
       "part": 1,
       "vid": "DhnFa-c5I3o",
@@ -2318,7 +2318,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC060",
       "work": "enemies",
-      "p": "02",
+      "p": "24",
       "ep": 10,
       "part": 1,
       "vid": "DxhklTu8DLM",
@@ -2350,7 +2350,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC061",
       "work": "enemies",
-      "p": "23",
+      "p": "13",
       "ep": 10,
       "part": 1,
       "vid": "DxhklTu8DLM",
@@ -2382,7 +2382,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC062",
       "work": "enemies",
-      "p": "12",
+      "p": "15",
       "ep": 10,
       "part": 1,
       "vid": "DxhklTu8DLM",
@@ -2414,7 +2414,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC063",
       "work": "enemies",
-      "p": "07",
+      "p": "14",
       "ep": 10,
       "part": 1,
       "vid": "DxhklTu8DLM",
@@ -2446,7 +2446,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC064",
       "work": "enemies",
-      "p": "14",
+      "p": "16",
       "ep": 10,
       "part": 2,
       "vid": "ySV96GQyQ_8",
@@ -2478,7 +2478,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC065",
       "work": "enemies",
-      "p": "08",
+      "p": "17",
       "ep": 10,
       "part": 3,
       "vid": "HlZygkNvlkA",
@@ -2505,7 +2505,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC066",
       "work": "enemies",
-      "p": "12",
+      "p": "15",
       "ep": 10,
       "part": 3,
       "vid": "HlZygkNvlkA",
@@ -2537,7 +2537,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC067",
       "work": "enemies",
-      "p": "17",
+      "p": "09",
       "ep": 10,
       "part": 3,
       "vid": "HlZygkNvlkA",

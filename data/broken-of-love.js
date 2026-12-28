@@ -207,22 +207,70 @@ window.DRAMA_DATA["broken-of-love"] = {
   "patterns": [
     {
       "id": "01",
-      "th": "ไม่...เลย",
-      "roman": "mâi ... loei",
-      "ko": "전혀 ~하지 않다",
-      "formula": "ไม่ (mâi, ~않다) + 동사/형용사 + เลย (loei, 전혀)",
-      "nuance": "부정문 끝에 เลย를 붙여 부정의 의미를 강하게 강조하는 표현."
+      "th": "กว่าจะ...",
+      "roman": "kwàa jà ...",
+      "ko": "~하기까지 / 겨우 ~해서",
+      "formula": "กว่าจะ (kwàa jà, ~하기까지) + 동사 + 결과",
+      "nuance": "어떤 결과에 도달하기까지 많은 시간이나 노력이 들었음을 강조하는 표현."
     },
     {
       "id": "02",
-      "th": "เคย...ไหม",
-      "roman": "khoei ... mǎi",
-      "ko": "~해 본 적 있나요?",
-      "formula": "주어 + เคย (khoei, ~한 적이 있다) + 동사 + ไหม (mǎi, 의문사)",
-      "nuance": "과거의 경험 유무를 물을 때 사용하는 의문 표현."
+      "th": "ก็เลย...",
+      "roman": "kô loei ...",
+      "ko": "그래서 ~했다",
+      "formula": "원인절 + ก็เลย (kô loei, 그래서) + 결과절",
+      "nuance": "앞선 이유나 상황 때문에 자연스럽게 이어진 결과를 연결하는 표현."
     },
     {
       "id": "03",
+      "th": "ขอบคุณที่...",
+      "roman": "khòop-khun thîi ...",
+      "ko": "~해 줘서 고마워",
+      "formula": "ขอบคุณ (khòop-khun, 감사하다) + ที่ (thîi, ~한 것에 대해) + 이유",
+      "nuance": "감사의 구체적인 이유를 덧붙여 진심을 전하는 표현."
+    },
+    {
+      "id": "04",
+      "th": "ขอแค่...",
+      "roman": "khǒo khâe ...",
+      "ko": "그저 ~만 바라다",
+      "formula": "ขอ (khǒo, 청하다) + แค่ (khâe, 단지) + 조건/바람",
+      "nuance": "다른 것은 다 필요 없고 단 하나의 조건만 간절히 바랄 때 쓰는 표현."
+    },
+    {
+      "id": "05",
+      "th": "ขอโทษ...",
+      "roman": "khǒo-thôot ...",
+      "ko": "미안해 / 죄송합니다",
+      "formula": "ขอโทษ (khǒo-thôot, 미안하다) (+ ที่ + 이유)",
+      "nuance": "상대에게 사과하거나 양해를 구할 때 쓰는 표현."
+    },
+    {
+      "id": "06",
+      "th": "คง...",
+      "roman": "khong ...",
+      "ko": "아마 ~일 것이다",
+      "formula": "주어 + คง (khong, 아마도) + 동사/형용사",
+      "nuance": "화자의 짐작이나 불확실한 추정을 부드럽게 나타내는 조동사 표현."
+    },
+    {
+      "id": "07",
+      "th": "...จัง / ...จังเลย",
+      "roman": "... jang / ... jang loei",
+      "ko": "정말 ~하다",
+      "formula": "형용사/동사 + จัง (jang, 정말) (+ เลย)",
+      "nuance": "감정이나 상태에 대한 솔직한 감탄을 드러내는 구어체 표현."
+    },
+    {
+      "id": "08",
+      "th": "...ดีกว่า",
+      "roman": "... dii kwàa",
+      "ko": "~하는 편이 낫다",
+      "formula": "동사구/명사 + ดีกว่า (dii kwàa, 더 낫다)",
+      "nuance": "여러 선택지 가운데 더 나은 대안을 제안하거나 결정할 때 쓰는 표현."
+    },
+    {
+      "id": "09",
       "th": "ตั้งแต่...",
       "roman": "tâng-tàe ...",
       "ko": "~부터 / ~이래로",
@@ -230,60 +278,12 @@ window.DRAMA_DATA["broken-of-love"] = {
       "nuance": "특정 과거 시점부터 현재까지 이어지는 상태나 행동을 나타내는 표현."
     },
     {
-      "id": "04",
-      "th": "ไม่เป็นไร",
-      "roman": "mâi pen rai",
-      "ko": "괜찮아 / 별일 아니야",
-      "formula": "ไม่ (mâi, 아니다) + เป็น (pen, 되다) + ไร (rai, 무엇)",
-      "nuance": "상대를 안심시키거나 사과·감사를 부드럽게 받아넘기는 표현."
-    },
-    {
-      "id": "05",
-      "th": "ถ้า...ก็...",
-      "roman": "thâa ... kô ...",
-      "ko": "만약 ~하면 ~하다",
-      "formula": "ถ้า (thâa, 만약) + 조건절 + ก็ (kô, 그러면) + 결과절",
-      "nuance": "가정이나 조건에 따른 결과를 연결하는 기본 조건문 구조."
-    },
-    {
-      "id": "06",
-      "th": "อยากให้...",
-      "roman": "yàak hâi ...",
-      "ko": "~가 ~해 주길 바라다",
-      "formula": "อยาก (yàak, 원하다) + ให้ (hâi, ~하게 하다) + 대상 + 동사",
-      "nuance": "상대방이 특정 행동을 하기를 바라는 소망·요청 표현."
-    },
-    {
-      "id": "07",
-      "th": "...หรือเปล่า",
-      "roman": "... rǔe plàao",
-      "ko": "~인지 아닌지 / ~한가요?",
-      "formula": "문장 + หรือเปล่า (rǔe plàao, ~인지 아닌지)",
-      "nuance": "사실 여부나 상태를 부드럽게 확인하는 의문 종결 표현."
-    },
-    {
-      "id": "08",
-      "th": "ต้อง...",
-      "roman": "tông ...",
-      "ko": "~해야 한다 / 틀림없이 ~하다",
-      "formula": "주어 + ต้อง (tông, ~해야 한다) + 동사",
-      "nuance": "의무·필요성 또는 강한 확신을 나타내는 조동사 표현."
-    },
-    {
-      "id": "09",
-      "th": "ไม่เคย...",
-      "roman": "mâi khoei ...",
-      "ko": "한 번도 ~한 적 없다",
-      "formula": "ไม่ (mâi, ~않다) + เคย (khoei, ~한 적 있다) + 동사",
-      "nuance": "과거부터 지금까지 해당 경험이 전혀 없음을 나타내는 표현."
-    },
-    {
       "id": "10",
-      "th": "เพราะว่า...",
-      "roman": "phró-wâa ...",
-      "ko": "왜냐하면 ~이기 때문에",
-      "formula": "เพราะว่า (phró-wâa, ~때문에) + 이유절",
-      "nuance": "앞선 상황이나 행동의 직접적인 원인을 설명하는 접속 표현."
+      "th": "ต่อให้...ก็...",
+      "roman": "tòo hâi ... kô ...",
+      "ko": "설령 ~하더라도 ~하다",
+      "formula": "ต่อให้ (tòo hâi, 설령 ~해도) + 양보절 + ก็ (kô, 그래도)",
+      "nuance": "극단적인 가정을 두면서도 변하지 않는 의지를 강조하는 표현."
     },
     {
       "id": "11",
@@ -295,38 +295,22 @@ window.DRAMA_DATA["broken-of-love"] = {
     },
     {
       "id": "12",
-      "th": "...สักที",
-      "roman": "... sàk-thii",
-      "ko": "제발 좀 ~해 / 드디어 ~하다",
-      "formula": "동사/명령문 + สักที (sàk-thii, 좀/드디어)",
-      "nuance": "오래 기다린 일의 성사나 답답한 상황에서의 재촉을 나타내는 표현."
+      "th": "ต่างหาก",
+      "roman": "tàang-hàak",
+      "ko": "오히려 ~인걸",
+      "formula": "명사/문장 + ต่างหาก (tàang-hàak, 오히려 ~쪽)",
+      "nuance": "상대의 말을 정정하며 진짜 대상이나 이유를 강조하는 표현."
     },
     {
       "id": "13",
-      "th": "ไม่ว่า...ก็...",
-      "roman": "mâi-wâa ... kô ...",
-      "ko": "~하든지 간에 / 아무리 ~해도",
-      "formula": "ไม่ว่า (mâi-wâa, ~에 상관없이) + 조건/의문사 + ก็ (kô, ~도)",
-      "nuance": "어떤 상황이나 조건에서도 변하지 않는 태도를 강조하는 양보 표현."
+      "th": "ต้อง...",
+      "roman": "tông ...",
+      "ko": "~해야 한다 / 틀림없이 ~하다",
+      "formula": "주어 + ต้อง (tông, ~해야 한다) + 동사",
+      "nuance": "의무·필요성 또는 강한 확신을 나타내는 조동사 표현."
     },
     {
       "id": "14",
-      "th": "...ได้ไหม",
-      "roman": "... dâi mǎi",
-      "ko": "~해도 될까요? / ~해 줄 수 있나요?",
-      "formula": "동사구 + ได้ (dâi, 가능하다) + ไหม (mǎi, 의문사)",
-      "nuance": "허락을 구하거나 상대에게 정중히 부탁할 때 쓰는 표현."
-    },
-    {
-      "id": "15",
-      "th": "สัญญาว่า...",
-      "roman": "sǎn-yaa wâa ...",
-      "ko": "~하겠다고 약속하다",
-      "formula": "สัญญา (sǎn-yaa, 약속하다) + ว่า (wâa, ~라고) + 내용",
-      "nuance": "상대에게 분명한 다짐이나 약속을 전하는 표현."
-    },
-    {
-      "id": "16",
       "th": "ถึง...ก็...",
       "roman": "thǔeng ... kô ...",
       "ko": "비록 ~하더라도 ~하다",
@@ -334,7 +318,15 @@ window.DRAMA_DATA["broken-of-love"] = {
       "nuance": "어려운 조건을 인정하면서도 그에 굴하지 않는 의지를 나타내는 표현."
     },
     {
-      "id": "17",
+      "id": "15",
+      "th": "ถ้า...ก็...",
+      "roman": "thâa ... kô ...",
+      "ko": "만약 ~하면 ~하다",
+      "formula": "ถ้า (thâa, 만약) + 조건절 + ก็ (kô, 그러면) + 결과절",
+      "nuance": "가정이나 조건에 따른 결과를 연결하는 기본 조건문 구조."
+    },
+    {
+      "id": "16",
       "th": "...ที่สุด",
       "roman": "... thîi-sùt",
       "ko": "가장 ~한 / 제일 ~하다",
@@ -342,28 +334,36 @@ window.DRAMA_DATA["broken-of-love"] = {
       "nuance": "최상급의 정도를 나타내는 기본 수식 표현."
     },
     {
+      "id": "17",
+      "th": "บางที...",
+      "roman": "baang-thii ...",
+      "ko": "어쩌면 / 가끔은",
+      "formula": "บางที (baang-thii, 어쩌면) + 추측/상황 문장",
+      "nuance": "조심스럽게 가능성을 제시하거나 생각을 덧붙일 때 쓰는 표현."
+    },
+    {
       "id": "18",
-      "th": "ขอโทษ...",
-      "roman": "khǒo-thôot ...",
-      "ko": "미안해 / 죄송합니다",
-      "formula": "ขอโทษ (khǒo-thôot, 미안하다) (+ ที่ + 이유)",
-      "nuance": "상대에게 사과하거나 양해를 구할 때 쓰는 표현."
+      "th": "ยัง...อยู่",
+      "roman": "yang ... yùu",
+      "ko": "아직도 ~하고 있다",
+      "formula": "ยัง (yang, 아직) + 동사/상태 + อยู่ (yùu, 지속)",
+      "nuance": "과거의 상태나 감정이 현재까지도 계속 유지되고 있음을 나타내는 표현."
     },
     {
       "id": "19",
-      "th": "ไม่ต้อง...",
-      "roman": "mâi tông ...",
-      "ko": "~할 필요 없다 / ~하지 않아도 된다",
-      "formula": "ไม่ (mâi, ~않다) + ต้อง (tông, ~해야 한다) + 동사",
-      "nuance": "불필요한 걱정이나 행동을 부드럽게 만류하는 표현."
+      "th": "...สักที",
+      "roman": "... sàk-thii",
+      "ko": "제발 좀 ~해 / 드디어 ~하다",
+      "formula": "동사/명령문 + สักที (sàk-thii, 좀/드디어)",
+      "nuance": "오래 기다린 일의 성사나 답답한 상황에서의 재촉을 나타내는 표현."
     },
     {
       "id": "20",
-      "th": "...เถอะ",
-      "roman": "... thòe",
-      "ko": "~하자 / 제발 ~해",
-      "formula": "동사구 + เถอะ (thòe, ~하자/제발 ~해)",
-      "nuance": "상대에게 행동을 권유하거나 부드럽게 청할 때 쓰는 종결 어조사."
+      "th": "สัญญาว่า...",
+      "roman": "sǎn-yaa wâa ...",
+      "ko": "~하겠다고 약속하다",
+      "formula": "สัญญา (sǎn-yaa, 약속하다) + ว่า (wâa, ~라고) + 내용",
+      "nuance": "상대에게 분명한 다짐이나 약속을 전하는 표현."
     },
     {
       "id": "21",
@@ -375,174 +375,6 @@ window.DRAMA_DATA["broken-of-love"] = {
     },
     {
       "id": "22",
-      "th": "...จัง / ...จังเลย",
-      "roman": "... jang / ... jang loei",
-      "ko": "정말 ~하다",
-      "formula": "형용사/동사 + จัง (jang, 정말) (+ เลย)",
-      "nuance": "감정이나 상태에 대한 솔직한 감탄을 드러내는 구어체 표현."
-    },
-    {
-      "id": "23",
-      "th": "เหมือนกัน",
-      "roman": "mǔean-kan",
-      "ko": "마찬가지로 / 똑같다",
-      "formula": "문장/형용사 + เหมือนกัน (mǔean-kan, 마찬가지로/같다)",
-      "nuance": "상대와 같은 감정이나 상태를 공유함을 나타내는 표현."
-    },
-    {
-      "id": "24",
-      "th": "แสดงว่า...",
-      "roman": "sà-daeng wâa ...",
-      "ko": "~라는 뜻이네",
-      "formula": "แสดง (sà-daeng, 보이다) + ว่า (wâa, ~라고) + 추론",
-      "nuance": "앞선 정황을 근거로 결론이나 사실을 추론할 때 사용하는 표현."
-    },
-    {
-      "id": "25",
-      "th": "...ไม่ได้",
-      "roman": "... mâi dâi",
-      "ko": "~할 수 없다 / ~하면 안 된다",
-      "formula": "동사구 + ไม่ได้ (mâi dâi, 불가능/금지)",
-      "nuance": "능력 부족, 상황적 불가능 또는 엄격한 금지를 나타내는 표현."
-    },
-    {
-      "id": "26",
-      "th": "กว่าจะ...",
-      "roman": "kwàa jà ...",
-      "ko": "~하기까지 / 겨우 ~해서",
-      "formula": "กว่าจะ (kwàa jà, ~하기까지) + 동사 + 결과",
-      "nuance": "어떤 결과에 도달하기까지 많은 시간이나 노력이 들었음을 강조하는 표현."
-    },
-    {
-      "id": "27",
-      "th": "ต่างหาก",
-      "roman": "tàang-hàak",
-      "ko": "오히려 ~인걸",
-      "formula": "명사/문장 + ต่างหาก (tàang-hàak, 오히려 ~쪽)",
-      "nuance": "상대의 말을 정정하며 진짜 대상이나 이유를 강조하는 표현."
-    },
-    {
-      "id": "28",
-      "th": "ขอบคุณที่...",
-      "roman": "khòop-khun thîi ...",
-      "ko": "~해 줘서 고마워",
-      "formula": "ขอบคุณ (khòop-khun, 감사하다) + ที่ (thîi, ~한 것에 대해) + 이유",
-      "nuance": "감사의 구체적인 이유를 덧붙여 진심을 전하는 표현."
-    },
-    {
-      "id": "29",
-      "th": "ต่อให้...ก็...",
-      "roman": "tòo hâi ... kô ...",
-      "ko": "설령 ~하더라도 ~하다",
-      "formula": "ต่อให้ (tòo hâi, 설령 ~해도) + 양보절 + ก็ (kô, 그래도)",
-      "nuance": "극단적인 가정을 두면서도 변하지 않는 의지를 강조하는 표현."
-    },
-    {
-      "id": "30",
-      "th": "บางที...",
-      "roman": "baang-thii ...",
-      "ko": "어쩌면 / 가끔은",
-      "formula": "บางที (baang-thii, 어쩌면) + 추측/상황 문장",
-      "nuance": "조심스럽게 가능성을 제시하거나 생각을 덧붙일 때 쓰는 표현."
-    },
-    {
-      "id": "31",
-      "th": "คง...",
-      "roman": "khong ...",
-      "ko": "아마 ~일 것이다",
-      "formula": "주어 + คง (khong, 아마도) + 동사/형용사",
-      "nuance": "화자의 짐작이나 불확실한 추정을 부드럽게 나타내는 조동사 표현."
-    },
-    {
-      "id": "32",
-      "th": "...อยู่แล้ว",
-      "roman": "... yùu láeo",
-      "ko": "원래 ~해 / 당연히 ~지",
-      "formula": "문장 + อยู่แล้ว (yùu láeo, 원래부터/당연히)",
-      "nuance": "변함없는 사실이나 당연한 확신을 강조하는 종결 표현."
-    },
-    {
-      "id": "33",
-      "th": "ก็เลย...",
-      "roman": "kô loei ...",
-      "ko": "그래서 ~했다",
-      "formula": "원인절 + ก็เลย (kô loei, 그래서) + 결과절",
-      "nuance": "앞선 이유나 상황 때문에 자연스럽게 이어진 결과를 연결하는 표현."
-    },
-    {
-      "id": "34",
-      "th": "...อีกแล้ว",
-      "roman": "... ìik láeo",
-      "ko": "또 ~하다",
-      "formula": "동사/문장 + อีกแล้ว (ìik láeo, 또다시)",
-      "nuance": "이전과 같은 상황이나 행동이 반복됨을 나타내는 표현."
-    },
-    {
-      "id": "35",
-      "th": "ไม่เห็น...เลย",
-      "roman": "mâi hěn ... loei",
-      "ko": "전혀 ~한 것 같지 않은데",
-      "formula": "ไม่เห็น (mâi hěn, ~으로 안 보이다) + 동사/형용사 + เลย (loei, 전혀)",
-      "nuance": "상대의 의견이나 기대와 다르게 전혀 그렇지 않음을 반박·표현하는 구문."
-    },
-    {
-      "id": "36",
-      "th": "...ดีกว่า",
-      "roman": "... dii kwàa",
-      "ko": "~하는 편이 낫다",
-      "formula": "동사구/명사 + ดีกว่า (dii kwàa, 더 낫다)",
-      "nuance": "여러 선택지 가운데 더 나은 대안을 제안하거나 결정할 때 쓰는 표현."
-    },
-    {
-      "id": "37",
-      "th": "ไม่จำเป็นต้อง...",
-      "roman": "mâi jam-pen tông ...",
-      "ko": "~할 필요가 없다",
-      "formula": "ไม่จำเป็น (mâi jam-pen, 불필요하다) + ต้อง (tông, ~해야 한다) + 동사",
-      "nuance": "의무나 필요성이 없음을 단호하게 선을 그어 말하는 표현."
-    },
-    {
-      "id": "38",
-      "th": "ขอแค่...",
-      "roman": "khǒo khâe ...",
-      "ko": "그저 ~만 바라다",
-      "formula": "ขอ (khǒo, 청하다) + แค่ (khâe, 단지) + 조건/바람",
-      "nuance": "다른 것은 다 필요 없고 단 하나의 조건만 간절히 바랄 때 쓰는 표현."
-    },
-    {
-      "id": "39",
-      "th": "อย่า...",
-      "roman": "yàa ...",
-      "ko": "~하지 마",
-      "formula": "อย่า (yàa, ~하지 마라) + 동사",
-      "nuance": "상대에게 특정 행동을 금지하거나 만류하는 직접 명령 표현."
-    },
-    {
-      "id": "40",
-      "th": "ยัง...อยู่",
-      "roman": "yang ... yùu",
-      "ko": "아직도 ~하고 있다",
-      "formula": "ยัง (yang, 아직) + 동사/상태 + อยู่ (yùu, 지속)",
-      "nuance": "과거의 상태나 감정이 현재까지도 계속 유지되고 있음을 나타내는 표현."
-    },
-    {
-      "id": "41",
-      "th": "ในที่สุด",
-      "roman": "nai thîi-sùt",
-      "ko": "마침내 / 결국",
-      "formula": "ในที่สุด (nai thîi-sùt, 마침내) + 결과 문장",
-      "nuance": "오랜 기다림이나 과정 끝에 도달한 결과를 강조하는 표현."
-    },
-    {
-      "id": "42",
-      "th": "แค่...ก็พอ",
-      "roman": "khâe ... kô phoo",
-      "ko": "그저 ~만으로 충분하다",
-      "formula": "แค่ (khâe, 단지) + 동사/명사 + ก็พอ (kô phoo, ~면 충분하다)",
-      "nuance": "복잡한 조건 없이 최소한의 것만으로 충분함을 나타내는 표현."
-    },
-    {
-      "id": "43",
       "th": "...หรือยัง",
       "roman": "... rǔe yang",
       "ko": "벌써 ~했어? / 아직 안 했어?",
@@ -550,7 +382,55 @@ window.DRAMA_DATA["broken-of-love"] = {
       "nuance": "어떤 일의 완료 여부를 묻는 구어체 의문 표현."
     },
     {
-      "id": "44",
+      "id": "23",
+      "th": "...หรือเปล่า",
+      "roman": "... rǔe plàao",
+      "ko": "~인지 아닌지 / ~한가요?",
+      "formula": "문장 + หรือเปล่า (rǔe plàao, ~인지 아닌지)",
+      "nuance": "사실 여부나 상태를 부드럽게 확인하는 의문 종결 표현."
+    },
+    {
+      "id": "24",
+      "th": "อยากให้...",
+      "roman": "yàak hâi ...",
+      "ko": "~가 ~해 주길 바라다",
+      "formula": "อยาก (yàak, 원하다) + ให้ (hâi, ~하게 하다) + 대상 + 동사",
+      "nuance": "상대방이 특정 행동을 하기를 바라는 소망·요청 표현."
+    },
+    {
+      "id": "25",
+      "th": "...อยู่แล้ว",
+      "roman": "... yùu láeo",
+      "ko": "원래 ~해 / 당연히 ~지",
+      "formula": "문장 + อยู่แล้ว (yùu láeo, 원래부터/당연히)",
+      "nuance": "변함없는 사실이나 당연한 확신을 강조하는 종결 표현."
+    },
+    {
+      "id": "26",
+      "th": "อย่า...",
+      "roman": "yàa ...",
+      "ko": "~하지 마",
+      "formula": "อย่า (yàa, ~하지 마라) + 동사",
+      "nuance": "상대에게 특정 행동을 금지하거나 만류하는 직접 명령 표현."
+    },
+    {
+      "id": "27",
+      "th": "...อีกแล้ว",
+      "roman": "... ìik láeo",
+      "ko": "또 ~하다",
+      "formula": "동사/문장 + อีกแล้ว (ìik láeo, 또다시)",
+      "nuance": "이전과 같은 상황이나 행동이 반복됨을 나타내는 표현."
+    },
+    {
+      "id": "28",
+      "th": "เคย...ไหม",
+      "roman": "khoei ... mǎi",
+      "ko": "~해 본 적 있나요?",
+      "formula": "주어 + เคย (khoei, ~한 적이 있다) + 동사 + ไหม (mǎi, 의문사)",
+      "nuance": "과거의 경험 유무를 물을 때 사용하는 의문 표현."
+    },
+    {
+      "id": "29",
       "th": "เดี๋ยว...ก่อน",
       "roman": "dǐao ... kòon",
       "ko": "잠깐 ~할게 / 먼저 ~하자",
@@ -558,17 +438,137 @@ window.DRAMA_DATA["broken-of-love"] = {
       "nuance": "잠시 후 곧바로 할 행동이나 우선순위를 알리는 표현."
     },
     {
-      "id": "45",
+      "id": "30",
+      "th": "...เถอะ",
+      "roman": "... thòe",
+      "ko": "~하자 / 제발 ~해",
+      "formula": "동사구 + เถอะ (thòe, ~하자/제발 ~해)",
+      "nuance": "상대에게 행동을 권유하거나 부드럽게 청할 때 쓰는 종결 어조사."
+    },
+    {
+      "id": "31",
+      "th": "เพราะว่า...",
+      "roman": "phró-wâa ...",
+      "ko": "왜냐하면 ~이기 때문에",
+      "formula": "เพราะว่า (phró-wâa, ~때문에) + 이유절",
+      "nuance": "앞선 상황이나 행동의 직접적인 원인을 설명하는 접속 표현."
+    },
+    {
+      "id": "32",
+      "th": "เหมือนกัน",
+      "roman": "mǔean-kan",
+      "ko": "마찬가지로 / 똑같다",
+      "formula": "문장/형용사 + เหมือนกัน (mǔean-kan, 마찬가지로/같다)",
+      "nuance": "상대와 같은 감정이나 상태를 공유함을 나타내는 표현."
+    },
+    {
+      "id": "33",
+      "th": "แค่...ก็พอ",
+      "roman": "khâe ... kô phoo",
+      "ko": "그저 ~만으로 충분하다",
+      "formula": "แค่ (khâe, 단지) + 동사/명사 + ก็พอ (kô phoo, ~면 충분하다)",
+      "nuance": "복잡한 조건 없이 최소한의 것만으로 충분함을 나타내는 표현."
+    },
+    {
+      "id": "34",
+      "th": "แสดงว่า...",
+      "roman": "sà-daeng wâa ...",
+      "ko": "~라는 뜻이네",
+      "formula": "แสดง (sà-daeng, 보이다) + ว่า (wâa, ~라고) + 추론",
+      "nuance": "앞선 정황을 근거로 결론이나 사실을 추론할 때 사용하는 표현."
+    },
+    {
+      "id": "35",
+      "th": "ในที่สุด",
+      "roman": "nai thîi-sùt",
+      "ko": "마침내 / 결국",
+      "formula": "ในที่สุด (nai thîi-sùt, 마침내) + 결과 문장",
+      "nuance": "오랜 기다림이나 과정 끝에 도달한 결과를 강조하는 표현."
+    },
+    {
+      "id": "36",
+      "th": "...ได้ไหม",
+      "roman": "... dâi mǎi",
+      "ko": "~해도 될까요? / ~해 줄 수 있나요?",
+      "formula": "동사구 + ได้ (dâi, 가능하다) + ไหม (mǎi, 의문사)",
+      "nuance": "허락을 구하거나 상대에게 정중히 부탁할 때 쓰는 표현."
+    },
+    {
+      "id": "37",
       "th": "ไม่ควร...",
       "roman": "mâi khuan ...",
       "ko": "~해서는 안 된다 / ~하지 말아야 한다",
       "formula": "ไม่ (mâi, ~않다) + ควร (khuan, 마땅히 ~하다) + 동사",
       "nuance": "상황이나 도리에 비추어 바람직하지 않음을 조언·판단하는 표현."
+    },
+    {
+      "id": "38",
+      "th": "ไม่จำเป็นต้อง...",
+      "roman": "mâi jam-pen tông ...",
+      "ko": "~할 필요가 없다",
+      "formula": "ไม่จำเป็น (mâi jam-pen, 불필요하다) + ต้อง (tông, ~해야 한다) + 동사",
+      "nuance": "의무나 필요성이 없음을 단호하게 선을 그어 말하는 표현."
+    },
+    {
+      "id": "39",
+      "th": "ไม่ต้อง...",
+      "roman": "mâi tông ...",
+      "ko": "~할 필요 없다 / ~하지 않아도 된다",
+      "formula": "ไม่ (mâi, ~않다) + ต้อง (tông, ~해야 한다) + 동사",
+      "nuance": "불필요한 걱정이나 행동을 부드럽게 만류하는 표현."
+    },
+    {
+      "id": "40",
+      "th": "ไม่ว่า...ก็...",
+      "roman": "mâi-wâa ... kô ...",
+      "ko": "~하든지 간에 / 아무리 ~해도",
+      "formula": "ไม่ว่า (mâi-wâa, ~에 상관없이) + 조건/의문사 + ก็ (kô, ~도)",
+      "nuance": "어떤 상황이나 조건에서도 변하지 않는 태도를 강조하는 양보 표현."
+    },
+    {
+      "id": "41",
+      "th": "ไม่เคย...",
+      "roman": "mâi khoei ...",
+      "ko": "한 번도 ~한 적 없다",
+      "formula": "ไม่ (mâi, ~않다) + เคย (khoei, ~한 적 있다) + 동사",
+      "nuance": "과거부터 지금까지 해당 경험이 전혀 없음을 나타내는 표현."
+    },
+    {
+      "id": "42",
+      "th": "ไม่เป็นไร",
+      "roman": "mâi pen rai",
+      "ko": "괜찮아 / 별일 아니야",
+      "formula": "ไม่ (mâi, 아니다) + เป็น (pen, 되다) + ไร (rai, 무엇)",
+      "nuance": "상대를 안심시키거나 사과·감사를 부드럽게 받아넘기는 표현."
+    },
+    {
+      "id": "43",
+      "th": "ไม่...เลย",
+      "roman": "mâi ... loei",
+      "ko": "전혀 ~하지 않다",
+      "formula": "ไม่ (mâi, ~않다) + 동사/형용사 + เลย (loei, 전혀)",
+      "nuance": "부정문 끝에 เลย를 붙여 부정의 의미를 강하게 강조하는 표현."
+    },
+    {
+      "id": "44",
+      "th": "ไม่เห็น...เลย",
+      "roman": "mâi hěn ... loei",
+      "ko": "전혀 ~한 것 같지 않은데",
+      "formula": "ไม่เห็น (mâi hěn, ~으로 안 보이다) + 동사/형용사 + เลย (loei, 전혀)",
+      "nuance": "상대의 의견이나 기대와 다르게 전혀 그렇지 않음을 반박·표현하는 구문."
+    },
+    {
+      "id": "45",
+      "th": "...ไม่ได้",
+      "roman": "... mâi dâi",
+      "ko": "~할 수 없다 / ~하면 안 된다",
+      "formula": "동사구 + ไม่ได้ (mâi dâi, 불가능/금지)",
+      "nuance": "능력 부족, 상황적 불가능 또는 엄격한 금지를 나타내는 표현."
     }
   ],
   "scenes": [
     {
-      "p": "05",
+      "p": "15",
       "ep": 1,
       "part": 1,
       "vid": "T6h6tDomGQM",
@@ -598,7 +598,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "30",
+      "p": "17",
       "ep": 1,
       "part": 1,
       "vid": "T6h6tDomGQM",
@@ -628,7 +628,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "20",
+      "p": "30",
       "ep": 1,
       "part": 1,
       "vid": "T6h6tDomGQM",
@@ -653,7 +653,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "10",
+      "p": "31",
       "ep": 1,
       "part": 1,
       "vid": "T6h6tDomGQM",
@@ -678,7 +678,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "22",
+      "p": "07",
       "ep": 1,
       "part": 1,
       "vid": "T6h6tDomGQM",
@@ -708,7 +708,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "29",
+      "p": "10",
       "ep": 1,
       "part": 1,
       "vid": "T6h6tDomGQM",
@@ -733,7 +733,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "19",
+      "p": "39",
       "ep": 1,
       "part": 1,
       "vid": "T6h6tDomGQM",
@@ -758,7 +758,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "43",
+      "p": "22",
       "ep": 1,
       "part": 2,
       "vid": "d4Icfxk9Ps8",
@@ -783,7 +783,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "03",
+      "p": "09",
       "ep": 1,
       "part": 2,
       "vid": "d4Icfxk9Ps8",
@@ -808,7 +808,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "42",
+      "p": "33",
       "ep": 1,
       "part": 2,
       "vid": "d4Icfxk9Ps8",
@@ -838,7 +838,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "24",
+      "p": "34",
       "ep": 1,
       "part": 2,
       "vid": "d4Icfxk9Ps8",
@@ -863,7 +863,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "10",
+      "p": "31",
       "ep": 1,
       "part": 2,
       "vid": "d4Icfxk9Ps8",
@@ -888,7 +888,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "16",
+      "p": "14",
       "ep": 1,
       "part": 2,
       "vid": "d4Icfxk9Ps8",
@@ -913,7 +913,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "41",
+      "p": "35",
       "ep": 1,
       "part": 2,
       "vid": "d4Icfxk9Ps8",
@@ -933,7 +933,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "19",
+      "p": "39",
       "ep": 1,
       "part": 2,
       "vid": "d4Icfxk9Ps8",
@@ -958,7 +958,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "36",
+      "p": "08",
       "ep": 1,
       "part": 2,
       "vid": "d4Icfxk9Ps8",
@@ -983,7 +983,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "37",
+      "p": "38",
       "ep": 1,
       "part": 3,
       "vid": "I1s5XY2uimY",
@@ -1008,7 +1008,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "17",
+      "p": "16",
       "ep": 1,
       "part": 3,
       "vid": "I1s5XY2uimY",
@@ -1033,7 +1033,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "38",
+      "p": "04",
       "ep": 1,
       "part": 3,
       "vid": "I1s5XY2uimY",
@@ -1058,7 +1058,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "19",
+      "p": "39",
       "ep": 1,
       "part": 3,
       "vid": "I1s5XY2uimY",
@@ -1083,7 +1083,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "26",
+      "p": "01",
       "ep": 1,
       "part": 3,
       "vid": "I1s5XY2uimY",
@@ -1108,7 +1108,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "28",
+      "p": "03",
       "ep": 1,
       "part": 3,
       "vid": "I1s5XY2uimY",
@@ -1133,7 +1133,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "15",
+      "p": "20",
       "ep": 1,
       "part": 3,
       "vid": "I1s5XY2uimY",
@@ -1158,7 +1158,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "12",
+      "p": "19",
       "ep": 2,
       "part": 1,
       "vid": "aaP24mFkM2A",
@@ -1183,7 +1183,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "23",
+      "p": "32",
       "ep": 2,
       "part": 1,
       "vid": "aaP24mFkM2A",
@@ -1208,7 +1208,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "08",
+      "p": "13",
       "ep": 2,
       "part": 1,
       "vid": "aaP24mFkM2A",
@@ -1233,7 +1233,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "25",
+      "p": "45",
       "ep": 2,
       "part": 1,
       "vid": "aaP24mFkM2A",
@@ -1258,7 +1258,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "09",
+      "p": "41",
       "ep": 2,
       "part": 1,
       "vid": "aaP24mFkM2A",
@@ -1283,7 +1283,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "19",
+      "p": "39",
       "ep": 2,
       "part": 1,
       "vid": "aaP24mFkM2A",
@@ -1308,7 +1308,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "14",
+      "p": "36",
       "ep": 2,
       "part": 1,
       "vid": "aaP24mFkM2A",
@@ -1333,7 +1333,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "25",
+      "p": "45",
       "ep": 2,
       "part": 1,
       "vid": "aaP24mFkM2A",
@@ -1358,7 +1358,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "15",
+      "p": "20",
       "ep": 2,
       "part": 1,
       "vid": "aaP24mFkM2A",
@@ -1408,7 +1408,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "19",
+      "p": "39",
       "ep": 2,
       "part": 2,
       "vid": "MFszhmtQhPA",
@@ -1433,7 +1433,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "05",
+      "p": "15",
       "ep": 2,
       "part": 2,
       "vid": "MFszhmtQhPA",
@@ -1458,7 +1458,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "06",
+      "p": "24",
       "ep": 2,
       "part": 2,
       "vid": "MFszhmtQhPA",
@@ -1483,7 +1483,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "19",
+      "p": "39",
       "ep": 2,
       "part": 2,
       "vid": "MFszhmtQhPA",
@@ -1508,7 +1508,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "14",
+      "p": "36",
       "ep": 2,
       "part": 4,
       "vid": "RMFTqR27_I4",
@@ -1533,7 +1533,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "08",
+      "p": "13",
       "ep": 2,
       "part": 4,
       "vid": "RMFTqR27_I4",
@@ -1558,7 +1558,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "30",
+      "p": "17",
       "ep": 2,
       "part": 4,
       "vid": "RMFTqR27_I4",
@@ -1583,7 +1583,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "05",
+      "p": "15",
       "ep": 2,
       "part": 4,
       "vid": "RMFTqR27_I4",
@@ -1608,7 +1608,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "22",
+      "p": "07",
       "ep": 2,
       "part": 4,
       "vid": "RMFTqR27_I4",
@@ -1633,7 +1633,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "06",
+      "p": "24",
       "ep": 2,
       "part": 4,
       "vid": "RMFTqR27_I4",
@@ -1658,7 +1658,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "10",
+      "p": "31",
       "ep": 2,
       "part": 4,
       "vid": "RMFTqR27_I4",
@@ -1683,7 +1683,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "34",
+      "p": "27",
       "ep": 3,
       "part": 1,
       "vid": "Qe5Sv5zVXzc",
@@ -1708,7 +1708,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "22",
+      "p": "07",
       "ep": 3,
       "part": 1,
       "vid": "Qe5Sv5zVXzc",
@@ -1733,7 +1733,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "31",
+      "p": "06",
       "ep": 3,
       "part": 1,
       "vid": "Qe5Sv5zVXzc",
@@ -1758,7 +1758,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "29",
+      "p": "10",
       "ep": 3,
       "part": 1,
       "vid": "Qe5Sv5zVXzc",
@@ -1783,7 +1783,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "05",
+      "p": "15",
       "ep": 3,
       "part": 1,
       "vid": "Qe5Sv5zVXzc",
@@ -1808,7 +1808,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "31",
+      "p": "06",
       "ep": 3,
       "part": 1,
       "vid": "Qe5Sv5zVXzc",
@@ -1828,7 +1828,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "06",
+      "p": "24",
       "ep": 3,
       "part": 1,
       "vid": "Qe5Sv5zVXzc",
@@ -1858,7 +1858,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "05",
+      "p": "15",
       "ep": 3,
       "part": 1,
       "vid": "Qe5Sv5zVXzc",
@@ -1883,7 +1883,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "20",
+      "p": "30",
       "ep": 3,
       "part": 2,
       "vid": "dKDwB-LaV98",
@@ -1908,7 +1908,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "07",
+      "p": "23",
       "ep": 3,
       "part": 2,
       "vid": "dKDwB-LaV98",
@@ -1933,7 +1933,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "20",
+      "p": "30",
       "ep": 3,
       "part": 2,
       "vid": "dKDwB-LaV98",
@@ -1958,7 +1958,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "09",
+      "p": "41",
       "ep": 3,
       "part": 2,
       "vid": "dKDwB-LaV98",
@@ -1983,7 +1983,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "19",
+      "p": "39",
       "ep": 3,
       "part": 2,
       "vid": "dKDwB-LaV98",
@@ -2008,7 +2008,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "23",
+      "p": "32",
       "ep": 3,
       "part": 3,
       "vid": "_G31TfvGM0Q",
@@ -2033,7 +2033,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "35",
+      "p": "44",
       "ep": 3,
       "part": 3,
       "vid": "_G31TfvGM0Q",
@@ -2058,7 +2058,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "29",
+      "p": "10",
       "ep": 3,
       "part": 3,
       "vid": "_G31TfvGM0Q",
@@ -2083,7 +2083,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "05",
+      "p": "15",
       "ep": 3,
       "part": 3,
       "vid": "_G31TfvGM0Q",
@@ -2108,7 +2108,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "28",
+      "p": "03",
       "ep": 3,
       "part": 4,
       "vid": "rewRw_6Y6qQ",
@@ -2128,7 +2128,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "32",
+      "p": "25",
       "ep": 3,
       "part": 4,
       "vid": "rewRw_6Y6qQ",
@@ -2153,7 +2153,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "08",
+      "p": "13",
       "ep": 3,
       "part": 4,
       "vid": "rewRw_6Y6qQ",
@@ -2178,7 +2178,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "13",
+      "p": "40",
       "ep": 3,
       "part": 4,
       "vid": "rewRw_6Y6qQ",
@@ -2208,7 +2208,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "01",
+      "p": "43",
       "ep": 4,
       "part": 1,
       "vid": "tFR1iOK3hCI",
@@ -2233,7 +2233,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "25",
+      "p": "45",
       "ep": 4,
       "part": 1,
       "vid": "tFR1iOK3hCI",
@@ -2258,7 +2258,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "35",
+      "p": "44",
       "ep": 4,
       "part": 1,
       "vid": "tFR1iOK3hCI",
@@ -2283,7 +2283,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "05",
+      "p": "15",
       "ep": 4,
       "part": 1,
       "vid": "tFR1iOK3hCI",
@@ -2308,7 +2308,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "23",
+      "p": "32",
       "ep": 4,
       "part": 1,
       "vid": "tFR1iOK3hCI",
@@ -2333,7 +2333,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "32",
+      "p": "25",
       "ep": 4,
       "part": 2,
       "vid": "4Kb6eJzfNnU",
@@ -2363,7 +2363,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "17",
+      "p": "16",
       "ep": 4,
       "part": 2,
       "vid": "4Kb6eJzfNnU",
@@ -2383,7 +2383,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "43",
+      "p": "22",
       "ep": 4,
       "part": 2,
       "vid": "4Kb6eJzfNnU",
@@ -2408,7 +2408,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "15",
+      "p": "20",
       "ep": 4,
       "part": 2,
       "vid": "4Kb6eJzfNnU",
@@ -2433,7 +2433,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "35",
+      "p": "44",
       "ep": 4,
       "part": 3,
       "vid": "3oOCY5KnbOI",
@@ -2458,7 +2458,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "33",
+      "p": "02",
       "ep": 4,
       "part": 3,
       "vid": "3oOCY5KnbOI",
@@ -2483,7 +2483,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "07",
+      "p": "23",
       "ep": 4,
       "part": 3,
       "vid": "3oOCY5KnbOI",
@@ -2508,7 +2508,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "19",
+      "p": "39",
       "ep": 4,
       "part": 3,
       "vid": "3oOCY5KnbOI",
@@ -2533,7 +2533,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "09",
+      "p": "41",
       "ep": 4,
       "part": 3,
       "vid": "3oOCY5KnbOI",
@@ -2558,7 +2558,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "04",
+      "p": "42",
       "ep": 4,
       "part": 3,
       "vid": "3oOCY5KnbOI",
@@ -2583,7 +2583,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "36",
+      "p": "08",
       "ep": 4,
       "part": 4,
       "vid": "zUej8YwWINE",
@@ -2608,7 +2608,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "39",
+      "p": "26",
       "ep": 4,
       "part": 4,
       "vid": "zUej8YwWINE",
@@ -2633,7 +2633,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "06",
+      "p": "24",
       "ep": 4,
       "part": 4,
       "vid": "zUej8YwWINE",
@@ -2658,7 +2658,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "38",
+      "p": "04",
       "ep": 4,
       "part": 4,
       "vid": "zUej8YwWINE",
@@ -2683,7 +2683,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "24",
+      "p": "34",
       "ep": 5,
       "part": 1,
       "vid": "yoPL2bEjevo",
@@ -2708,7 +2708,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "03",
+      "p": "09",
       "ep": 5,
       "part": 1,
       "vid": "yoPL2bEjevo",
@@ -2733,7 +2733,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "30",
+      "p": "17",
       "ep": 5,
       "part": 1,
       "vid": "yoPL2bEjevo",
@@ -2763,7 +2763,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "06",
+      "p": "24",
       "ep": 5,
       "part": 1,
       "vid": "yoPL2bEjevo",
@@ -2788,7 +2788,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "22",
+      "p": "07",
       "ep": 5,
       "part": 2,
       "vid": "R7wWq7Dxdvc",
@@ -2808,7 +2808,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "06",
+      "p": "24",
       "ep": 5,
       "part": 2,
       "vid": "R7wWq7Dxdvc",
@@ -2833,7 +2833,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "05",
+      "p": "15",
       "ep": 5,
       "part": 2,
       "vid": "R7wWq7Dxdvc",
@@ -2858,7 +2858,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "42",
+      "p": "33",
       "ep": 5,
       "part": 2,
       "vid": "R7wWq7Dxdvc",
@@ -2883,7 +2883,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "02",
+      "p": "28",
       "ep": 5,
       "part": 2,
       "vid": "R7wWq7Dxdvc",
@@ -2903,7 +2903,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "27",
+      "p": "12",
       "ep": 5,
       "part": 3,
       "vid": "kfhK9Ve4uNg",
@@ -2928,7 +2928,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "36",
+      "p": "08",
       "ep": 5,
       "part": 3,
       "vid": "kfhK9Ve4uNg",
@@ -2953,7 +2953,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "20",
+      "p": "30",
       "ep": 5,
       "part": 3,
       "vid": "kfhK9Ve4uNg",
@@ -2973,7 +2973,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "13",
+      "p": "40",
       "ep": 5,
       "part": 3,
       "vid": "kfhK9Ve4uNg",
@@ -3003,7 +3003,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "32",
+      "p": "25",
       "ep": 5,
       "part": 3,
       "vid": "kfhK9Ve4uNg",
@@ -3028,7 +3028,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "09",
+      "p": "41",
       "ep": 5,
       "part": 4,
       "vid": "zMshWvqIBOE",
@@ -3053,7 +3053,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "29",
+      "p": "10",
       "ep": 5,
       "part": 4,
       "vid": "zMshWvqIBOE",
@@ -3083,7 +3083,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "01",
+      "p": "43",
       "ep": 5,
       "part": 4,
       "vid": "zMshWvqIBOE",
@@ -3133,7 +3133,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "04",
+      "p": "42",
       "ep": 5,
       "part": 4,
       "vid": "zMshWvqIBOE",
@@ -3153,7 +3153,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "03",
+      "p": "09",
       "ep": 6,
       "part": 1,
       "vid": "xDiz5CrABog",
@@ -3178,7 +3178,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "26",
+      "p": "01",
       "ep": 6,
       "part": 1,
       "vid": "xDiz5CrABog",
@@ -3203,7 +3203,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "35",
+      "p": "44",
       "ep": 6,
       "part": 1,
       "vid": "xDiz5CrABog",
@@ -3228,7 +3228,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "09",
+      "p": "41",
       "ep": 6,
       "part": 1,
       "vid": "xDiz5CrABog",
@@ -3253,7 +3253,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "03",
+      "p": "09",
       "ep": 6,
       "part": 2,
       "vid": "BNSyJGk3Xro",
@@ -3278,7 +3278,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "15",
+      "p": "20",
       "ep": 6,
       "part": 2,
       "vid": "BNSyJGk3Xro",
@@ -3308,7 +3308,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "10",
+      "p": "31",
       "ep": 6,
       "part": 2,
       "vid": "BNSyJGk3Xro",
@@ -3333,7 +3333,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "19",
+      "p": "39",
       "ep": 6,
       "part": 2,
       "vid": "BNSyJGk3Xro",
@@ -3358,7 +3358,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "32",
+      "p": "25",
       "ep": 6,
       "part": 2,
       "vid": "BNSyJGk3Xro",
@@ -3378,7 +3378,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "14",
+      "p": "36",
       "ep": 6,
       "part": 3,
       "vid": "hun2SfgWMac",
@@ -3403,7 +3403,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "37",
+      "p": "38",
       "ep": 6,
       "part": 3,
       "vid": "hun2SfgWMac",
@@ -3453,7 +3453,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "08",
+      "p": "13",
       "ep": 6,
       "part": 3,
       "vid": "hun2SfgWMac",
@@ -3478,7 +3478,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "04",
+      "p": "42",
       "ep": 6,
       "part": 4,
       "vid": "ZJNqyZYrWBQ",
@@ -3503,7 +3503,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "31",
+      "p": "06",
       "ep": 6,
       "part": 4,
       "vid": "ZJNqyZYrWBQ",
@@ -3533,7 +3533,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "16",
+      "p": "14",
       "ep": 7,
       "part": 1,
       "vid": "vjabHdPBrw0",
@@ -3558,7 +3558,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "01",
+      "p": "43",
       "ep": 7,
       "part": 1,
       "vid": "vjabHdPBrw0",
@@ -3583,7 +3583,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "12",
+      "p": "19",
       "ep": 7,
       "part": 1,
       "vid": "vjabHdPBrw0",
@@ -3608,7 +3608,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "08",
+      "p": "13",
       "ep": 7,
       "part": 1,
       "vid": "vjabHdPBrw0",
@@ -3633,7 +3633,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "01",
+      "p": "43",
       "ep": 7,
       "part": 1,
       "vid": "vjabHdPBrw0",
@@ -3658,7 +3658,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "40",
+      "p": "18",
       "ep": 7,
       "part": 1,
       "vid": "vjabHdPBrw0",
@@ -3683,7 +3683,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "18",
+      "p": "05",
       "ep": 7,
       "part": 1,
       "vid": "vjabHdPBrw0",
@@ -3708,7 +3708,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "05",
+      "p": "15",
       "ep": 7,
       "part": 1,
       "vid": "vjabHdPBrw0",
@@ -3733,7 +3733,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "18",
+      "p": "05",
       "ep": 7,
       "part": 1,
       "vid": "vjabHdPBrw0",
@@ -3758,7 +3758,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "02",
+      "p": "28",
       "ep": 7,
       "part": 1,
       "vid": "vjabHdPBrw0",
@@ -3778,7 +3778,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "39",
+      "p": "26",
       "ep": 7,
       "part": 1,
       "vid": "vjabHdPBrw0",
@@ -3803,7 +3803,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "16",
+      "p": "14",
       "ep": 7,
       "part": 2,
       "vid": "fqnE58ele6w",
@@ -3828,7 +3828,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "01",
+      "p": "43",
       "ep": 7,
       "part": 2,
       "vid": "fqnE58ele6w",
@@ -3848,7 +3848,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "20",
+      "p": "30",
       "ep": 7,
       "part": 2,
       "vid": "fqnE58ele6w",
@@ -3873,7 +3873,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "40",
+      "p": "18",
       "ep": 7,
       "part": 2,
       "vid": "fqnE58ele6w",
@@ -3898,7 +3898,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "25",
+      "p": "45",
       "ep": 7,
       "part": 2,
       "vid": "fqnE58ele6w",
@@ -3923,7 +3923,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "15",
+      "p": "20",
       "ep": 7,
       "part": 2,
       "vid": "fqnE58ele6w",
@@ -3948,7 +3948,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "45",
+      "p": "37",
       "ep": 7,
       "part": 3,
       "vid": "yb7g8SVcNfg",
@@ -3973,7 +3973,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "06",
+      "p": "24",
       "ep": 7,
       "part": 3,
       "vid": "yb7g8SVcNfg",
@@ -3993,7 +3993,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "45",
+      "p": "37",
       "ep": 7,
       "part": 3,
       "vid": "yb7g8SVcNfg",
@@ -4013,7 +4013,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "30",
+      "p": "17",
       "ep": 7,
       "part": 3,
       "vid": "yb7g8SVcNfg",
@@ -4038,7 +4038,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "44",
+      "p": "29",
       "ep": 7,
       "part": 3,
       "vid": "yb7g8SVcNfg",
@@ -4063,7 +4063,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "03",
+      "p": "09",
       "ep": 7,
       "part": 3,
       "vid": "yb7g8SVcNfg",
@@ -4088,7 +4088,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "36",
+      "p": "08",
       "ep": 7,
       "part": 3,
       "vid": "yb7g8SVcNfg",
@@ -4113,7 +4113,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "28",
+      "p": "03",
       "ep": 7,
       "part": 3,
       "vid": "yb7g8SVcNfg",
@@ -4138,7 +4138,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "04",
+      "p": "42",
       "ep": 7,
       "part": 4,
       "vid": "ekvGL-q_7yU",
@@ -4158,7 +4158,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "08",
+      "p": "13",
       "ep": 7,
       "part": 4,
       "vid": "ekvGL-q_7yU",
@@ -4183,7 +4183,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "09",
+      "p": "41",
       "ep": 7,
       "part": 4,
       "vid": "ekvGL-q_7yU",
@@ -4208,7 +4208,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "13",
+      "p": "40",
       "ep": 7,
       "part": 4,
       "vid": "ekvGL-q_7yU",
@@ -4233,7 +4233,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "note": ""
     },
     {
-      "p": "15",
+      "p": "20",
       "ep": 7,
       "part": 4,
       "vid": "ekvGL-q_7yU",

@@ -280,126 +280,22 @@ window.DRAMA_DATA["whale-store"] = {
   "patterns": [
     {
       "id": "01",
-      "th": "~ได้มั้ย",
-      "roman": "~ dâi mái",
-      "ko": "~할 수 있어? / ~해도 돼?",
-      "formula": "동사 + ได้มั้ย (dâi mái) / ได้หรือเปล่า (dâi rǔe plào)",
+      "th": "~กันมั้ย / ~ดีมั้ย",
+      "roman": "~ kan mái / ~ di mái",
+      "ko": "같이 ~할까? / ~하는 게 어때?",
+      "formula": "동사 + กันมั้ย (kan mái) / ดีมั้ย (di mái)",
       "nuance": ""
     },
     {
       "id": "02",
-      "th": "เดี๋ยว + 동사",
-      "roman": "dǐao + V",
-      "ko": "곧 / 이따가 ~할게",
-      "formula": "เดี๋ยว (dǐao) + 주어 + 동사",
+      "th": "กำลัง~",
+      "roman": "kam-lang ~",
+      "ko": "지금 ~하는 중이야",
+      "formula": "กำลัง (kam-lang) + (จะ chà) + 동사 + (อยู่ yù)",
       "nuance": ""
     },
     {
       "id": "03",
-      "th": "ไม่เป็นไร",
-      "roman": "mâi pen rai",
-      "ko": "괜찮아 / 별말씀을요",
-      "formula": "ไม่เป็นไร (mâi pen rai) + หรอก (ròk) / นะ (ná) / ค่ะ (khâ)",
-      "nuance": ""
-    },
-    {
-      "id": "04",
-      "th": "~หรือเปล่า",
-      "roman": "~ rǔe plào",
-      "ko": "~인지 아닌지 / ~야?",
-      "formula": "문장 + หรือเปล่า (rǔe plào) / ป่ะ (pà)",
-      "nuance": ""
-    },
-    {
-      "id": "05",
-      "th": "~ใช่มั้ย",
-      "roman": "~ châi mái",
-      "ko": "~맞지? / ~그렇지?",
-      "formula": "문장 + ใช่ไหม (châi mǎi) / ใช่มั้ย (châi mái)",
-      "nuance": ""
-    },
-    {
-      "id": "06",
-      "th": "~ยังไง / ได้ยังไง",
-      "roman": "~ yang-ngai / dâi yang-ngai",
-      "ko": "어떻게 ~해? / 어떻게 ~할 수 있어?",
-      "formula": "동사 + ยังไง (yang-ngai) / ได้ยังไง (dâi yang-ngai)",
-      "nuance": ""
-    },
-    {
-      "id": "07",
-      "th": "ทำไมถึง~",
-      "roman": "tham-mai thǔeng ~",
-      "ko": "왜 ~해? / 어째서 ~하는 거야?",
-      "formula": "ทำไม (tham-mai) + (ถึง thǔeng) + 주어/동사",
-      "nuance": ""
-    },
-    {
-      "id": "08",
-      "th": "แค่~",
-      "roman": "khâe ~",
-      "ko": "그저 ~뿐 / ~하기만 해도",
-      "formula": "แค่ (khâe) + 동사/구 + (ก็ kô ...)",
-      "nuance": ""
-    },
-    {
-      "id": "09",
-      "th": "~เลย",
-      "roman": "~ loei",
-      "ko": "정말 / 바로 / 전혀 ~해",
-      "formula": "형용사/동사 + เลย (loei) / มากเลย (mâk loei)",
-      "nuance": ""
-    },
-    {
-      "id": "10",
-      "th": "ไม่ต้อง~",
-      "roman": "mâi tông ~",
-      "ko": "~할 필요 없어 / ~하지 마",
-      "formula": "ไม่ต้อง (mâi tông) + 동사 + (หรอก ròk / นะ ná)",
-      "nuance": ""
-    },
-    {
-      "id": "11",
-      "th": "อย่า~",
-      "roman": "yà ~",
-      "ko": "~하지 마",
-      "formula": "อย่า (yà) + 동사 + (นะ ná / สิ sì)",
-      "nuance": ""
-    },
-    {
-      "id": "12",
-      "th": "ห้าม~",
-      "roman": "hâm ~",
-      "ko": "절대 ~하면 안 돼 / ~금지",
-      "formula": "ห้าม (hâm) + 동사",
-      "nuance": ""
-    },
-    {
-      "id": "13",
-      "th": "อยาก + 동사",
-      "roman": "yàk + V",
-      "ko": "~하고 싶어",
-      "formula": "อยาก (yàk) + 동사 / อยากให้ (yàk hâi) + 대상 + 동사",
-      "nuance": ""
-    },
-    {
-      "id": "14",
-      "th": "ไม่อยาก + 동사",
-      "roman": "mâi yàk + V",
-      "ko": "~하고 싶지 않아",
-      "formula": "ไม่อยาก (mâi yàk) + 동사",
-      "nuance": ""
-    },
-    {
-      "id": "15",
-      "th": "ต้อง + 동사",
-      "roman": "tông + V",
-      "ko": "~해야 해 / 틀림없이 ~할 거야",
-      "formula": "ต้อง (tông) + 동사",
-      "nuance": ""
-    },
-    {
-      "id": "16",
       "th": "~ก็เลย~",
       "roman": "~ kô loei ~",
       "ko": "그래서 ~했어",
@@ -407,15 +303,7 @@ window.DRAMA_DATA["whale-store"] = {
       "nuance": ""
     },
     {
-      "id": "17",
-      "th": "ถ้า~ ก็~",
-      "roman": "thâ ~ kô ~",
-      "ko": "만약 ~하면 ~해",
-      "formula": "ถ้า (thâ) / ถ้าเกิดว่า (thâ kòet wâ) + 조건 + ก็ (kô) + 결과",
-      "nuance": ""
-    },
-    {
-      "id": "18",
+      "id": "04",
       "th": "~ก็ได้",
       "roman": "~ kô dâi",
       "ko": "~해도 돼 / ~라도 괜찮아",
@@ -423,7 +311,87 @@ window.DRAMA_DATA["whale-store"] = {
       "nuance": ""
     },
     {
-      "id": "19",
+      "id": "05",
+      "th": "~ก่อน",
+      "roman": "~ kòn",
+      "ko": "먼저 ~해 / 일단 ~해",
+      "formula": "동사 + ก่อน (kòn) / ไปก่อน (pai kòn)",
+      "nuance": ""
+    },
+    {
+      "id": "06",
+      "th": "คิดว่า~",
+      "roman": "khít wâ ~",
+      "ko": "~라고 생각해",
+      "formula": "คิดว่า (khít wâ) + 절",
+      "nuance": ""
+    },
+    {
+      "id": "07",
+      "th": "~จะตาย / โคตร~",
+      "roman": "~ jà tai / khôt ~",
+      "ko": "엄청 ~해 / 진짜 ~해",
+      "formula": "형용사 + จะตาย (chà tai) / โคตร (khôt) + 형용사",
+      "nuance": ""
+    },
+    {
+      "id": "08",
+      "th": "~จัง / ~จังเลย",
+      "roman": "~ jang / ~ jang loei",
+      "ko": "정말 ~하다 / ~하네",
+      "formula": "형용사/동사 + จัง (chang) / จังเลย (chang loei)",
+      "nuance": ""
+    },
+    {
+      "id": "09",
+      "th": "~ดีกว่า",
+      "roman": "~ di kwà",
+      "ko": "~하는 게 낫겠어",
+      "formula": "동사/구 + ดีกว่า (di kwà)",
+      "nuance": ""
+    },
+    {
+      "id": "10",
+      "th": "ต่อให้~ / ถึงแม้ว่า~",
+      "roman": "tò hâi ~ / thǔeng máe wâ ~",
+      "ko": "설령 ~하더라도 / 비록 ~하지만",
+      "formula": "ต่อให้ (tò hâi) / ถึงแม้ว่า (thǔeng máe wâ) + 절 + แต่ (tàe) + 절",
+      "nuance": ""
+    },
+    {
+      "id": "11",
+      "th": "ต้อง + 동사",
+      "roman": "tông + V",
+      "ko": "~해야 해 / 틀림없이 ~할 거야",
+      "formula": "ต้อง (tông) + 동사",
+      "nuance": ""
+    },
+    {
+      "id": "12",
+      "th": "ถ้า~ ก็~",
+      "roman": "thâ ~ kô ~",
+      "ko": "만약 ~하면 ~해",
+      "formula": "ถ้า (thâ) / ถ้าเกิดว่า (thâ kòet wâ) + 조건 + ก็ (kô) + 결과",
+      "nuance": ""
+    },
+    {
+      "id": "13",
+      "th": "ทำไมถึง~",
+      "roman": "tham-mai thǔeng ~",
+      "ko": "왜 ~해? / 어째서 ~하는 거야?",
+      "formula": "ทำไม (tham-mai) + (ถึง thǔeng) + 주어/동사",
+      "nuance": ""
+    },
+    {
+      "id": "14",
+      "th": "นึกว่า~",
+      "roman": "núek wâ ~",
+      "ko": "~인 줄 알았어",
+      "formula": "นึกว่า (núek wâ) + 절",
+      "nuance": ""
+    },
+    {
+      "id": "15",
       "th": "น่าจะ~",
       "roman": "nâ jà ~",
       "ko": "~일 것 같아 / 아마 ~할 거야",
@@ -431,39 +399,23 @@ window.DRAMA_DATA["whale-store"] = {
       "nuance": ""
     },
     {
-      "id": "20",
-      "th": "อาจจะ~",
-      "roman": "àt jà ~",
-      "ko": "~일지도 몰라 / ~할 수도 있어",
-      "formula": "อาจจะ (àt chà) + 동사/형용사",
+      "id": "16",
+      "th": "พอ~ ก็~",
+      "roman": "pho ~ kô ~",
+      "ko": "~하자마자 / ~하니까 바로",
+      "formula": "พอ (pho) + 사건 + ก็ (kô) + 결과",
       "nuance": ""
     },
     {
-      "id": "21",
-      "th": "~เหมือนกัน",
-      "roman": "~ mǔean kan",
-      "ko": "~도 마찬가지야 / 꽤 ~하네",
-      "formula": "문장/형용사 + เหมือนกัน (mǔean kan)",
+      "id": "17",
+      "th": "~ยังไง / ได้ยังไง",
+      "roman": "~ yang-ngai / dâi yang-ngai",
+      "ko": "어떻게 ~해? / 어떻게 ~할 수 있어?",
+      "formula": "동사 + ยังไง (yang-ngai) / ได้ยังไง (dâi yang-ngai)",
       "nuance": ""
     },
     {
-      "id": "22",
-      "th": "~อยู่แล้ว",
-      "roman": "~ yù láeo",
-      "ko": "원래 ~해 / 당연히 ~지",
-      "formula": "형용사/동사 + อยู่แล้ว (yù láeo)",
-      "nuance": ""
-    },
-    {
-      "id": "23",
-      "th": "~แล้ว",
-      "roman": "~ láeo",
-      "ko": "이미 ~했어 / 이제 ~해",
-      "formula": "동사/상태 + แล้ว (láeo)",
-      "nuance": ""
-    },
-    {
-      "id": "24",
+      "id": "18",
       "th": "ยังไม่~ / ยัง~อยู่",
       "roman": "yang mâi ~ / yang ~ yù",
       "ko": "아직 안 ~했어 / 아직 ~하고 있어",
@@ -471,11 +423,59 @@ window.DRAMA_DATA["whale-store"] = {
       "nuance": ""
     },
     {
+      "id": "19",
+      "th": "~หรือยัง",
+      "roman": "~ rǔe yang",
+      "ko": "벌써 ~했어? / ~했나?",
+      "formula": "동사 + หรือยัง (rǔe yang) / ยัง (yang)",
+      "nuance": ""
+    },
+    {
+      "id": "20",
+      "th": "~หรือเปล่า",
+      "roman": "~ rǔe plào",
+      "ko": "~인지 아닌지 / ~야?",
+      "formula": "문장 + หรือเปล่า (rǔe plào) / ป่ะ (pà)",
+      "nuance": ""
+    },
+    {
+      "id": "21",
+      "th": "ห้าม~",
+      "roman": "hâm ~",
+      "ko": "절대 ~하면 안 돼 / ~금지",
+      "formula": "ห้าม (hâm) + 동사",
+      "nuance": ""
+    },
+    {
+      "id": "22",
+      "th": "อยาก + 동사",
+      "roman": "yàk + V",
+      "ko": "~하고 싶어",
+      "formula": "อยาก (yàk) + 동사 / อยากให้ (yàk hâi) + 대상 + 동사",
+      "nuance": ""
+    },
+    {
+      "id": "23",
+      "th": "~อยู่แล้ว",
+      "roman": "~ yù láeo",
+      "ko": "원래 ~해 / 당연히 ~지",
+      "formula": "형용사/동사 + อยู่แล้ว (yù láeo)",
+      "nuance": ""
+    },
+    {
+      "id": "24",
+      "th": "อย่า~",
+      "roman": "yà ~",
+      "ko": "~하지 마",
+      "formula": "อย่า (yà) + 동사 + (นะ ná / สิ sì)",
+      "nuance": ""
+    },
+    {
       "id": "25",
-      "th": "กำลัง~",
-      "roman": "kam-lang ~",
-      "ko": "지금 ~하는 중이야",
-      "formula": "กำลัง (kam-lang) + (จะ chà) + 동사 + (อยู่ yù)",
+      "th": "อาจจะ~",
+      "roman": "àt jà ~",
+      "ko": "~일지도 몰라 / ~할 수도 있어",
+      "formula": "อาจจะ (àt chà) + 동사/형용사",
       "nuance": ""
     },
     {
@@ -488,6 +488,14 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "27",
+      "th": "เดี๋ยว + 동사",
+      "roman": "dǐao + V",
+      "ko": "곧 / 이따가 ~할게",
+      "formula": "เดี๋ยว (dǐao) + 주어 + 동사",
+      "nuance": ""
+    },
+    {
+      "id": "28",
       "th": "เพิ่ง~",
       "roman": "phôeng ~",
       "ko": "방금 / 이제 막 ~했어",
@@ -495,15 +503,47 @@ window.DRAMA_DATA["whale-store"] = {
       "nuance": ""
     },
     {
-      "id": "28",
-      "th": "~ก่อน",
-      "roman": "~ kòn",
-      "ko": "먼저 ~해 / 일단 ~해",
-      "formula": "동사 + ก่อน (kòn) / ไปก่อน (pai kòn)",
+      "id": "29",
+      "th": "~เลย",
+      "roman": "~ loei",
+      "ko": "정말 / 바로 / 전혀 ~해",
+      "formula": "형용사/동사 + เลย (loei) / มากเลย (mâk loei)",
       "nuance": ""
     },
     {
-      "id": "29",
+      "id": "30",
+      "th": "~เหมือนกัน",
+      "roman": "~ mǔean kan",
+      "ko": "~도 마찬가지야 / 꽤 ~하네",
+      "formula": "문장/형용사 + เหมือนกัน (mǔean kan)",
+      "nuance": ""
+    },
+    {
+      "id": "31",
+      "th": "แค่~",
+      "roman": "khâe ~",
+      "ko": "그저 ~뿐 / ~하기만 해도",
+      "formula": "แค่ (khâe) + 동사/구 + (ก็ kô ...)",
+      "nuance": ""
+    },
+    {
+      "id": "32",
+      "th": "~แล้ว",
+      "roman": "~ láeo",
+      "ko": "이미 ~했어 / 이제 ~해",
+      "formula": "동사/상태 + แล้ว (láeo)",
+      "nuance": ""
+    },
+    {
+      "id": "33",
+      "th": "~ใช่มั้ย",
+      "roman": "~ châi mái",
+      "ko": "~맞지? / ~그렇지?",
+      "formula": "문장 + ใช่ไหม (châi mǎi) / ใช่มั้ย (châi mái)",
+      "nuance": ""
+    },
+    {
+      "id": "34",
       "th": "ให้ + 대상 + 동사",
       "roman": "hâi + O + V",
       "ko": "~하게 하다 / ~에게 ~해 주다",
@@ -511,55 +551,23 @@ window.DRAMA_DATA["whale-store"] = {
       "nuance": ""
     },
     {
-      "id": "30",
-      "th": "~หรือยัง",
-      "roman": "~ rǔe yang",
-      "ko": "벌써 ~했어? / ~했나?",
-      "formula": "동사 + หรือยัง (rǔe yang) / ยัง (yang)",
-      "nuance": ""
-    },
-    {
-      "id": "31",
-      "th": "~กันมั้ย / ~ดีมั้ย",
-      "roman": "~ kan mái / ~ di mái",
-      "ko": "같이 ~할까? / ~하는 게 어때?",
-      "formula": "동사 + กันมั้ย (kan mái) / ดีมั้ย (di mái)",
-      "nuance": ""
-    },
-    {
-      "id": "32",
-      "th": "~ดีกว่า",
-      "roman": "~ di kwà",
-      "ko": "~하는 게 낫겠어",
-      "formula": "동사/구 + ดีกว่า (di kwà)",
-      "nuance": ""
-    },
-    {
-      "id": "33",
-      "th": "พอ~ ก็~",
-      "roman": "pho ~ kô ~",
-      "ko": "~하자마자 / ~하니까 바로",
-      "formula": "พอ (pho) + 사건 + ก็ (kô) + 결과",
-      "nuance": ""
-    },
-    {
-      "id": "34",
-      "th": "นึกว่า~",
-      "roman": "núek wâ ~",
-      "ko": "~인 줄 알았어",
-      "formula": "นึกว่า (núek wâ) + 절",
-      "nuance": ""
-    },
-    {
       "id": "35",
-      "th": "คิดว่า~",
-      "roman": "khít wâ ~",
-      "ko": "~라고 생각해",
-      "formula": "คิดว่า (khít wâ) + 절",
+      "th": "~ได้มั้ย",
+      "roman": "~ dâi mái",
+      "ko": "~할 수 있어? / ~해도 돼?",
+      "formula": "동사 + ได้มั้ย (dâi mái) / ได้หรือเปล่า (dâi rǔe plào)",
       "nuance": ""
     },
     {
       "id": "36",
+      "th": "ไม่ต้อง~",
+      "roman": "mâi tông ~",
+      "ko": "~할 필요 없어 / ~하지 마",
+      "formula": "ไม่ต้อง (mâi tông) + 동사 + (หรอก ròk / นะ ná)",
+      "nuance": ""
+    },
+    {
+      "id": "37",
       "th": "ไม่ว่า~ ก็~",
       "roman": "mâi wâ ~ kô ~",
       "ko": "아무리 ~해도 / ~이든 상관없이",
@@ -567,27 +575,19 @@ window.DRAMA_DATA["whale-store"] = {
       "nuance": ""
     },
     {
-      "id": "37",
-      "th": "ต่อให้~ / ถึงแม้ว่า~",
-      "roman": "tò hâi ~ / thǔeng máe wâ ~",
-      "ko": "설령 ~하더라도 / 비록 ~하지만",
-      "formula": "ต่อให้ (tò hâi) / ถึงแม้ว่า (thǔeng máe wâ) + 절 + แต่ (tàe) + 절",
-      "nuance": ""
-    },
-    {
       "id": "38",
-      "th": "~จะตาย / โคตร~",
-      "roman": "~ jà tai / khôt ~",
-      "ko": "엄청 ~해 / 진짜 ~해",
-      "formula": "형용사 + จะตาย (chà tai) / โคตร (khôt) + 형용사",
+      "th": "ไม่อยาก + 동사",
+      "roman": "mâi yàk + V",
+      "ko": "~하고 싶지 않아",
+      "formula": "ไม่อยาก (mâi yàk) + 동사",
       "nuance": ""
     },
     {
       "id": "39",
-      "th": "~จัง / ~จังเลย",
-      "roman": "~ jang / ~ jang loei",
-      "ko": "정말 ~하다 / ~하네",
-      "formula": "형용사/동사 + จัง (chang) / จังเลย (chang loei)",
+      "th": "ไม่เป็นไร",
+      "roman": "mâi pen rai",
+      "ko": "괜찮아 / 별말씀을요",
+      "formula": "ไม่เป็นไร (mâi pen rai) + หรอก (ròk) / นะ (ná) / ค่ะ (khâ)",
       "nuance": ""
     },
     {
@@ -602,7 +602,7 @@ window.DRAMA_DATA["whale-store"] = {
   "scenes": [
     {
       "id": "WS001",
-      "p": "19",
+      "p": "15",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -647,7 +647,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS002",
-      "p": "02",
+      "p": "27",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -677,7 +677,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS003",
-      "p": "39",
+      "p": "08",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -707,7 +707,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS004",
-      "p": "23",
+      "p": "32",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -737,7 +737,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS005",
-      "p": "07",
+      "p": "13",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -772,7 +772,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS006",
-      "p": "02",
+      "p": "27",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -807,7 +807,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS007",
-      "p": "19",
+      "p": "15",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -842,7 +842,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS008",
-      "p": "28",
+      "p": "05",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -877,7 +877,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS009",
-      "p": "09",
+      "p": "29",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -912,7 +912,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS010",
-      "p": "06",
+      "p": "17",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -952,7 +952,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS011",
-      "p": "29",
+      "p": "34",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -992,7 +992,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS012",
-      "p": "08",
+      "p": "31",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -1027,7 +1027,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS013",
-      "p": "16",
+      "p": "03",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -1062,7 +1062,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS014",
-      "p": "33",
+      "p": "16",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -1132,7 +1132,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS016",
-      "p": "08",
+      "p": "31",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -1192,7 +1192,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS018",
-      "p": "23",
+      "p": "32",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -1222,7 +1222,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS019",
-      "p": "17",
+      "p": "12",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -1257,7 +1257,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS020",
-      "p": "24",
+      "p": "18",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -1287,7 +1287,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS021",
-      "p": "22",
+      "p": "23",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -1317,7 +1317,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS022",
-      "p": "05",
+      "p": "33",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -1347,7 +1347,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS023",
-      "p": "28",
+      "p": "05",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -1382,7 +1382,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS024",
-      "p": "10",
+      "p": "36",
       "ep": 1,
       "part": 3,
       "vid": "X1qFfbj0dBk",
@@ -1417,7 +1417,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS025",
-      "p": "02",
+      "p": "27",
       "ep": 1,
       "part": 4,
       "vid": "Gh-_z09fwGc",
@@ -1447,7 +1447,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS026",
-      "p": "16",
+      "p": "03",
       "ep": 1,
       "part": 4,
       "vid": "Gh-_z09fwGc",
@@ -1487,7 +1487,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS027",
-      "p": "10",
+      "p": "36",
       "ep": 1,
       "part": 4,
       "vid": "Gh-_z09fwGc",
@@ -1522,7 +1522,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS028",
-      "p": "03",
+      "p": "39",
       "ep": 1,
       "part": 4,
       "vid": "Gh-_z09fwGc",
@@ -1557,7 +1557,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS029",
-      "p": "08",
+      "p": "31",
       "ep": 1,
       "part": 4,
       "vid": "Gh-_z09fwGc",
@@ -1592,7 +1592,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS030",
-      "p": "13",
+      "p": "22",
       "ep": 1,
       "part": 4,
       "vid": "Gh-_z09fwGc",
@@ -1627,7 +1627,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS031",
-      "p": "15",
+      "p": "11",
       "ep": 1,
       "part": 4,
       "vid": "Gh-_z09fwGc",
@@ -1662,7 +1662,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS032",
-      "p": "37",
+      "p": "10",
       "ep": 1,
       "part": 4,
       "vid": "Gh-_z09fwGc",
@@ -1692,7 +1692,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS033",
-      "p": "04",
+      "p": "20",
       "ep": 1,
       "part": 4,
       "vid": "Gh-_z09fwGc",
@@ -1722,7 +1722,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS034",
-      "p": "10",
+      "p": "36",
       "ep": 1,
       "part": 4,
       "vid": "Gh-_z09fwGc",
@@ -1747,7 +1747,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS035",
-      "p": "05",
+      "p": "33",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -1777,7 +1777,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS036",
-      "p": "08",
+      "p": "31",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -1812,7 +1812,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS037",
-      "p": "16",
+      "p": "03",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -1847,7 +1847,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS038",
-      "p": "18",
+      "p": "04",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -1882,7 +1882,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS039",
-      "p": "13",
+      "p": "22",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -1917,7 +1917,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS040",
-      "p": "05",
+      "p": "33",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -1952,7 +1952,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS041",
-      "p": "35",
+      "p": "06",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -1982,7 +1982,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS042",
-      "p": "32",
+      "p": "09",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -2017,7 +2017,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS043",
-      "p": "16",
+      "p": "03",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -2052,7 +2052,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS044",
-      "p": "29",
+      "p": "34",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -2087,7 +2087,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS045",
-      "p": "21",
+      "p": "30",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -2117,7 +2117,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS046",
-      "p": "34",
+      "p": "14",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -2157,7 +2157,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS047",
-      "p": "02",
+      "p": "27",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -2192,7 +2192,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS048",
-      "p": "06",
+      "p": "17",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -2232,7 +2232,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS049",
-      "p": "04",
+      "p": "20",
       "ep": 2,
       "part": 1,
       "vid": "HXX4Nk80gRo",
@@ -2262,7 +2262,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS050",
-      "p": "17",
+      "p": "12",
       "ep": 2,
       "part": 2,
       "vid": "fEny3900wZA",
@@ -2297,7 +2297,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS051",
-      "p": "18",
+      "p": "04",
       "ep": 2,
       "part": 2,
       "vid": "fEny3900wZA",
@@ -2327,7 +2327,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS052",
-      "p": "17",
+      "p": "12",
       "ep": 2,
       "part": 2,
       "vid": "fEny3900wZA",
@@ -2357,7 +2357,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS053",
-      "p": "06",
+      "p": "17",
       "ep": 2,
       "part": 2,
       "vid": "fEny3900wZA",
@@ -2382,7 +2382,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS054",
-      "p": "08",
+      "p": "31",
       "ep": 2,
       "part": 3,
       "vid": "zNIREX1AFko",
@@ -2417,7 +2417,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS055",
-      "p": "22",
+      "p": "23",
       "ep": 2,
       "part": 3,
       "vid": "zNIREX1AFko",
@@ -2452,7 +2452,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS056",
-      "p": "10",
+      "p": "36",
       "ep": 2,
       "part": 3,
       "vid": "zNIREX1AFko",
@@ -2522,7 +2522,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS058",
-      "p": "14",
+      "p": "38",
       "ep": 2,
       "part": 3,
       "vid": "zNIREX1AFko",
@@ -2557,7 +2557,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS059",
-      "p": "38",
+      "p": "07",
       "ep": 2,
       "part": 3,
       "vid": "zNIREX1AFko",
@@ -2587,7 +2587,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS060",
-      "p": "38",
+      "p": "07",
       "ep": 2,
       "part": 3,
       "vid": "zNIREX1AFko",
@@ -2617,7 +2617,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS061",
-      "p": "11",
+      "p": "24",
       "ep": 2,
       "part": 4,
       "vid": "pUU6OTLhcQ8",
@@ -2652,7 +2652,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS062",
-      "p": "20",
+      "p": "25",
       "ep": 2,
       "part": 4,
       "vid": "pUU6OTLhcQ8",
@@ -2687,7 +2687,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS063",
-      "p": "28",
+      "p": "05",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -2722,7 +2722,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS064",
-      "p": "04",
+      "p": "20",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -2747,7 +2747,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS065",
-      "p": "33",
+      "p": "16",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -2787,7 +2787,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS066",
-      "p": "03",
+      "p": "39",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -2822,7 +2822,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS067",
-      "p": "07",
+      "p": "13",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -2857,7 +2857,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS068",
-      "p": "25",
+      "p": "02",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -2892,7 +2892,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS069",
-      "p": "33",
+      "p": "16",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -2927,7 +2927,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS070",
-      "p": "23",
+      "p": "32",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -2957,7 +2957,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS071",
-      "p": "27",
+      "p": "28",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -2992,7 +2992,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS072",
-      "p": "39",
+      "p": "08",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -3027,7 +3027,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS073",
-      "p": "19",
+      "p": "15",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -3062,7 +3062,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS074",
-      "p": "39",
+      "p": "08",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -3087,7 +3087,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS075",
-      "p": "35",
+      "p": "06",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -3122,7 +3122,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS076",
-      "p": "24",
+      "p": "18",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -3157,7 +3157,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS077",
-      "p": "02",
+      "p": "27",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -3192,7 +3192,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS078",
-      "p": "01",
+      "p": "35",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -3217,7 +3217,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS079",
-      "p": "08",
+      "p": "31",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -3252,7 +3252,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS080",
-      "p": "17",
+      "p": "12",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -3287,7 +3287,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS081",
-      "p": "22",
+      "p": "23",
       "ep": 3,
       "part": 1,
       "vid": "7RZJAXIbC84",
@@ -3312,7 +3312,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS082",
-      "p": "35",
+      "p": "06",
       "ep": 3,
       "part": 2,
       "vid": "LCdVeVYpwE0",
@@ -3342,7 +3342,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS083",
-      "p": "30",
+      "p": "19",
       "ep": 3,
       "part": 2,
       "vid": "LCdVeVYpwE0",
@@ -3372,7 +3372,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS084",
-      "p": "06",
+      "p": "17",
       "ep": 3,
       "part": 2,
       "vid": "LCdVeVYpwE0",
@@ -3407,7 +3407,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS085",
-      "p": "37",
+      "p": "10",
       "ep": 3,
       "part": 2,
       "vid": "LCdVeVYpwE0",
@@ -3442,7 +3442,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS086",
-      "p": "20",
+      "p": "25",
       "ep": 3,
       "part": 2,
       "vid": "LCdVeVYpwE0",
@@ -3482,7 +3482,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS087",
-      "p": "28",
+      "p": "05",
       "ep": 3,
       "part": 2,
       "vid": "LCdVeVYpwE0",
@@ -3547,7 +3547,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS089",
-      "p": "20",
+      "p": "25",
       "ep": 3,
       "part": 3,
       "vid": "91J7dLe5Skg",
@@ -3582,7 +3582,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS090",
-      "p": "11",
+      "p": "24",
       "ep": 3,
       "part": 3,
       "vid": "91J7dLe5Skg",
@@ -3617,7 +3617,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS091",
-      "p": "09",
+      "p": "29",
       "ep": 3,
       "part": 3,
       "vid": "91J7dLe5Skg",
@@ -3647,7 +3647,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS092",
-      "p": "31",
+      "p": "01",
       "ep": 3,
       "part": 3,
       "vid": "91J7dLe5Skg",
@@ -3682,7 +3682,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS093",
-      "p": "17",
+      "p": "12",
       "ep": 3,
       "part": 3,
       "vid": "91J7dLe5Skg",
@@ -3717,7 +3717,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS094",
-      "p": "32",
+      "p": "09",
       "ep": 3,
       "part": 4,
       "vid": "nLQwb1TAdNw",
@@ -3752,7 +3752,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS095",
-      "p": "05",
+      "p": "33",
       "ep": 3,
       "part": 4,
       "vid": "nLQwb1TAdNw",
@@ -3787,7 +3787,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS096",
-      "p": "21",
+      "p": "30",
       "ep": 3,
       "part": 4,
       "vid": "nLQwb1TAdNw",
@@ -3822,7 +3822,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS097",
-      "p": "17",
+      "p": "12",
       "ep": 3,
       "part": 4,
       "vid": "nLQwb1TAdNw",
@@ -3857,7 +3857,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS098",
-      "p": "20",
+      "p": "25",
       "ep": 3,
       "part": 4,
       "vid": "nLQwb1TAdNw",
@@ -3892,7 +3892,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS099",
-      "p": "28",
+      "p": "05",
       "ep": 4,
       "part": 1,
       "vid": "PSZXYUHDGhA",
@@ -3922,7 +3922,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS100",
-      "p": "15",
+      "p": "11",
       "ep": 4,
       "part": 1,
       "vid": "PSZXYUHDGhA",
@@ -3952,7 +3952,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS101",
-      "p": "34",
+      "p": "14",
       "ep": 4,
       "part": 1,
       "vid": "PSZXYUHDGhA",
@@ -4017,7 +4017,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS103",
-      "p": "34",
+      "p": "14",
       "ep": 4,
       "part": 1,
       "vid": "PSZXYUHDGhA",
@@ -4042,7 +4042,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS104",
-      "p": "21",
+      "p": "30",
       "ep": 4,
       "part": 1,
       "vid": "PSZXYUHDGhA",
@@ -4072,7 +4072,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS105",
-      "p": "29",
+      "p": "34",
       "ep": 4,
       "part": 2,
       "vid": "jWL-NTwFVhg",
@@ -4142,7 +4142,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS107",
-      "p": "09",
+      "p": "29",
       "ep": 4,
       "part": 2,
       "vid": "jWL-NTwFVhg",
@@ -4177,7 +4177,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS108",
-      "p": "18",
+      "p": "04",
       "ep": 4,
       "part": 2,
       "vid": "jWL-NTwFVhg",
@@ -4212,7 +4212,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS109",
-      "p": "14",
+      "p": "38",
       "ep": 4,
       "part": 2,
       "vid": "jWL-NTwFVhg",
@@ -4247,7 +4247,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS110",
-      "p": "29",
+      "p": "34",
       "ep": 4,
       "part": 2,
       "vid": "jWL-NTwFVhg",
@@ -4277,7 +4277,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS111",
-      "p": "31",
+      "p": "01",
       "ep": 4,
       "part": 2,
       "vid": "jWL-NTwFVhg",
@@ -4307,7 +4307,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS112",
-      "p": "10",
+      "p": "36",
       "ep": 4,
       "part": 3,
       "vid": "-isr_QafQeU",
@@ -4332,7 +4332,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS113",
-      "p": "18",
+      "p": "04",
       "ep": 4,
       "part": 3,
       "vid": "-isr_QafQeU",
@@ -4367,7 +4367,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS114",
-      "p": "19",
+      "p": "15",
       "ep": 4,
       "part": 3,
       "vid": "-isr_QafQeU",
@@ -4402,7 +4402,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS115",
-      "p": "03",
+      "p": "39",
       "ep": 4,
       "part": 3,
       "vid": "-isr_QafQeU",
@@ -4437,7 +4437,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS116",
-      "p": "28",
+      "p": "05",
       "ep": 4,
       "part": 3,
       "vid": "-isr_QafQeU",
@@ -4467,7 +4467,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS117",
-      "p": "04",
+      "p": "20",
       "ep": 4,
       "part": 3,
       "vid": "-isr_QafQeU",
@@ -4497,7 +4497,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS118",
-      "p": "22",
+      "p": "23",
       "ep": 4,
       "part": 4,
       "vid": "YtZzbcDbrjs",
@@ -4532,7 +4532,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS119",
-      "p": "15",
+      "p": "11",
       "ep": 4,
       "part": 4,
       "vid": "YtZzbcDbrjs",
@@ -4567,7 +4567,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS120",
-      "p": "10",
+      "p": "36",
       "ep": 4,
       "part": 4,
       "vid": "YtZzbcDbrjs",
@@ -4592,7 +4592,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS121",
-      "p": "08",
+      "p": "31",
       "ep": 4,
       "part": 4,
       "vid": "YtZzbcDbrjs",
@@ -4627,7 +4627,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS122",
-      "p": "05",
+      "p": "33",
       "ep": 4,
       "part": 4,
       "vid": "YtZzbcDbrjs",
@@ -4657,7 +4657,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS123",
-      "p": "06",
+      "p": "17",
       "ep": 4,
       "part": 4,
       "vid": "YtZzbcDbrjs",
@@ -4687,7 +4687,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS124",
-      "p": "13",
+      "p": "22",
       "ep": 4,
       "part": 4,
       "vid": "YtZzbcDbrjs",
@@ -4717,7 +4717,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS125",
-      "p": "18",
+      "p": "04",
       "ep": 4,
       "part": 4,
       "vid": "YtZzbcDbrjs",
@@ -4747,7 +4747,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS126",
-      "p": "30",
+      "p": "19",
       "ep": 4,
       "part": 4,
       "vid": "YtZzbcDbrjs",
@@ -4777,7 +4777,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS127",
-      "p": "24",
+      "p": "18",
       "ep": 4,
       "part": 4,
       "vid": "YtZzbcDbrjs",
@@ -4812,7 +4812,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS128",
-      "p": "08",
+      "p": "31",
       "ep": 4,
       "part": 4,
       "vid": "YtZzbcDbrjs",
@@ -4842,7 +4842,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS129",
-      "p": "04",
+      "p": "20",
       "ep": 5,
       "part": 1,
       "vid": "H2a-NVekvUA",
@@ -4867,7 +4867,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS130",
-      "p": "38",
+      "p": "07",
       "ep": 5,
       "part": 1,
       "vid": "H2a-NVekvUA",
@@ -4902,7 +4902,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS131",
-      "p": "31",
+      "p": "01",
       "ep": 5,
       "part": 2,
       "vid": "Cj7a5d1crTM",
@@ -4932,7 +4932,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS132",
-      "p": "34",
+      "p": "14",
       "ep": 5,
       "part": 2,
       "vid": "Cj7a5d1crTM",
@@ -4962,7 +4962,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS133",
-      "p": "25",
+      "p": "02",
       "ep": 5,
       "part": 2,
       "vid": "Cj7a5d1crTM",
@@ -4997,7 +4997,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS134",
-      "p": "33",
+      "p": "16",
       "ep": 5,
       "part": 2,
       "vid": "Cj7a5d1crTM",
@@ -5032,7 +5032,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS135",
-      "p": "07",
+      "p": "13",
       "ep": 5,
       "part": 3,
       "vid": "uJJciTUGLK4",
@@ -5087,7 +5087,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS137",
-      "p": "14",
+      "p": "38",
       "ep": 5,
       "part": 3,
       "vid": "uJJciTUGLK4",
@@ -5117,7 +5117,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS138",
-      "p": "05",
+      "p": "33",
       "ep": 5,
       "part": 3,
       "vid": "uJJciTUGLK4",
@@ -5142,7 +5142,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS139",
-      "p": "07",
+      "p": "13",
       "ep": 5,
       "part": 3,
       "vid": "uJJciTUGLK4",
@@ -5172,7 +5172,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS140",
-      "p": "13",
+      "p": "22",
       "ep": 5,
       "part": 3,
       "vid": "uJJciTUGLK4",
@@ -5202,7 +5202,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS141",
-      "p": "11",
+      "p": "24",
       "ep": 5,
       "part": 3,
       "vid": "uJJciTUGLK4",
@@ -5232,7 +5232,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS142",
-      "p": "03",
+      "p": "39",
       "ep": 5,
       "part": 3,
       "vid": "uJJciTUGLK4",
@@ -5252,7 +5252,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS143",
-      "p": "16",
+      "p": "03",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5282,7 +5282,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS144",
-      "p": "35",
+      "p": "06",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5312,7 +5312,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS145",
-      "p": "18",
+      "p": "04",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5347,7 +5347,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS146",
-      "p": "14",
+      "p": "38",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5382,7 +5382,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS147",
-      "p": "24",
+      "p": "18",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5417,7 +5417,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS148",
-      "p": "17",
+      "p": "12",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5447,7 +5447,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS149",
-      "p": "33",
+      "p": "16",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5482,7 +5482,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS150",
-      "p": "01",
+      "p": "35",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5522,7 +5522,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS151",
-      "p": "37",
+      "p": "10",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5557,7 +5557,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS152",
-      "p": "31",
+      "p": "01",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5592,7 +5592,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS153",
-      "p": "28",
+      "p": "05",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5622,7 +5622,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS154",
-      "p": "01",
+      "p": "35",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5652,7 +5652,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS155",
-      "p": "21",
+      "p": "30",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5687,7 +5687,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS156",
-      "p": "16",
+      "p": "03",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5717,7 +5717,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS157",
-      "p": "39",
+      "p": "08",
       "ep": 5,
       "part": 4,
       "vid": "_NHrMcXPvE8",
@@ -5747,7 +5747,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS158",
-      "p": "16",
+      "p": "03",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -5782,7 +5782,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS159",
-      "p": "19",
+      "p": "15",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -5817,7 +5817,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS160",
-      "p": "03",
+      "p": "39",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -5852,7 +5852,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS161",
-      "p": "06",
+      "p": "17",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -5877,7 +5877,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS162",
-      "p": "13",
+      "p": "22",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -5907,7 +5907,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS163",
-      "p": "09",
+      "p": "29",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -5937,7 +5937,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS164",
-      "p": "17",
+      "p": "12",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -5972,7 +5972,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS165",
-      "p": "07",
+      "p": "13",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -6007,7 +6007,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS166",
-      "p": "21",
+      "p": "30",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -6037,7 +6037,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS167",
-      "p": "19",
+      "p": "15",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -6067,7 +6067,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS168",
-      "p": "39",
+      "p": "08",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -6097,7 +6097,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS169",
-      "p": "05",
+      "p": "33",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -6127,7 +6127,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS170",
-      "p": "19",
+      "p": "15",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -6162,7 +6162,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS171",
-      "p": "29",
+      "p": "34",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -6197,7 +6197,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS172",
-      "p": "23",
+      "p": "32",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -6227,7 +6227,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS173",
-      "p": "28",
+      "p": "05",
       "ep": 6,
       "part": 1,
       "vid": "o76b07_LM9c",
@@ -6257,7 +6257,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS174",
-      "p": "39",
+      "p": "08",
       "ep": 6,
       "part": 2,
       "vid": "f9ERkHCwQFU",
@@ -6287,7 +6287,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS175",
-      "p": "34",
+      "p": "14",
       "ep": 6,
       "part": 3,
       "vid": "gMJXBK_2mmY",
@@ -6322,7 +6322,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS176",
-      "p": "03",
+      "p": "39",
       "ep": 6,
       "part": 3,
       "vid": "gMJXBK_2mmY",
@@ -6352,7 +6352,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS177",
-      "p": "02",
+      "p": "27",
       "ep": 6,
       "part": 3,
       "vid": "gMJXBK_2mmY",
@@ -6382,7 +6382,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS178",
-      "p": "04",
+      "p": "20",
       "ep": 6,
       "part": 4,
       "vid": "J2hD3noN-b4",
@@ -6412,7 +6412,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS179",
-      "p": "01",
+      "p": "35",
       "ep": 6,
       "part": 4,
       "vid": "J2hD3noN-b4",
@@ -6442,7 +6442,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS180",
-      "p": "32",
+      "p": "09",
       "ep": 6,
       "part": 4,
       "vid": "J2hD3noN-b4",
@@ -6472,7 +6472,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS181",
-      "p": "35",
+      "p": "06",
       "ep": 6,
       "part": 4,
       "vid": "J2hD3noN-b4",
@@ -6507,7 +6507,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS182",
-      "p": "06",
+      "p": "17",
       "ep": 6,
       "part": 4,
       "vid": "J2hD3noN-b4",
@@ -6547,7 +6547,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS183",
-      "p": "38",
+      "p": "07",
       "ep": 6,
       "part": 4,
       "vid": "J2hD3noN-b4",
@@ -6577,7 +6577,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS184",
-      "p": "30",
+      "p": "19",
       "ep": 6,
       "part": 4,
       "vid": "J2hD3noN-b4",
@@ -6607,7 +6607,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS185",
-      "p": "11",
+      "p": "24",
       "ep": 6,
       "part": 4,
       "vid": "J2hD3noN-b4",
@@ -6642,7 +6642,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS186",
-      "p": "16",
+      "p": "03",
       "ep": 6,
       "part": 4,
       "vid": "J2hD3noN-b4",
@@ -6677,7 +6677,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS187",
-      "p": "21",
+      "p": "30",
       "ep": 6,
       "part": 4,
       "vid": "J2hD3noN-b4",
@@ -6707,7 +6707,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS188",
-      "p": "39",
+      "p": "08",
       "ep": 7,
       "part": 1,
       "vid": "1ucz2V052bo",
@@ -6737,7 +6737,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS189",
-      "p": "21",
+      "p": "30",
       "ep": 7,
       "part": 1,
       "vid": "1ucz2V052bo",
@@ -6767,7 +6767,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS190",
-      "p": "24",
+      "p": "18",
       "ep": 7,
       "part": 1,
       "vid": "1ucz2V052bo",
@@ -6797,7 +6797,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS191",
-      "p": "30",
+      "p": "19",
       "ep": 7,
       "part": 1,
       "vid": "1ucz2V052bo",
@@ -6822,7 +6822,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS192",
-      "p": "24",
+      "p": "18",
       "ep": 7,
       "part": 1,
       "vid": "1ucz2V052bo",
@@ -6847,7 +6847,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS193",
-      "p": "10",
+      "p": "36",
       "ep": 7,
       "part": 1,
       "vid": "1ucz2V052bo",
@@ -6877,7 +6877,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS194",
-      "p": "36",
+      "p": "37",
       "ep": 7,
       "part": 1,
       "vid": "1ucz2V052bo",
@@ -6907,7 +6907,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS195",
-      "p": "21",
+      "p": "30",
       "ep": 7,
       "part": 1,
       "vid": "1ucz2V052bo",
@@ -6937,7 +6937,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS196",
-      "p": "12",
+      "p": "21",
       "ep": 7,
       "part": 1,
       "vid": "1ucz2V052bo",
@@ -6967,7 +6967,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS197",
-      "p": "35",
+      "p": "06",
       "ep": 7,
       "part": 2,
       "vid": "lR_Kig3CslQ",
@@ -7002,7 +7002,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS198",
-      "p": "09",
+      "p": "29",
       "ep": 7,
       "part": 2,
       "vid": "lR_Kig3CslQ",
@@ -7037,7 +7037,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS199",
-      "p": "22",
+      "p": "23",
       "ep": 7,
       "part": 2,
       "vid": "lR_Kig3CslQ",
@@ -7067,7 +7067,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS200",
-      "p": "32",
+      "p": "09",
       "ep": 7,
       "part": 2,
       "vid": "lR_Kig3CslQ",
@@ -7102,7 +7102,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS201",
-      "p": "32",
+      "p": "09",
       "ep": 7,
       "part": 2,
       "vid": "lR_Kig3CslQ",
@@ -7127,7 +7127,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS202",
-      "p": "23",
+      "p": "32",
       "ep": 7,
       "part": 2,
       "vid": "lR_Kig3CslQ",
@@ -7152,7 +7152,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS203",
-      "p": "22",
+      "p": "23",
       "ep": 7,
       "part": 2,
       "vid": "lR_Kig3CslQ",
@@ -7187,7 +7187,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS204",
-      "p": "27",
+      "p": "28",
       "ep": 7,
       "part": 3,
       "vid": "h9ku2enQ3oI",
@@ -7217,7 +7217,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS205",
-      "p": "31",
+      "p": "01",
       "ep": 7,
       "part": 3,
       "vid": "h9ku2enQ3oI",
@@ -7252,7 +7252,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS206",
-      "p": "19",
+      "p": "15",
       "ep": 7,
       "part": 4,
       "vid": "9UN2F2eMH3k",
@@ -7287,7 +7287,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS207",
-      "p": "15",
+      "p": "11",
       "ep": 7,
       "part": 4,
       "vid": "9UN2F2eMH3k",
@@ -7322,7 +7322,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS208",
-      "p": "25",
+      "p": "02",
       "ep": 7,
       "part": 4,
       "vid": "9UN2F2eMH3k",
@@ -7352,7 +7352,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS209",
-      "p": "02",
+      "p": "27",
       "ep": 7,
       "part": 4,
       "vid": "9UN2F2eMH3k",
@@ -7417,7 +7417,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS211",
-      "p": "33",
+      "p": "16",
       "ep": 7,
       "part": 4,
       "vid": "9UN2F2eMH3k",
@@ -7452,7 +7452,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS212",
-      "p": "36",
+      "p": "37",
       "ep": 7,
       "part": 4,
       "vid": "9UN2F2eMH3k",
@@ -7482,7 +7482,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS213",
-      "p": "15",
+      "p": "11",
       "ep": 8,
       "part": 1,
       "vid": "lHKS6-S4C4k",
@@ -7517,7 +7517,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS214",
-      "p": "27",
+      "p": "28",
       "ep": 8,
       "part": 1,
       "vid": "lHKS6-S4C4k",
@@ -7612,7 +7612,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS217",
-      "p": "20",
+      "p": "25",
       "ep": 8,
       "part": 1,
       "vid": "lHKS6-S4C4k",
@@ -7647,7 +7647,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS218",
-      "p": "18",
+      "p": "04",
       "ep": 8,
       "part": 1,
       "vid": "lHKS6-S4C4k",
@@ -7682,7 +7682,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS219",
-      "p": "31",
+      "p": "01",
       "ep": 8,
       "part": 1,
       "vid": "lHKS6-S4C4k",
@@ -7717,7 +7717,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS220",
-      "p": "38",
+      "p": "07",
       "ep": 8,
       "part": 1,
       "vid": "lHKS6-S4C4k",
@@ -7747,7 +7747,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS221",
-      "p": "07",
+      "p": "13",
       "ep": 8,
       "part": 3,
       "vid": "gRYCE2tua08",
@@ -7777,7 +7777,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS222",
-      "p": "08",
+      "p": "31",
       "ep": 8,
       "part": 3,
       "vid": "gRYCE2tua08",
@@ -7812,7 +7812,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS223",
-      "p": "33",
+      "p": "16",
       "ep": 8,
       "part": 3,
       "vid": "gRYCE2tua08",
@@ -7842,7 +7842,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS224",
-      "p": "27",
+      "p": "28",
       "ep": 8,
       "part": 3,
       "vid": "gRYCE2tua08",
@@ -7872,7 +7872,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS225",
-      "p": "06",
+      "p": "17",
       "ep": 8,
       "part": 3,
       "vid": "gRYCE2tua08",
@@ -7902,7 +7902,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS226",
-      "p": "01",
+      "p": "35",
       "ep": 8,
       "part": 3,
       "vid": "gRYCE2tua08",
@@ -7932,7 +7932,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS227",
-      "p": "11",
+      "p": "24",
       "ep": 8,
       "part": 3,
       "vid": "gRYCE2tua08",
@@ -7962,7 +7962,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS228",
-      "p": "11",
+      "p": "24",
       "ep": 8,
       "part": 3,
       "vid": "gRYCE2tua08",
@@ -7987,7 +7987,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS229",
-      "p": "17",
+      "p": "12",
       "ep": 8,
       "part": 3,
       "vid": "gRYCE2tua08",
@@ -8022,7 +8022,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS230",
-      "p": "25",
+      "p": "02",
       "ep": 8,
       "part": 3,
       "vid": "gRYCE2tua08",
@@ -8052,7 +8052,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS231",
-      "p": "39",
+      "p": "08",
       "ep": 8,
       "part": 3,
       "vid": "gRYCE2tua08",
@@ -8117,7 +8117,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS233",
-      "p": "15",
+      "p": "11",
       "ep": 8,
       "part": 3,
       "vid": "gRYCE2tua08",
@@ -8147,7 +8147,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS234",
-      "p": "04",
+      "p": "20",
       "ep": 8,
       "part": 4,
       "vid": "HMne7QiOoYk",
@@ -8172,7 +8172,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS235",
-      "p": "05",
+      "p": "33",
       "ep": 8,
       "part": 4,
       "vid": "HMne7QiOoYk",
@@ -8227,7 +8227,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS237",
-      "p": "13",
+      "p": "22",
       "ep": 8,
       "part": 4,
       "vid": "HMne7QiOoYk",
@@ -8257,7 +8257,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS238",
-      "p": "14",
+      "p": "38",
       "ep": 8,
       "part": 4,
       "vid": "HMne7QiOoYk",
@@ -8287,7 +8287,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS239",
-      "p": "14",
+      "p": "38",
       "ep": 8,
       "part": 4,
       "vid": "HMne7QiOoYk",
@@ -8322,7 +8322,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS240",
-      "p": "29",
+      "p": "34",
       "ep": 9,
       "part": 1,
       "vid": "ganuPt7riZk",
@@ -8357,7 +8357,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS241",
-      "p": "35",
+      "p": "06",
       "ep": 9,
       "part": 1,
       "vid": "ganuPt7riZk",
@@ -8392,7 +8392,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS242",
-      "p": "02",
+      "p": "27",
       "ep": 9,
       "part": 2,
       "vid": "gOl3-whF_Pw",
@@ -8417,7 +8417,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS243",
-      "p": "15",
+      "p": "11",
       "ep": 9,
       "part": 2,
       "vid": "gOl3-whF_Pw",
@@ -8447,7 +8447,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS244",
-      "p": "09",
+      "p": "29",
       "ep": 9,
       "part": 2,
       "vid": "gOl3-whF_Pw",
@@ -8472,7 +8472,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS245",
-      "p": "16",
+      "p": "03",
       "ep": 9,
       "part": 2,
       "vid": "gOl3-whF_Pw",
@@ -8502,7 +8502,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS246",
-      "p": "14",
+      "p": "38",
       "ep": 9,
       "part": 3,
       "vid": "CpBgTjDJtqc",
@@ -8562,7 +8562,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS248",
-      "p": "20",
+      "p": "25",
       "ep": 9,
       "part": 3,
       "vid": "CpBgTjDJtqc",
@@ -8597,7 +8597,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS249",
-      "p": "09",
+      "p": "29",
       "ep": 9,
       "part": 3,
       "vid": "CpBgTjDJtqc",
@@ -8627,7 +8627,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS250",
-      "p": "14",
+      "p": "38",
       "ep": 9,
       "part": 4,
       "vid": "mzQRQ-MxSgA",
@@ -8657,7 +8657,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS251",
-      "p": "09",
+      "p": "29",
       "ep": 9,
       "part": 4,
       "vid": "mzQRQ-MxSgA",
@@ -8687,7 +8687,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS252",
-      "p": "24",
+      "p": "18",
       "ep": 9,
       "part": 4,
       "vid": "mzQRQ-MxSgA",
@@ -8717,7 +8717,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS253",
-      "p": "15",
+      "p": "11",
       "ep": 9,
       "part": 4,
       "vid": "mzQRQ-MxSgA",
@@ -8777,7 +8777,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS255",
-      "p": "06",
+      "p": "17",
       "ep": 9,
       "part": 4,
       "vid": "mzQRQ-MxSgA",
@@ -8812,7 +8812,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS256",
-      "p": "29",
+      "p": "34",
       "ep": 9,
       "part": 4,
       "vid": "mzQRQ-MxSgA",
@@ -8847,7 +8847,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS257",
-      "p": "12",
+      "p": "21",
       "ep": 9,
       "part": 4,
       "vid": "mzQRQ-MxSgA",
@@ -8877,7 +8877,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS258",
-      "p": "01",
+      "p": "35",
       "ep": 10,
       "part": 1,
       "vid": "fLv1tVe6o00",
@@ -8912,7 +8912,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS259",
-      "p": "04",
+      "p": "20",
       "ep": 10,
       "part": 1,
       "vid": "fLv1tVe6o00",
@@ -8947,7 +8947,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS260",
-      "p": "36",
+      "p": "37",
       "ep": 10,
       "part": 1,
       "vid": "fLv1tVe6o00",
@@ -8977,7 +8977,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS261",
-      "p": "16",
+      "p": "03",
       "ep": 10,
       "part": 1,
       "vid": "fLv1tVe6o00",
@@ -9017,7 +9017,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS262",
-      "p": "09",
+      "p": "29",
       "ep": 10,
       "part": 1,
       "vid": "fLv1tVe6o00",
@@ -9042,7 +9042,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS263",
-      "p": "01",
+      "p": "35",
       "ep": 10,
       "part": 1,
       "vid": "fLv1tVe6o00",
@@ -9067,7 +9067,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS264",
-      "p": "39",
+      "p": "08",
       "ep": 10,
       "part": 1,
       "vid": "fLv1tVe6o00",
@@ -9092,7 +9092,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS265",
-      "p": "02",
+      "p": "27",
       "ep": 10,
       "part": 1,
       "vid": "fLv1tVe6o00",
@@ -9122,7 +9122,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS266",
-      "p": "23",
+      "p": "32",
       "ep": 10,
       "part": 1,
       "vid": "fLv1tVe6o00",
@@ -9152,7 +9152,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS267",
-      "p": "29",
+      "p": "34",
       "ep": 10,
       "part": 1,
       "vid": "fLv1tVe6o00",
@@ -9182,7 +9182,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS268",
-      "p": "10",
+      "p": "36",
       "ep": 10,
       "part": 1,
       "vid": "fLv1tVe6o00",
@@ -9217,7 +9217,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS269",
-      "p": "13",
+      "p": "22",
       "ep": 10,
       "part": 2,
       "vid": "HOY6TELMuak",
@@ -9252,7 +9252,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS270",
-      "p": "20",
+      "p": "25",
       "ep": 10,
       "part": 2,
       "vid": "HOY6TELMuak",
@@ -9282,7 +9282,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS271",
-      "p": "21",
+      "p": "30",
       "ep": 10,
       "part": 2,
       "vid": "HOY6TELMuak",
@@ -9352,7 +9352,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS273",
-      "p": "14",
+      "p": "38",
       "ep": 10,
       "part": 2,
       "vid": "HOY6TELMuak",
@@ -9377,7 +9377,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS274",
-      "p": "11",
+      "p": "24",
       "ep": 10,
       "part": 2,
       "vid": "HOY6TELMuak",
@@ -9402,7 +9402,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS275",
-      "p": "19",
+      "p": "15",
       "ep": 10,
       "part": 2,
       "vid": "HOY6TELMuak",
@@ -9432,7 +9432,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS276",
-      "p": "17",
+      "p": "12",
       "ep": 10,
       "part": 2,
       "vid": "HOY6TELMuak",
@@ -9462,7 +9462,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS277",
-      "p": "12",
+      "p": "21",
       "ep": 10,
       "part": 3,
       "vid": "UUFx41-rc-I",
@@ -9497,7 +9497,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS278",
-      "p": "13",
+      "p": "22",
       "ep": 10,
       "part": 3,
       "vid": "UUFx41-rc-I",
@@ -9527,7 +9527,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS279",
-      "p": "30",
+      "p": "19",
       "ep": 10,
       "part": 3,
       "vid": "UUFx41-rc-I",
@@ -9562,7 +9562,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS280",
-      "p": "23",
+      "p": "32",
       "ep": 10,
       "part": 3,
       "vid": "UUFx41-rc-I",
@@ -9587,7 +9587,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS281",
-      "p": "05",
+      "p": "33",
       "ep": 10,
       "part": 3,
       "vid": "UUFx41-rc-I",
@@ -9617,7 +9617,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS282",
-      "p": "11",
+      "p": "24",
       "ep": 10,
       "part": 3,
       "vid": "UUFx41-rc-I",
@@ -9647,7 +9647,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS283",
-      "p": "15",
+      "p": "11",
       "ep": 10,
       "part": 4,
       "vid": "etMeunLF-s8",
@@ -9677,7 +9677,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS284",
-      "p": "25",
+      "p": "02",
       "ep": 10,
       "part": 4,
       "vid": "etMeunLF-s8",
@@ -9712,7 +9712,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS285",
-      "p": "04",
+      "p": "20",
       "ep": 10,
       "part": 4,
       "vid": "etMeunLF-s8",
@@ -9747,7 +9747,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS286",
-      "p": "23",
+      "p": "32",
       "ep": 10,
       "part": 4,
       "vid": "etMeunLF-s8",
@@ -9772,7 +9772,7 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "WS287",
-      "p": "11",
+      "p": "24",
       "ep": 10,
       "part": 4,
       "vid": "etMeunLF-s8",

@@ -330,70 +330,6 @@ window.DRAMA_DATA["us"] = {
   "patterns": [
     {
       "id": "01",
-      "th": "ขอ + 명사/동사 + หน่อย(ได้ไหม)",
-      "roman": "khǒo + N/V + nòi (dâi mǎi)",
-      "ko": "‘~ 좀 해 줘 / ~해도 될까?’ 정중한 요청·부탁",
-      "formula": "ขอ + 명사/동사 + หน่อย(ได้ไหม) (khɔ̌ɔ + N/V + nɔ̀i (dâi mǎi))",
-      "nuance": ""
-    },
-    {
-      "id": "02",
-      "th": "ช่วย + 동사 + (ให้) + หน่อย(ได้ไหม)",
-      "roman": "chûai + V + (hâi) + nòi (dâi mǎi)",
-      "ko": "상대에게 도움을 청하는 부드러운 부탁",
-      "formula": "ช่วย + 동사 + (ให้) + หน่อย(ได้ไหม) (chûai + V + (hâi) + nɔ̀i (dâi mǎi))",
-      "nuance": ""
-    },
-    {
-      "id": "03",
-      "th": "อยาก + 동사",
-      "roman": "yàak + V",
-      "ko": "‘~하고 싶다’ 희망·욕구 표현",
-      "formula": "อยาก + 동사 (yàak + V)",
-      "nuance": ""
-    },
-    {
-      "id": "04",
-      "th": "ต้อง + 동사",
-      "roman": "tông + V",
-      "ko": "‘~해야 한다’ 의무·필요·강한 추측",
-      "formula": "ต้อง + 동사 (dtɔ̂ɔng + V)",
-      "nuance": ""
-    },
-    {
-      "id": "05",
-      "th": "동사 + (목적어) + ได้ / ได้ไหม",
-      "roman": "V + (O) + dâi / dâi mǎi",
-      "ko": "‘~할 수 있다 / ~해도 될까?’ 능력·허가",
-      "formula": "동사 + (목적어) + ได้ / ได้ไหม (V + (O) + dâi / dâi mǎi)",
-      "nuance": ""
-    },
-    {
-      "id": "06",
-      "th": "동사 + ให้ + (대상)",
-      "roman": "V + hâi + (대상)",
-      "ko": "‘~해 주다 / ~하게 하다’ 수혜·사역",
-      "formula": "동사 + ให้ + (대상) (V + hâi + (대상))",
-      "nuance": ""
-    },
-    {
-      "id": "07",
-      "th": "동사 + กันไหม / กันเถอะ",
-      "roman": "V + kan mǎi / kan thòe",
-      "ko": "‘같이 ~할래? / 같이 ~하자!’ 제안·권유",
-      "formula": "동사 + กันไหม / กันเถอะ (V + gan mǎi / gan thə̀)",
-      "nuance": ""
-    },
-    {
-      "id": "08",
-      "th": "문장 + หรือเปล่า",
-      "roman": "문장 + rǔe-plào",
-      "ko": "‘~인지 아닌지 / ~한 거야?’ 사실 확인 의문",
-      "formula": "문장 + หรือเปล่า (문장 + rʉ̌ʉ-bplào)",
-      "nuance": ""
-    },
-    {
-      "id": "09",
       "th": "A + 형용사 + กว่า + B",
       "roman": "A + Adj + kwàa + B",
       "ko": "‘A가 B보다 더 ~하다’ 비교급",
@@ -401,15 +337,15 @@ window.DRAMA_DATA["us"] = {
       "nuance": ""
     },
     {
-      "id": "10",
-      "th": "형용사 + ที่สุด",
-      "roman": "Adj + thîi-sùt",
-      "ko": "‘가장 ~하다’ 최상급 강조",
-      "formula": "형용사 + ที่สุด (Adj + thîi-sùt)",
+      "id": "02",
+      "th": "동사 + กันไหม / กันเถอะ",
+      "roman": "V + kan mǎi / kan thòe",
+      "ko": "‘같이 ~할래? / 같이 ~하자!’ 제안·권유",
+      "formula": "동사 + กันไหม / กันเถอะ (V + gan mǎi / gan thə̀)",
       "nuance": ""
     },
     {
-      "id": "11",
+      "id": "03",
       "th": "กำลัง + 동사 + (อยู่)",
       "roman": "kam-lang + V + (yùu)",
       "ko": "‘지금 ~하는 중이다’ 현재 진행 강조",
@@ -417,67 +353,131 @@ window.DRAMA_DATA["us"] = {
       "nuance": ""
     },
     {
-      "id": "12",
-      "th": "동사/형용사 + แล้ว",
-      "roman": "V/Adj + láeo",
-      "ko": "‘이미 ~했다 / 이제 ~해졌다’ 완료·상태 변화",
-      "formula": "동사/형용사 + แล้ว (V/Adj + lɛ́ɛo)",
+      "id": "04",
+      "th": "원인 + ก็เลย + 결과",
+      "roman": "원인 + kô-loei + 결과",
+      "ko": "‘그래서 ~했다’ 구어 인과 연결",
+      "formula": "원인 + ก็เลย + 결과 (원인 + gɔ̂ɔ-ləəi + 결과)",
       "nuance": ""
     },
     {
-      "id": "13",
-      "th": "เคย / ไม่เคย + 동사",
-      "roman": "khoei / mâi khoei + V",
-      "ko": "‘~한 적이 있다 / 없다’ 과거 경험",
-      "formula": "เคย / ไม่เคย + 동사 (khəəi / mâi khəəi + V)",
+      "id": "05",
+      "th": "의문사/동사 + ก็ได้",
+      "roman": "의문사/V + kô-dâi",
+      "ko": "‘~든 괜찮다 / ~해도 된다’ 허용·무관",
+      "formula": "의문사/동사 + ก็ได้ (의문사/V + gɔ̂ɔ-dâi)",
       "nuance": ""
     },
     {
-      "id": "14",
-      "th": "동사 + (목적어) + หรือยัง",
-      "roman": "V + (O) + rǔe-yang",
-      "ko": "‘벌써 ~했어?’ 완료 여부 확인",
-      "formula": "동사 + (목적어) + หรือยัง (V + (O) + rʉ̌ʉ-yang)",
+      "id": "06",
+      "th": "ก่อน / หลัง + 동사/명사",
+      "roman": "kòon / lǎng + V/N",
+      "ko": "‘~하기 전에 / ~한 후에’ 시간 선후",
+      "formula": "ก่อน / หลัง + 동사/명사 (gɔ̀ɔn / lǎng + V/N)",
       "nuance": ""
     },
     {
-      "id": "15",
-      "th": "เพิ่ง + 동사",
-      "roman": "phôeng + V",
-      "ko": "‘방금 ~했다 / 갓 ~했다’ 직전 완료",
-      "formula": "เพิ่ง + 동사 (phə̂ng + V)",
+      "id": "07",
+      "th": "ขอ + 명사/동사 + หน่อย(ได้ไหม)",
+      "roman": "khǒo + N/V + nòi (dâi mǎi)",
+      "ko": "‘~ 좀 해 줘 / ~해도 될까?’ 정중한 요청·부탁",
+      "formula": "ขอ + 명사/동사 + หน่อย(ได้ไหม) (khɔ̌ɔ + N/V + nɔ̀i (dâi mǎi))",
       "nuance": ""
     },
     {
-      "id": "16",
-      "th": "ไม่ต้อง + 동사",
-      "roman": "mâi tông + V",
-      "ko": "‘~할 필요 없다’ 불필요·안심 표현",
-      "formula": "ไม่ต้อง + 동사 (mâi dtɔ̂ɔng + V)",
+      "id": "08",
+      "th": "동사/형용사 + ขึ้น / ลง",
+      "roman": "V/Adj + khûen / long",
+      "ko": "‘점점 ~해지다 / 위·아래 방향’ 방향 보어",
+      "formula": "동사/형용사 + ขึ้น / ลง (V/Adj + khʉ̂n / long)",
       "nuance": ""
     },
     {
-      "id": "17",
-      "th": "อย่า + (เพิ่ง) + 동사",
-      "roman": "yàa + (phôeng) + V",
-      "ko": "‘~하지 마 / 아직 ~하지 마’ 금지·만류",
-      "formula": "อย่า + (เพิ่ง) + 동사 (yàa + (phə̂ng) + V)",
-      "nuance": ""
-    },
-    {
-      "id": "18",
-      "th": "ไม่ค่อย + 동사/형용사",
-      "roman": "mâi-khôi + V/Adj",
-      "ko": "‘별로 ~하지 않다’ 완곡한 부정",
-      "formula": "ไม่ค่อย + 동사/형용사 (mâi-khɔ̂i + V/Adj)",
-      "nuance": ""
-    },
-    {
-      "id": "19",
+      "id": "09",
       "th": "ควร(จะ) + 동사",
       "roman": "khuan (jà) + V",
       "ko": "‘~하는 것이 좋다 / ~해야 한다’ 당위·권고",
       "formula": "ควร(จะ) + 동사 (khuan (jà) + V)",
+      "nuance": ""
+    },
+    {
+      "id": "10",
+      "th": "동사/형용사 + จน + 결과",
+      "roman": "V/Adj + jon + 결과",
+      "ko": "‘~할 정도로 / ~할 때까지’ 정도·도달",
+      "formula": "동사/형용사 + จน + 결과 (V/Adj + jon + 결과)",
+      "nuance": ""
+    },
+    {
+      "id": "11",
+      "th": "동사 A + จะได้ + 동사 B",
+      "roman": "V A + jà-dâi + V B",
+      "ko": "‘B할 수 있도록 A하다’ 목적 연결",
+      "formula": "동사 A + จะได้ + 동사 B (V A + jà-dâi + V B)",
+      "nuance": ""
+    },
+    {
+      "id": "12",
+      "th": "ช่วย + 동사 + (ให้) + หน่อย(ได้ไหม)",
+      "roman": "chûai + V + (hâi) + nòi (dâi mǎi)",
+      "ko": "상대에게 도움을 청하는 부드러운 부탁",
+      "formula": "ช่วย + 동사 + (ให้) + หน่อย(ได้ไหม) (chûai + V + (hâi) + nɔ̀i (dâi mǎi))",
+      "nuance": ""
+    },
+    {
+      "id": "13",
+      "th": "ต้อง + 동사",
+      "roman": "tông + V",
+      "ko": "‘~해야 한다’ 의무·필요·강한 추측",
+      "formula": "ต้อง + 동사 (dtɔ̂ɔng + V)",
+      "nuance": ""
+    },
+    {
+      "id": "14",
+      "th": "ถึง(แม้) + A + ก็ + B",
+      "roman": "thǔeng(máe) + A + kô + B",
+      "ko": "‘비록 A라도 B하다’ 양보 복문",
+      "formula": "ถึง(แม้) + A + ก็ + B (thʉ̌ng(mɛ́ɛ) + A + gɔ̂ɔ + B)",
+      "nuance": ""
+    },
+    {
+      "id": "15",
+      "th": "ถูก / โดน + (행위자) + 동사",
+      "roman": "thùuk / doon + (행위자) + V",
+      "ko": "‘(~에게) ~당하다’ 구어·표준 수동태",
+      "formula": "ถูก / โดน + (행위자) + 동사 (thùuk / doon + (행위자) + V)",
+      "nuance": ""
+    },
+    {
+      "id": "16",
+      "th": "ถ้า + 조건 + (ก็) + 결과",
+      "roman": "thâa + 조건 + (kô) + 결과",
+      "ko": "‘만약 ~라면 ~하다’ 조건·가정",
+      "formula": "ถ้า + 조건 + (ก็) + 결과 (thâa + 조건 + (gɔ̂ɔ) + 결과)",
+      "nuance": ""
+    },
+    {
+      "id": "17",
+      "th": "A + ทำให้ + B + 동사/형용사",
+      "roman": "A + tham-hâi + B + V/Adj",
+      "ko": "‘A가 B를 ~하게 만들다’ 원인·사역",
+      "formula": "A + ทำให้ + B + 동사/형용사 (A + tham-hâi + B + V/Adj)",
+      "nuance": ""
+    },
+    {
+      "id": "18",
+      "th": "명사 + ที่ + 수식절",
+      "roman": "N + thîi + 수식절",
+      "ko": "‘~하는 명사’ 관계절 수식",
+      "formula": "명사 + ที่ + 수식절 (N + thîi + 수식절)",
+      "nuance": ""
+    },
+    {
+      "id": "19",
+      "th": "형용사 + ที่สุด",
+      "roman": "Adj + thîi-sùt",
+      "ko": "‘가장 ~하다’ 최상급 강조",
+      "formula": "형용사 + ที่สุด (Adj + thîi-sùt)",
       "nuance": ""
     },
     {
@@ -490,54 +490,6 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "21",
-      "th": "ถ้า + 조건 + (ก็) + 결과",
-      "roman": "thâa + 조건 + (kô) + 결과",
-      "ko": "‘만약 ~라면 ~하다’ 조건·가정",
-      "formula": "ถ้า + 조건 + (ก็) + 결과 (thâa + 조건 + (gɔ̂ɔ) + 결과)",
-      "nuance": ""
-    },
-    {
-      "id": "22",
-      "th": "결과 + เพราะ(ว่า) + 이유",
-      "roman": "결과 + phró(wâa) + 이유",
-      "ko": "‘~때문에 ~하다’ 이유 연결",
-      "formula": "결과 + เพราะ(ว่า) + 이유 (결과 + phrɔ́(wâa) + 이유)",
-      "nuance": ""
-    },
-    {
-      "id": "23",
-      "th": "명사 + ที่ + 수식절",
-      "roman": "N + thîi + 수식절",
-      "ko": "‘~하는 명사’ 관계절 수식",
-      "formula": "명사 + ที่ + 수식절 (N + thîi + 수식절)",
-      "nuance": ""
-    },
-    {
-      "id": "24",
-      "th": "원인 + ก็เลย + 결과",
-      "roman": "원인 + kô-loei + 결과",
-      "ko": "‘그래서 ~했다’ 구어 인과 연결",
-      "formula": "원인 + ก็เลย + 결과 (원인 + gɔ̂ɔ-ləəi + 결과)",
-      "nuance": ""
-    },
-    {
-      "id": "25",
-      "th": "A + ทำให้ + B + 동사/형용사",
-      "roman": "A + tham-hâi + B + V/Adj",
-      "ko": "‘A가 B를 ~하게 만들다’ 원인·사역",
-      "formula": "A + ทำให้ + B + 동사/형용사 (A + tham-hâi + B + V/Adj)",
-      "nuance": ""
-    },
-    {
-      "id": "26",
-      "th": "ถึง(แม้) + A + ก็ + B",
-      "roman": "thǔeng(máe) + A + kô + B",
-      "ko": "‘비록 A라도 B하다’ 양보 복문",
-      "formula": "ถึง(แม้) + A + ก็ + B (thʉ̌ng(mɛ́ɛ) + A + gɔ̂ɔ + B)",
-      "nuance": ""
-    },
-    {
-      "id": "27",
       "th": "ยิ่ง + A + ยิ่ง + B",
       "roman": "yîng + A + yîng + B",
       "ko": "‘A할수록 더욱 B하다’ 비례 강조",
@@ -545,39 +497,7 @@ window.DRAMA_DATA["us"] = {
       "nuance": ""
     },
     {
-      "id": "28",
-      "th": "ไม่ว่า + 의문사 + ก็...",
-      "roman": "mâi-wâa + 의문사 + kô...",
-      "ko": "‘무엇이든/어떻게든 상관없이’ 무조건 양보",
-      "formula": "ไม่ว่า + 의문사 + ก็... (mâi-wâa + 의문사 + gɔ̂ɔ...)",
-      "nuance": ""
-    },
-    {
-      "id": "29",
-      "th": "의문사/동사 + ก็ได้",
-      "roman": "의문사/V + kô-dâi",
-      "ko": "‘~든 괜찮다 / ~해도 된다’ 허용·무관",
-      "formula": "의문사/동사 + ก็ได้ (의문사/V + gɔ̂ɔ-dâi)",
-      "nuance": ""
-    },
-    {
-      "id": "30",
-      "th": "ก่อน / หลัง + 동사/명사",
-      "roman": "kòon / lǎng + V/N",
-      "ko": "‘~하기 전에 / ~한 후에’ 시간 선후",
-      "formula": "ก่อน / หลัง + 동사/명사 (gɔ̀ɔn / lǎng + V/N)",
-      "nuance": ""
-    },
-    {
-      "id": "31",
-      "th": "동사 + ไว้",
-      "roman": "V + wái",
-      "ko": "‘~해 두다’ 상태 유지·미리 준비",
-      "formula": "동사 + ไว้ (V + wái)",
-      "nuance": ""
-    },
-    {
-      "id": "32",
+      "id": "22",
       "th": "ลอง + 동사 + ดู(สิ)",
       "roman": "loong + V + duu (sì)",
       "ko": "‘한번 ~해 봐’ 시도·권유",
@@ -585,31 +505,23 @@ window.DRAMA_DATA["us"] = {
       "nuance": ""
     },
     {
-      "id": "33",
-      "th": "เปลี่ยน + (A) + เป็น + B",
-      "roman": "plìan + (A) + pen + B",
-      "ko": "‘(A를) B로 바꾸다’ 변경·전환",
-      "formula": "เปลี่ยน + (A) + เป็น + B (bplìan + (A) + bpen + B)",
+      "id": "23",
+      "th": "동사 + (목적어) + หรือยัง",
+      "roman": "V + (O) + rǔe-yang",
+      "ko": "‘벌써 ~했어?’ 완료 여부 확인",
+      "formula": "동사 + (목적어) + หรือยัง (V + (O) + rʉ̌ʉ-yang)",
       "nuance": ""
     },
     {
-      "id": "34",
-      "th": "ถูก / โดน + (행위자) + 동사",
-      "roman": "thùuk / doon + (행위자) + V",
-      "ko": "‘(~에게) ~당하다’ 구어·표준 수동태",
-      "formula": "ถูก / โดน + (행위자) + 동사 (thùuk / doon + (행위자) + V)",
+      "id": "24",
+      "th": "문장 + หรือเปล่า",
+      "roman": "문장 + rǔe-plào",
+      "ko": "‘~인지 아닌지 / ~한 거야?’ 사실 확인 의문",
+      "formula": "문장 + หรือเปล่า (문장 + rʉ̌ʉ-bplào)",
       "nuance": ""
     },
     {
-      "id": "35",
-      "th": "형용사/부사 + เกินไป / ไป(หน่อย)",
-      "roman": "Adj/Adv + koen-pai / pai (nòi)",
-      "ko": "‘너무 ~하다 / 조금 지나치다’ 과도함",
-      "formula": "형용사/부사 + เกินไป / ไป(หน่อย) (Adj/Adv + gəən-bpai / bpai (nɔ̀i))",
-      "nuance": ""
-    },
-    {
-      "id": "36",
+      "id": "25",
       "th": "ห้าม + 동사",
       "roman": "hâam + V",
       "ko": "‘~금지 / 절대 ~하지 마’ 강한 금지",
@@ -617,23 +529,23 @@ window.DRAMA_DATA["us"] = {
       "nuance": ""
     },
     {
-      "id": "37",
-      "th": "동사 A + จะได้ + 동사 B",
-      "roman": "V A + jà-dâi + V B",
-      "ko": "‘B할 수 있도록 A하다’ 목적 연결",
-      "formula": "동사 A + จะได้ + 동사 B (V A + jà-dâi + V B)",
+      "id": "26",
+      "th": "อยาก + 동사",
+      "roman": "yàak + V",
+      "ko": "‘~하고 싶다’ 희망·욕구 표현",
+      "formula": "อยาก + 동사 (yàak + V)",
       "nuance": ""
     },
     {
-      "id": "38",
-      "th": "동사/형용사 + จน + 결과",
-      "roman": "V/Adj + jon + 결과",
-      "ko": "‘~할 정도로 / ~할 때까지’ 정도·도달",
-      "formula": "동사/형용사 + จน + 결과 (V/Adj + jon + 결과)",
+      "id": "27",
+      "th": "อย่า + (เพิ่ง) + 동사",
+      "roman": "yàa + (phôeng) + V",
+      "ko": "‘~하지 마 / 아직 ~하지 마’ 금지·만류",
+      "formula": "อย่า + (เพิ่ง) + 동사 (yàa + (phə̂ng) + V)",
       "nuance": ""
     },
     {
-      "id": "39",
+      "id": "28",
       "th": "동사 + ออก / หมด / ไหว / ทัน / เจอ",
       "roman": "V + òok / mòt / wǎi / than / joe",
       "ko": "‘알아채다·다 쓰다·버티다·시간 맞추다’ 결과 보어",
@@ -641,18 +553,106 @@ window.DRAMA_DATA["us"] = {
       "nuance": ""
     },
     {
+      "id": "29",
+      "th": "형용사/부사 + เกินไป / ไป(หน่อย)",
+      "roman": "Adj/Adv + koen-pai / pai (nòi)",
+      "ko": "‘너무 ~하다 / 조금 지나치다’ 과도함",
+      "formula": "형용사/부사 + เกินไป / ไป(หน่อย) (Adj/Adv + gəən-bpai / bpai (nɔ̀i))",
+      "nuance": ""
+    },
+    {
+      "id": "30",
+      "th": "เคย / ไม่เคย + 동사",
+      "roman": "khoei / mâi khoei + V",
+      "ko": "‘~한 적이 있다 / 없다’ 과거 경험",
+      "formula": "เคย / ไม่เคย + 동사 (khəəi / mâi khəəi + V)",
+      "nuance": ""
+    },
+    {
+      "id": "31",
+      "th": "เปลี่ยน + (A) + เป็น + B",
+      "roman": "plìan + (A) + pen + B",
+      "ko": "‘(A를) B로 바꾸다’ 변경·전환",
+      "formula": "เปลี่ยน + (A) + เป็น + B (bplìan + (A) + bpen + B)",
+      "nuance": ""
+    },
+    {
+      "id": "32",
+      "th": "결과 + เพราะ(ว่า) + 이유",
+      "roman": "결과 + phró(wâa) + 이유",
+      "ko": "‘~때문에 ~하다’ 이유 연결",
+      "formula": "결과 + เพราะ(ว่า) + 이유 (결과 + phrɔ́(wâa) + 이유)",
+      "nuance": ""
+    },
+    {
+      "id": "33",
+      "th": "เพิ่ง + 동사",
+      "roman": "phôeng + V",
+      "ko": "‘방금 ~했다 / 갓 ~했다’ 직전 완료",
+      "formula": "เพิ่ง + 동사 (phə̂ng + V)",
+      "nuance": ""
+    },
+    {
+      "id": "34",
+      "th": "동사/형용사 + แล้ว",
+      "roman": "V/Adj + láeo",
+      "ko": "‘이미 ~했다 / 이제 ~해졌다’ 완료·상태 변화",
+      "formula": "동사/형용사 + แล้ว (V/Adj + lɛ́ɛo)",
+      "nuance": ""
+    },
+    {
+      "id": "35",
+      "th": "동사 + ให้ + (대상)",
+      "roman": "V + hâi + (대상)",
+      "ko": "‘~해 주다 / ~하게 하다’ 수혜·사역",
+      "formula": "동사 + ให้ + (대상) (V + hâi + (대상))",
+      "nuance": ""
+    },
+    {
+      "id": "36",
+      "th": "동사 + (목적어) + ได้ / ได้ไหม",
+      "roman": "V + (O) + dâi / dâi mǎi",
+      "ko": "‘~할 수 있다 / ~해도 될까?’ 능력·허가",
+      "formula": "동사 + (목적어) + ได้ / ได้ไหม (V + (O) + dâi / dâi mǎi)",
+      "nuance": ""
+    },
+    {
+      "id": "37",
+      "th": "ไม่ค่อย + 동사/형용사",
+      "roman": "mâi-khôi + V/Adj",
+      "ko": "‘별로 ~하지 않다’ 완곡한 부정",
+      "formula": "ไม่ค่อย + 동사/형용사 (mâi-khɔ̂i + V/Adj)",
+      "nuance": ""
+    },
+    {
+      "id": "38",
+      "th": "ไม่ต้อง + 동사",
+      "roman": "mâi tông + V",
+      "ko": "‘~할 필요 없다’ 불필요·안심 표현",
+      "formula": "ไม่ต้อง + 동사 (mâi dtɔ̂ɔng + V)",
+      "nuance": ""
+    },
+    {
+      "id": "39",
+      "th": "ไม่ว่า + 의문사 + ก็...",
+      "roman": "mâi-wâa + 의문사 + kô...",
+      "ko": "‘무엇이든/어떻게든 상관없이’ 무조건 양보",
+      "formula": "ไม่ว่า + 의문사 + ก็... (mâi-wâa + 의문사 + gɔ̂ɔ...)",
+      "nuance": ""
+    },
+    {
       "id": "40",
-      "th": "동사/형용사 + ขึ้น / ลง",
-      "roman": "V/Adj + khûen / long",
-      "ko": "‘점점 ~해지다 / 위·아래 방향’ 방향 보어",
-      "formula": "동사/형용사 + ขึ้น / ลง (V/Adj + khʉ̂n / long)",
+      "th": "동사 + ไว้",
+      "roman": "V + wái",
+      "ko": "‘~해 두다’ 상태 유지·미리 준비",
+      "formula": "동사 + ไว้ (V + wái)",
       "nuance": ""
     }
   ],
   "scenes": [
     {
       "id": "US001",
-      "p": "08",
+      "p": "24",
       "ep": 1,
       "part": 1,
       "vid": "1EauB0mRMGo",
@@ -677,7 +677,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US002",
-      "p": "17",
+      "p": "27",
       "ep": 1,
       "part": 1,
       "vid": "1EauB0mRMGo",
@@ -707,7 +707,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US003",
-      "p": "34",
+      "p": "15",
       "ep": 1,
       "part": 1,
       "vid": "1EauB0mRMGo",
@@ -737,7 +737,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US004",
-      "p": "18",
+      "p": "37",
       "ep": 1,
       "part": 1,
       "vid": "1EauB0mRMGo",
@@ -777,7 +777,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US005",
-      "p": "13",
+      "p": "30",
       "ep": 1,
       "part": 1,
       "vid": "1EauB0mRMGo",
@@ -802,7 +802,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US006",
-      "p": "08",
+      "p": "24",
       "ep": 1,
       "part": 1,
       "vid": "1EauB0mRMGo",
@@ -827,7 +827,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US007",
-      "p": "21",
+      "p": "16",
       "ep": 1,
       "part": 1,
       "vid": "1EauB0mRMGo",
@@ -857,7 +857,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US008",
-      "p": "03",
+      "p": "26",
       "ep": 1,
       "part": 2,
       "vid": "48xxRJ4Ym3A",
@@ -882,7 +882,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US009",
-      "p": "01",
+      "p": "07",
       "ep": 1,
       "part": 2,
       "vid": "48xxRJ4Ym3A",
@@ -907,7 +907,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US010",
-      "p": "05",
+      "p": "36",
       "ep": 1,
       "part": 2,
       "vid": "48xxRJ4Ym3A",
@@ -947,7 +947,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US011",
-      "p": "25",
+      "p": "17",
       "ep": 1,
       "part": 2,
       "vid": "48xxRJ4Ym3A",
@@ -987,7 +987,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US012",
-      "p": "17",
+      "p": "27",
       "ep": 1,
       "part": 2,
       "vid": "48xxRJ4Ym3A",
@@ -1022,7 +1022,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US013",
-      "p": "29",
+      "p": "05",
       "ep": 1,
       "part": 2,
       "vid": "48xxRJ4Ym3A",
@@ -1047,7 +1047,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US014",
-      "p": "30",
+      "p": "06",
       "ep": 1,
       "part": 3,
       "vid": "DcRjnOuMdoc",
@@ -1087,7 +1087,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US015",
-      "p": "37",
+      "p": "11",
       "ep": 1,
       "part": 3,
       "vid": "DcRjnOuMdoc",
@@ -1122,7 +1122,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US016",
-      "p": "16",
+      "p": "38",
       "ep": 1,
       "part": 3,
       "vid": "DcRjnOuMdoc",
@@ -1182,7 +1182,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US018",
-      "p": "04",
+      "p": "13",
       "ep": 1,
       "part": 3,
       "vid": "DcRjnOuMdoc",
@@ -1222,7 +1222,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US019",
-      "p": "12",
+      "p": "34",
       "ep": 1,
       "part": 3,
       "vid": "DcRjnOuMdoc",
@@ -1252,7 +1252,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US020",
-      "p": "28",
+      "p": "39",
       "ep": 1,
       "part": 3,
       "vid": "DcRjnOuMdoc",
@@ -1292,7 +1292,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US021",
-      "p": "37",
+      "p": "11",
       "ep": 1,
       "part": 4,
       "vid": "LfS0DNvljVo",
@@ -1332,7 +1332,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US022",
-      "p": "25",
+      "p": "17",
       "ep": 1,
       "part": 4,
       "vid": "LfS0DNvljVo",
@@ -1372,7 +1372,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US023",
-      "p": "01",
+      "p": "07",
       "ep": 1,
       "part": 4,
       "vid": "LfS0DNvljVo",
@@ -1412,7 +1412,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US024",
-      "p": "24",
+      "p": "04",
       "ep": 1,
       "part": 4,
       "vid": "LfS0DNvljVo",
@@ -1437,7 +1437,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US025",
-      "p": "07",
+      "p": "02",
       "ep": 1,
       "part": 4,
       "vid": "LfS0DNvljVo",
@@ -1457,7 +1457,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US026",
-      "p": "39",
+      "p": "28",
       "ep": 1,
       "part": 4,
       "vid": "LfS0DNvljVo",
@@ -1497,7 +1497,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US027",
-      "p": "06",
+      "p": "35",
       "ep": 1,
       "part": 4,
       "vid": "LfS0DNvljVo",
@@ -1517,7 +1517,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US028",
-      "p": "31",
+      "p": "40",
       "ep": 1,
       "part": 4,
       "vid": "LfS0DNvljVo",
@@ -1547,7 +1547,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US029",
-      "p": "35",
+      "p": "29",
       "ep": 1,
       "part": 4,
       "vid": "LfS0DNvljVo",
@@ -1582,7 +1582,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US030",
-      "p": "30",
+      "p": "06",
       "ep": 1,
       "part": 4,
       "vid": "LfS0DNvljVo",
@@ -1612,7 +1612,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US031",
-      "p": "11",
+      "p": "03",
       "ep": 2,
       "part": 1,
       "vid": "xrBaV77ZWsw",
@@ -1637,7 +1637,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US032",
-      "p": "31",
+      "p": "40",
       "ep": 2,
       "part": 1,
       "vid": "xrBaV77ZWsw",
@@ -1677,7 +1677,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US033",
-      "p": "01",
+      "p": "07",
       "ep": 2,
       "part": 1,
       "vid": "xrBaV77ZWsw",
@@ -1707,7 +1707,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US034",
-      "p": "09",
+      "p": "01",
       "ep": 2,
       "part": 1,
       "vid": "xrBaV77ZWsw",
@@ -1737,7 +1737,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US035",
-      "p": "27",
+      "p": "21",
       "ep": 2,
       "part": 1,
       "vid": "xrBaV77ZWsw",
@@ -1762,7 +1762,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US036",
-      "p": "40",
+      "p": "08",
       "ep": 2,
       "part": 1,
       "vid": "xrBaV77ZWsw",
@@ -1787,7 +1787,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US037",
-      "p": "32",
+      "p": "22",
       "ep": 2,
       "part": 2,
       "vid": "S_XMc_YeVD0",
@@ -1822,7 +1822,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US038",
-      "p": "35",
+      "p": "29",
       "ep": 2,
       "part": 2,
       "vid": "S_XMc_YeVD0",
@@ -1847,7 +1847,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US039",
-      "p": "10",
+      "p": "19",
       "ep": 2,
       "part": 2,
       "vid": "S_XMc_YeVD0",
@@ -1887,7 +1887,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US040",
-      "p": "28",
+      "p": "39",
       "ep": 2,
       "part": 2,
       "vid": "S_XMc_YeVD0",
@@ -1912,7 +1912,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US041",
-      "p": "38",
+      "p": "10",
       "ep": 2,
       "part": 2,
       "vid": "S_XMc_YeVD0",
@@ -1947,7 +1947,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US042",
-      "p": "26",
+      "p": "14",
       "ep": 2,
       "part": 2,
       "vid": "S_XMc_YeVD0",
@@ -1982,7 +1982,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US043",
-      "p": "39",
+      "p": "28",
       "ep": 2,
       "part": 2,
       "vid": "S_XMc_YeVD0",
@@ -2017,7 +2017,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US044",
-      "p": "33",
+      "p": "31",
       "ep": 2,
       "part": 4,
       "vid": "MqlKnTNonTI",
@@ -2057,7 +2057,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US045",
-      "p": "32",
+      "p": "22",
       "ep": 2,
       "part": 4,
       "vid": "MqlKnTNonTI",
@@ -2087,7 +2087,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US046",
-      "p": "18",
+      "p": "37",
       "ep": 2,
       "part": 4,
       "vid": "MqlKnTNonTI",
@@ -2122,7 +2122,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US047",
-      "p": "15",
+      "p": "33",
       "ep": 3,
       "part": 1,
       "vid": "XDl2Ml6r_Q4",
@@ -2157,7 +2157,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US048",
-      "p": "34",
+      "p": "15",
       "ep": 3,
       "part": 1,
       "vid": "XDl2Ml6r_Q4",
@@ -2187,7 +2187,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US049",
-      "p": "21",
+      "p": "16",
       "ep": 3,
       "part": 1,
       "vid": "XDl2Ml6r_Q4",
@@ -2227,7 +2227,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US050",
-      "p": "29",
+      "p": "05",
       "ep": 3,
       "part": 3,
       "vid": "ayNNkrn8pAg",
@@ -2267,7 +2267,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US051",
-      "p": "17",
+      "p": "27",
       "ep": 3,
       "part": 3,
       "vid": "ayNNkrn8pAg",
@@ -2307,7 +2307,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US052",
-      "p": "23",
+      "p": "18",
       "ep": 3,
       "part": 3,
       "vid": "ayNNkrn8pAg",
@@ -2342,7 +2342,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US053",
-      "p": "02",
+      "p": "12",
       "ep": 3,
       "part": 4,
       "vid": "aaPcPedeHCc",
@@ -2372,7 +2372,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US054",
-      "p": "39",
+      "p": "28",
       "ep": 3,
       "part": 4,
       "vid": "aaPcPedeHCc",
@@ -2402,7 +2402,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US055",
-      "p": "25",
+      "p": "17",
       "ep": 3,
       "part": 4,
       "vid": "aaPcPedeHCc",
@@ -2437,7 +2437,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US056",
-      "p": "09",
+      "p": "01",
       "ep": 3,
       "part": 4,
       "vid": "aaPcPedeHCc",
@@ -2477,7 +2477,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US057",
-      "p": "29",
+      "p": "05",
       "ep": 3,
       "part": 4,
       "vid": "aaPcPedeHCc",
@@ -2512,7 +2512,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US058",
-      "p": "01",
+      "p": "07",
       "ep": 4,
       "part": 2,
       "vid": "2KA2mu3JOLc",
@@ -2552,7 +2552,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US059",
-      "p": "22",
+      "p": "32",
       "ep": 4,
       "part": 2,
       "vid": "2KA2mu3JOLc",
@@ -2592,7 +2592,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US060",
-      "p": "07",
+      "p": "02",
       "ep": 4,
       "part": 2,
       "vid": "2KA2mu3JOLc",
@@ -2622,7 +2622,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US061",
-      "p": "11",
+      "p": "03",
       "ep": 4,
       "part": 2,
       "vid": "2KA2mu3JOLc",
@@ -2642,7 +2642,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US062",
-      "p": "21",
+      "p": "16",
       "ep": 4,
       "part": 2,
       "vid": "2KA2mu3JOLc",
@@ -2672,7 +2672,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US063",
-      "p": "37",
+      "p": "11",
       "ep": 4,
       "part": 2,
       "vid": "2KA2mu3JOLc",
@@ -2702,7 +2702,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US064",
-      "p": "19",
+      "p": "09",
       "ep": 4,
       "part": 2,
       "vid": "2KA2mu3JOLc",
@@ -2742,7 +2742,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US065",
-      "p": "27",
+      "p": "21",
       "ep": 4,
       "part": 2,
       "vid": "2KA2mu3JOLc",
@@ -2777,7 +2777,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US066",
-      "p": "16",
+      "p": "38",
       "ep": 4,
       "part": 2,
       "vid": "2KA2mu3JOLc",
@@ -2797,7 +2797,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US067",
-      "p": "14",
+      "p": "23",
       "ep": 4,
       "part": 3,
       "vid": "PyYB63PO4SE",
@@ -2827,7 +2827,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US068",
-      "p": "14",
+      "p": "23",
       "ep": 4,
       "part": 3,
       "vid": "PyYB63PO4SE",
@@ -2867,7 +2867,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US069",
-      "p": "37",
+      "p": "11",
       "ep": 4,
       "part": 3,
       "vid": "PyYB63PO4SE",
@@ -2897,7 +2897,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US070",
-      "p": "24",
+      "p": "04",
       "ep": 4,
       "part": 3,
       "vid": "PyYB63PO4SE",
@@ -2932,7 +2932,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US071",
-      "p": "17",
+      "p": "27",
       "ep": 4,
       "part": 3,
       "vid": "PyYB63PO4SE",
@@ -2972,7 +2972,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US072",
-      "p": "40",
+      "p": "08",
       "ep": 4,
       "part": 3,
       "vid": "PyYB63PO4SE",
@@ -3007,7 +3007,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US073",
-      "p": "31",
+      "p": "40",
       "ep": 4,
       "part": 3,
       "vid": "PyYB63PO4SE",
@@ -3047,7 +3047,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US074",
-      "p": "04",
+      "p": "13",
       "ep": 4,
       "part": 4,
       "vid": "RVim2aZ3pPY",
@@ -3087,7 +3087,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US075",
-      "p": "10",
+      "p": "19",
       "ep": 4,
       "part": 4,
       "vid": "RVim2aZ3pPY",
@@ -3117,7 +3117,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US076",
-      "p": "05",
+      "p": "36",
       "ep": 4,
       "part": 4,
       "vid": "RVim2aZ3pPY",
@@ -3157,7 +3157,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US077",
-      "p": "08",
+      "p": "24",
       "ep": 5,
       "part": 2,
       "vid": "mub8zcJgDic",
@@ -3197,7 +3197,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US078",
-      "p": "12",
+      "p": "34",
       "ep": 5,
       "part": 2,
       "vid": "mub8zcJgDic",
@@ -3217,7 +3217,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US079",
-      "p": "38",
+      "p": "10",
       "ep": 5,
       "part": 2,
       "vid": "mub8zcJgDic",
@@ -3252,7 +3252,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US080",
-      "p": "21",
+      "p": "16",
       "ep": 5,
       "part": 2,
       "vid": "mub8zcJgDic",
@@ -3292,7 +3292,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US081",
-      "p": "16",
+      "p": "38",
       "ep": 5,
       "part": 2,
       "vid": "mub8zcJgDic",
@@ -3322,7 +3322,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US082",
-      "p": "35",
+      "p": "29",
       "ep": 5,
       "part": 2,
       "vid": "mub8zcJgDic",
@@ -3342,7 +3342,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US083",
-      "p": "37",
+      "p": "11",
       "ep": 5,
       "part": 3,
       "vid": "ykXhy64YKpM",
@@ -3372,7 +3372,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US084",
-      "p": "37",
+      "p": "11",
       "ep": 5,
       "part": 3,
       "vid": "ykXhy64YKpM",
@@ -3412,7 +3412,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US085",
-      "p": "21",
+      "p": "16",
       "ep": 5,
       "part": 3,
       "vid": "ykXhy64YKpM",
@@ -3452,7 +3452,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US086",
-      "p": "07",
+      "p": "02",
       "ep": 5,
       "part": 3,
       "vid": "ykXhy64YKpM",
@@ -3482,7 +3482,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US087",
-      "p": "24",
+      "p": "04",
       "ep": 5,
       "part": 3,
       "vid": "ykXhy64YKpM",
@@ -3507,7 +3507,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US088",
-      "p": "39",
+      "p": "28",
       "ep": 5,
       "part": 3,
       "vid": "ykXhy64YKpM",
@@ -3537,7 +3537,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US089",
-      "p": "03",
+      "p": "26",
       "ep": 5,
       "part": 3,
       "vid": "ykXhy64YKpM",
@@ -3612,7 +3612,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US091",
-      "p": "35",
+      "p": "29",
       "ep": 5,
       "part": 4,
       "vid": "hJMA6fYKbfg",
@@ -3642,7 +3642,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US092",
-      "p": "32",
+      "p": "22",
       "ep": 5,
       "part": 4,
       "vid": "hJMA6fYKbfg",
@@ -3682,7 +3682,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US093",
-      "p": "30",
+      "p": "06",
       "ep": 5,
       "part": 4,
       "vid": "hJMA6fYKbfg",
@@ -3717,7 +3717,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US094",
-      "p": "37",
+      "p": "11",
       "ep": 5,
       "part": 4,
       "vid": "hJMA6fYKbfg",
@@ -3747,7 +3747,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US095",
-      "p": "17",
+      "p": "27",
       "ep": 5,
       "part": 4,
       "vid": "hJMA6fYKbfg",
@@ -3782,7 +3782,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US096",
-      "p": "32",
+      "p": "22",
       "ep": 5,
       "part": 4,
       "vid": "hJMA6fYKbfg",
@@ -3807,7 +3807,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US097",
-      "p": "06",
+      "p": "35",
       "ep": 6,
       "part": 1,
       "vid": "k46GZ_ozD2A",
@@ -3837,7 +3837,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US098",
-      "p": "29",
+      "p": "05",
       "ep": 6,
       "part": 1,
       "vid": "k46GZ_ozD2A",
@@ -3862,7 +3862,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US099",
-      "p": "19",
+      "p": "09",
       "ep": 6,
       "part": 2,
       "vid": "h7OXQFII85o",
@@ -3887,7 +3887,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US100",
-      "p": "21",
+      "p": "16",
       "ep": 6,
       "part": 2,
       "vid": "h7OXQFII85o",
@@ -3917,7 +3917,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US101",
-      "p": "23",
+      "p": "18",
       "ep": 6,
       "part": 2,
       "vid": "h7OXQFII85o",
@@ -3957,7 +3957,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US102",
-      "p": "37",
+      "p": "11",
       "ep": 6,
       "part": 2,
       "vid": "h7OXQFII85o",
@@ -4037,7 +4037,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US104",
-      "p": "06",
+      "p": "35",
       "ep": 6,
       "part": 3,
       "vid": "WwGkJKNieBw",
@@ -4057,7 +4057,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US105",
-      "p": "03",
+      "p": "26",
       "ep": 6,
       "part": 3,
       "vid": "WwGkJKNieBw",
@@ -4077,7 +4077,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US106",
-      "p": "01",
+      "p": "07",
       "ep": 6,
       "part": 3,
       "vid": "WwGkJKNieBw",
@@ -4102,7 +4102,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US107",
-      "p": "02",
+      "p": "12",
       "ep": 6,
       "part": 4,
       "vid": "P2m43eausn8",
@@ -4142,7 +4142,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US108",
-      "p": "04",
+      "p": "13",
       "ep": 6,
       "part": 4,
       "vid": "P2m43eausn8",
@@ -4167,7 +4167,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US109",
-      "p": "31",
+      "p": "40",
       "ep": 6,
       "part": 4,
       "vid": "P2m43eausn8",
@@ -4197,7 +4197,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US110",
-      "p": "28",
+      "p": "39",
       "ep": 6,
       "part": 4,
       "vid": "P2m43eausn8",
@@ -4232,7 +4232,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US111",
-      "p": "03",
+      "p": "26",
       "ep": 6,
       "part": 4,
       "vid": "P2m43eausn8",
@@ -4257,7 +4257,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US112",
-      "p": "12",
+      "p": "34",
       "ep": 7,
       "part": 1,
       "vid": "xOJRBeVnQno",
@@ -4282,7 +4282,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US113",
-      "p": "34",
+      "p": "15",
       "ep": 7,
       "part": 1,
       "vid": "xOJRBeVnQno",
@@ -4307,7 +4307,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US114",
-      "p": "03",
+      "p": "26",
       "ep": 7,
       "part": 1,
       "vid": "xOJRBeVnQno",
@@ -4332,7 +4332,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US115",
-      "p": "10",
+      "p": "19",
       "ep": 7,
       "part": 1,
       "vid": "xOJRBeVnQno",
@@ -4362,7 +4362,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US116",
-      "p": "21",
+      "p": "16",
       "ep": 7,
       "part": 1,
       "vid": "xOJRBeVnQno",
@@ -4397,7 +4397,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US117",
-      "p": "15",
+      "p": "33",
       "ep": 7,
       "part": 1,
       "vid": "xOJRBeVnQno",
@@ -4427,7 +4427,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US118",
-      "p": "08",
+      "p": "24",
       "ep": 7,
       "part": 1,
       "vid": "xOJRBeVnQno",
@@ -4452,7 +4452,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US119",
-      "p": "31",
+      "p": "40",
       "ep": 7,
       "part": 1,
       "vid": "xOJRBeVnQno",
@@ -4482,7 +4482,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US120",
-      "p": "26",
+      "p": "14",
       "ep": 7,
       "part": 1,
       "vid": "xOJRBeVnQno",
@@ -4522,7 +4522,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US121",
-      "p": "39",
+      "p": "28",
       "ep": 7,
       "part": 1,
       "vid": "xOJRBeVnQno",
@@ -4552,7 +4552,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US122",
-      "p": "02",
+      "p": "12",
       "ep": 7,
       "part": 1,
       "vid": "xOJRBeVnQno",
@@ -4592,7 +4592,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US123",
-      "p": "21",
+      "p": "16",
       "ep": 7,
       "part": 1,
       "vid": "xOJRBeVnQno",
@@ -4622,7 +4622,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US124",
-      "p": "09",
+      "p": "01",
       "ep": 7,
       "part": 2,
       "vid": "E3SdeqS2Gzo",
@@ -4647,7 +4647,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US125",
-      "p": "03",
+      "p": "26",
       "ep": 7,
       "part": 2,
       "vid": "E3SdeqS2Gzo",
@@ -4682,7 +4682,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US126",
-      "p": "28",
+      "p": "39",
       "ep": 7,
       "part": 2,
       "vid": "E3SdeqS2Gzo",
@@ -4722,7 +4722,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US127",
-      "p": "10",
+      "p": "19",
       "ep": 7,
       "part": 2,
       "vid": "E3SdeqS2Gzo",
@@ -4742,7 +4742,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US128",
-      "p": "16",
+      "p": "38",
       "ep": 7,
       "part": 3,
       "vid": "BQsGqA6-EMc",
@@ -4767,7 +4767,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US129",
-      "p": "39",
+      "p": "28",
       "ep": 7,
       "part": 3,
       "vid": "BQsGqA6-EMc",
@@ -4797,7 +4797,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US130",
-      "p": "28",
+      "p": "39",
       "ep": 7,
       "part": 3,
       "vid": "BQsGqA6-EMc",
@@ -4832,7 +4832,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US131",
-      "p": "30",
+      "p": "06",
       "ep": 7,
       "part": 3,
       "vid": "BQsGqA6-EMc",
@@ -4857,7 +4857,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US132",
-      "p": "03",
+      "p": "26",
       "ep": 7,
       "part": 3,
       "vid": "BQsGqA6-EMc",
@@ -4897,7 +4897,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US133",
-      "p": "31",
+      "p": "40",
       "ep": 7,
       "part": 3,
       "vid": "BQsGqA6-EMc",
@@ -4937,7 +4937,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US134",
-      "p": "26",
+      "p": "14",
       "ep": 7,
       "part": 3,
       "vid": "BQsGqA6-EMc",
@@ -4967,7 +4967,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US135",
-      "p": "07",
+      "p": "02",
       "ep": 8,
       "part": 1,
       "vid": "Fu8ZNX0_KYA",
@@ -5002,7 +5002,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US136",
-      "p": "29",
+      "p": "05",
       "ep": 8,
       "part": 1,
       "vid": "Fu8ZNX0_KYA",
@@ -5027,7 +5027,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US137",
-      "p": "30",
+      "p": "06",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5067,7 +5067,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US138",
-      "p": "31",
+      "p": "40",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5092,7 +5092,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US139",
-      "p": "17",
+      "p": "27",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5112,7 +5112,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US140",
-      "p": "01",
+      "p": "07",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5142,7 +5142,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US141",
-      "p": "09",
+      "p": "01",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5177,7 +5177,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US142",
-      "p": "34",
+      "p": "15",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5197,7 +5197,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US143",
-      "p": "12",
+      "p": "34",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5222,7 +5222,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US144",
-      "p": "01",
+      "p": "07",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5247,7 +5247,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US145",
-      "p": "05",
+      "p": "36",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5277,7 +5277,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US146",
-      "p": "17",
+      "p": "27",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5302,7 +5302,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US147",
-      "p": "39",
+      "p": "28",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5337,7 +5337,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US148",
-      "p": "37",
+      "p": "11",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5367,7 +5367,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US149",
-      "p": "36",
+      "p": "25",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5407,7 +5407,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US150",
-      "p": "14",
+      "p": "23",
       "ep": 8,
       "part": 2,
       "vid": "3lZ4yIXa-fU",
@@ -5432,7 +5432,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US151",
-      "p": "11",
+      "p": "03",
       "ep": 9,
       "part": 1,
       "vid": "z8e6PplD_9o",
@@ -5472,7 +5472,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US152",
-      "p": "08",
+      "p": "24",
       "ep": 9,
       "part": 2,
       "vid": "eIQt2Xqd_4c",
@@ -5507,7 +5507,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US153",
-      "p": "14",
+      "p": "23",
       "ep": 9,
       "part": 2,
       "vid": "eIQt2Xqd_4c",
@@ -5542,7 +5542,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US154",
-      "p": "10",
+      "p": "19",
       "ep": 9,
       "part": 2,
       "vid": "eIQt2Xqd_4c",
@@ -5562,7 +5562,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US155",
-      "p": "40",
+      "p": "08",
       "ep": 9,
       "part": 2,
       "vid": "eIQt2Xqd_4c",
@@ -5587,7 +5587,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US156",
-      "p": "17",
+      "p": "27",
       "ep": 9,
       "part": 2,
       "vid": "eIQt2Xqd_4c",
@@ -5627,7 +5627,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US157",
-      "p": "16",
+      "p": "38",
       "ep": 9,
       "part": 3,
       "vid": "4ECNTG2Johw",
@@ -5667,7 +5667,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US158",
-      "p": "19",
+      "p": "09",
       "ep": 9,
       "part": 4,
       "vid": "Myr6-kGpuqE",
@@ -5737,7 +5737,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US160",
-      "p": "37",
+      "p": "11",
       "ep": 9,
       "part": 4,
       "vid": "Myr6-kGpuqE",
@@ -5757,7 +5757,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US161",
-      "p": "32",
+      "p": "22",
       "ep": 9,
       "part": 4,
       "vid": "Myr6-kGpuqE",
@@ -5792,7 +5792,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US162",
-      "p": "40",
+      "p": "08",
       "ep": 9,
       "part": 4,
       "vid": "Myr6-kGpuqE",
@@ -5812,7 +5812,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US163",
-      "p": "31",
+      "p": "40",
       "ep": 9,
       "part": 4,
       "vid": "Myr6-kGpuqE",
@@ -5842,7 +5842,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US164",
-      "p": "31",
+      "p": "40",
       "ep": 9,
       "part": 4,
       "vid": "Myr6-kGpuqE",
@@ -5872,7 +5872,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US165",
-      "p": "24",
+      "p": "04",
       "ep": 9,
       "part": 4,
       "vid": "Myr6-kGpuqE",
@@ -5907,7 +5907,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US166",
-      "p": "34",
+      "p": "15",
       "ep": 9,
       "part": 4,
       "vid": "Myr6-kGpuqE",
@@ -5927,7 +5927,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US167",
-      "p": "21",
+      "p": "16",
       "ep": 9,
       "part": 4,
       "vid": "Myr6-kGpuqE",
@@ -5967,7 +5967,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US168",
-      "p": "08",
+      "p": "24",
       "ep": 10,
       "part": 1,
       "vid": "pVIkRLNS39w",
@@ -6002,7 +6002,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US169",
-      "p": "03",
+      "p": "26",
       "ep": 10,
       "part": 1,
       "vid": "pVIkRLNS39w",
@@ -6037,7 +6037,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US170",
-      "p": "29",
+      "p": "05",
       "ep": 10,
       "part": 1,
       "vid": "pVIkRLNS39w",
@@ -6057,7 +6057,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US171",
-      "p": "37",
+      "p": "11",
       "ep": 10,
       "part": 1,
       "vid": "pVIkRLNS39w",
@@ -6097,7 +6097,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US172",
-      "p": "22",
+      "p": "32",
       "ep": 10,
       "part": 1,
       "vid": "pVIkRLNS39w",
@@ -6122,7 +6122,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US173",
-      "p": "28",
+      "p": "39",
       "ep": 10,
       "part": 1,
       "vid": "pVIkRLNS39w",
@@ -6162,7 +6162,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US174",
-      "p": "36",
+      "p": "25",
       "ep": 10,
       "part": 2,
       "vid": "V2cVjsbmx64",
@@ -6197,7 +6197,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US175",
-      "p": "31",
+      "p": "40",
       "ep": 10,
       "part": 2,
       "vid": "V2cVjsbmx64",
@@ -6222,7 +6222,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US176",
-      "p": "29",
+      "p": "05",
       "ep": 10,
       "part": 2,
       "vid": "V2cVjsbmx64",
@@ -6252,7 +6252,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US177",
-      "p": "19",
+      "p": "09",
       "ep": 10,
       "part": 2,
       "vid": "V2cVjsbmx64",
@@ -6287,7 +6287,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US178",
-      "p": "16",
+      "p": "38",
       "ep": 10,
       "part": 2,
       "vid": "V2cVjsbmx64",
@@ -6322,7 +6322,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US179",
-      "p": "28",
+      "p": "39",
       "ep": 10,
       "part": 2,
       "vid": "V2cVjsbmx64",
@@ -6352,7 +6352,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US180",
-      "p": "19",
+      "p": "09",
       "ep": 10,
       "part": 4,
       "vid": "ZZmPa7BvcZA",
@@ -6392,7 +6392,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US181",
-      "p": "11",
+      "p": "03",
       "ep": 10,
       "part": 4,
       "vid": "ZZmPa7BvcZA",
@@ -6427,7 +6427,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US182",
-      "p": "25",
+      "p": "17",
       "ep": 10,
       "part": 4,
       "vid": "ZZmPa7BvcZA",
@@ -6462,7 +6462,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US183",
-      "p": "14",
+      "p": "23",
       "ep": 10,
       "part": 4,
       "vid": "ZZmPa7BvcZA",
@@ -6487,7 +6487,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US184",
-      "p": "06",
+      "p": "35",
       "ep": 10,
       "part": 4,
       "vid": "ZZmPa7BvcZA",
@@ -6522,7 +6522,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US185",
-      "p": "32",
+      "p": "22",
       "ep": 10,
       "part": 4,
       "vid": "ZZmPa7BvcZA",
@@ -6552,7 +6552,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US186",
-      "p": "37",
+      "p": "11",
       "ep": 10,
       "part": 4,
       "vid": "ZZmPa7BvcZA",
@@ -6582,7 +6582,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US187",
-      "p": "37",
+      "p": "11",
       "ep": 11,
       "part": 1,
       "vid": "cB5rqy-0HDs",
@@ -6617,7 +6617,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US188",
-      "p": "02",
+      "p": "12",
       "ep": 11,
       "part": 1,
       "vid": "cB5rqy-0HDs",
@@ -6657,7 +6657,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US189",
-      "p": "04",
+      "p": "13",
       "ep": 11,
       "part": 1,
       "vid": "cB5rqy-0HDs",
@@ -6687,7 +6687,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US190",
-      "p": "08",
+      "p": "24",
       "ep": 11,
       "part": 2,
       "vid": "OMd-4racOSk",
@@ -6722,7 +6722,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US191",
-      "p": "19",
+      "p": "09",
       "ep": 11,
       "part": 2,
       "vid": "OMd-4racOSk",
@@ -6752,7 +6752,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US192",
-      "p": "07",
+      "p": "02",
       "ep": 11,
       "part": 2,
       "vid": "OMd-4racOSk",
@@ -6787,7 +6787,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US193",
-      "p": "21",
+      "p": "16",
       "ep": 11,
       "part": 2,
       "vid": "OMd-4racOSk",
@@ -6827,7 +6827,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US194",
-      "p": "10",
+      "p": "19",
       "ep": 11,
       "part": 2,
       "vid": "OMd-4racOSk",
@@ -6857,7 +6857,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US195",
-      "p": "25",
+      "p": "17",
       "ep": 11,
       "part": 2,
       "vid": "OMd-4racOSk",
@@ -6897,7 +6897,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US196",
-      "p": "07",
+      "p": "02",
       "ep": 11,
       "part": 2,
       "vid": "OMd-4racOSk",
@@ -6937,7 +6937,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US197",
-      "p": "13",
+      "p": "30",
       "ep": 11,
       "part": 3,
       "vid": "fzDFMB2BQDg",
@@ -6967,7 +6967,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US198",
-      "p": "22",
+      "p": "32",
       "ep": 11,
       "part": 3,
       "vid": "fzDFMB2BQDg",
@@ -7007,7 +7007,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US199",
-      "p": "22",
+      "p": "32",
       "ep": 11,
       "part": 3,
       "vid": "fzDFMB2BQDg",
@@ -7037,7 +7037,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US200",
-      "p": "05",
+      "p": "36",
       "ep": 11,
       "part": 4,
       "vid": "3JJzwoy4JNk",
@@ -7077,7 +7077,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US201",
-      "p": "19",
+      "p": "09",
       "ep": 11,
       "part": 4,
       "vid": "3JJzwoy4JNk",
@@ -7107,7 +7107,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US202",
-      "p": "05",
+      "p": "36",
       "ep": 11,
       "part": 4,
       "vid": "3JJzwoy4JNk",
@@ -7137,7 +7137,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US203",
-      "p": "16",
+      "p": "38",
       "ep": 11,
       "part": 4,
       "vid": "3JJzwoy4JNk",
@@ -7162,7 +7162,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US204",
-      "p": "37",
+      "p": "11",
       "ep": 11,
       "part": 4,
       "vid": "3JJzwoy4JNk",
@@ -7187,7 +7187,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US205",
-      "p": "28",
+      "p": "39",
       "ep": 11,
       "part": 4,
       "vid": "3JJzwoy4JNk",
@@ -7212,7 +7212,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US206",
-      "p": "39",
+      "p": "28",
       "ep": 11,
       "part": 4,
       "vid": "3JJzwoy4JNk",
@@ -7237,7 +7237,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US207",
-      "p": "21",
+      "p": "16",
       "ep": 12,
       "part": 1,
       "vid": "FBxPTmJQMu4",
@@ -7277,7 +7277,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US208",
-      "p": "36",
+      "p": "25",
       "ep": 12,
       "part": 1,
       "vid": "FBxPTmJQMu4",
@@ -7317,7 +7317,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US209",
-      "p": "22",
+      "p": "32",
       "ep": 12,
       "part": 1,
       "vid": "FBxPTmJQMu4",
@@ -7342,7 +7342,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US210",
-      "p": "12",
+      "p": "34",
       "ep": 12,
       "part": 3,
       "vid": "Kvy3VWDvx1k",
@@ -7367,7 +7367,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US211",
-      "p": "12",
+      "p": "34",
       "ep": 12,
       "part": 3,
       "vid": "Kvy3VWDvx1k",
@@ -7392,7 +7392,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US212",
-      "p": "12",
+      "p": "34",
       "ep": 12,
       "part": 4,
       "vid": "8ciqs3axgvA",
@@ -7417,7 +7417,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US213",
-      "p": "37",
+      "p": "11",
       "ep": 12,
       "part": 4,
       "vid": "8ciqs3axgvA",
@@ -7442,7 +7442,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US214",
-      "p": "04",
+      "p": "13",
       "ep": 12,
       "part": 4,
       "vid": "8ciqs3axgvA",
@@ -7477,7 +7477,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US215",
-      "p": "34",
+      "p": "15",
       "ep": 12,
       "part": 4,
       "vid": "8ciqs3axgvA",
@@ -7507,7 +7507,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US216",
-      "p": "04",
+      "p": "13",
       "ep": 12,
       "part": 4,
       "vid": "8ciqs3axgvA",
@@ -7547,7 +7547,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US217",
-      "p": "01",
+      "p": "07",
       "ep": 12,
       "part": 4,
       "vid": "8ciqs3axgvA",
@@ -7572,7 +7572,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US218",
-      "p": "04",
+      "p": "13",
       "ep": 12,
       "part": 4,
       "vid": "8ciqs3axgvA",
@@ -7607,7 +7607,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US219",
-      "p": "07",
+      "p": "02",
       "ep": 12,
       "part": 4,
       "vid": "8ciqs3axgvA",
@@ -7642,7 +7642,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US220",
-      "p": "26",
+      "p": "14",
       "ep": 12,
       "part": 4,
       "vid": "8ciqs3axgvA",
@@ -7677,7 +7677,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US221",
-      "p": "37",
+      "p": "11",
       "ep": 12,
       "part": 4,
       "vid": "8ciqs3axgvA",

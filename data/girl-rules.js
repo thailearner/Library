@@ -402,42 +402,42 @@ window.DRAMA_DATA["girl-rules"] = {
   "patterns": [
     {
       "id": "01",
-      "th": "ห้าม + 동사",
-      "roman": "hâam + V",
-      "ko": "~금지 / 절대 ~하지 마",
-      "formula": "ห้าม (hâam) + 동사",
+      "th": "กลับมา + 동사",
+      "roman": "klàp maa + V",
+      "ko": "돌아와서 ~하다",
+      "formula": "กลับมา (glàp maa) + 동사",
       "nuance": ""
     },
     {
       "id": "02",
-      "th": "อย่า + 동사 (+ เลย/นะ/สิ)",
-      "roman": "yàa + V (+ loei/ná/sì)",
-      "ko": "~하지 마",
-      "formula": "อย่า (yàa) + 동사 + (เลย/นะ/สิ)",
+      "th": "~กว่า / ~มากกว่า",
+      "roman": "~ kwàa / mâak kwàa",
+      "ko": "~보다 더 ~하다",
+      "formula": "형용사/동사 + กว่า (gwàa) + 비교대상",
       "nuance": ""
     },
     {
       "id": "03",
-      "th": "อย่าเพิ่ง + 동사",
-      "roman": "yàa-phôeng + V",
-      "ko": "아직 ~하지 마",
-      "formula": "อย่าเพิ่ง (yàa-phə̂ng) + 동사",
+      "th": "กำลัง + 동사 (+ อยู่)",
+      "roman": "kam-lang + V (+ yùu)",
+      "ko": "지금 ~하는 중이야",
+      "formula": "กำลัง (gam-lang) + 동사 + (อยู่)",
       "nuance": ""
     },
     {
       "id": "04",
-      "th": "ไม่ต้อง + 동사 (+ หรอก/ก็ได้)",
-      "roman": "mâi tông + V",
-      "ko": "~할 필요 없어",
-      "formula": "ไม่ต้อง (mâi dtɔ̂ɔng) + 동사 + (หรอก/ก็ได้)",
+      "th": "~ก็เลย~",
+      "roman": "~ kô-loei ~",
+      "ko": "그래서 ~했어",
+      "formula": "원인 + ก็เลย (gɔ̂ɔ-ləəi) + 결과",
       "nuance": ""
     },
     {
       "id": "05",
-      "th": "ไม่เป็นไร (+ หรอก/นะ)",
-      "roman": "mâi pen rai",
-      "ko": "괜찮아 / 신경 쓰지 마",
-      "formula": "ไม่เป็นไร (mâi bpen rai) + (หรอก/นะ)",
+      "th": "~ก็ได้",
+      "roman": "~ kô-dâi",
+      "ko": "~해도 돼 / ~라도 괜찮아",
+      "formula": "동사/명사 + ก็ได้ (gɔ̂ɔ-dâi)",
       "nuance": ""
     },
     {
@@ -450,18 +450,18 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "id": "07",
-      "th": "อยาก + 동사 / อยากให้...",
-      "roman": "yàak + V / yàak hâi...",
-      "ko": "~하고 싶어 / ~해 주길 바라",
-      "formula": "อยาก (yàak) + 동사 / อยากให้ + 주어 + 동사",
+      "th": "~จะได้~",
+      "roman": "~ jà-dâi ~",
+      "ko": "~할 수 있도록 / 그래야 ~하지",
+      "formula": "동사 A + จะได้ (jà-dâi) + 동사 B",
       "nuance": ""
     },
     {
       "id": "08",
-      "th": "ไม่อยาก + 동사",
-      "roman": "mâi yàak + V",
-      "ko": "~하고 싶지 않아",
-      "formula": "ไม่อยาก (mâi yàak) + 동사",
+      "th": "~ดีกว่า",
+      "roman": "~ dii kwàa",
+      "ko": "~하는 게 낫겠어",
+      "formula": "동사구 + ดีกว่า (dii gwàa)",
       "nuance": ""
     },
     {
@@ -474,14 +474,6 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "id": "10",
-      "th": "ถ้า...ก็...",
-      "roman": "thâa...kô...",
-      "ko": "만약 ~하면 ~하다",
-      "formula": "ถ้า (thâa) + 조건절 + ก็ (gɔ̂ɔ) + 결과절",
-      "nuance": ""
-    },
-    {
-      "id": "11",
       "th": "ถึง...แต่... / ต่อให้...ก็...",
       "roman": "thǔeng...tàe... / tòo hâi...kô...",
       "ko": "비록 ~하지만 / 설령 ~하더라도",
@@ -489,135 +481,15 @@ window.DRAMA_DATA["girl-rules"] = {
       "nuance": ""
     },
     {
+      "id": "11",
+      "th": "ถ้า...ก็...",
+      "roman": "thâa...kô...",
+      "ko": "만약 ~하면 ~하다",
+      "formula": "ถ้า (thâa) + 조건절 + ก็ (gɔ̂ɔ) + 결과절",
+      "nuance": ""
+    },
+    {
       "id": "12",
-      "th": "ไม่ว่า...ก็...",
-      "roman": "mâi wâa...kô...",
-      "ko": "~이든 상관없이 ~하다",
-      "formula": "ไม่ว่า (mâi wâa) + 절 + ก็ (gɔ̂ɔ) + 주절",
-      "nuance": ""
-    },
-    {
-      "id": "13",
-      "th": "กลับมา + 동사",
-      "roman": "klàp maa + V",
-      "ko": "돌아와서 ~하다",
-      "formula": "กลับมา (glàp maa) + 동사",
-      "nuance": ""
-    },
-    {
-      "id": "14",
-      "th": "ไม่ได้ + 동사 (+ หรอก)",
-      "roman": "mâi dâi + V",
-      "ko": "~한 게 아니야 / 못 ~하다",
-      "formula": "ไม่ได้ (mâi dâi) + 동사 + (หรอก)",
-      "nuance": ""
-    },
-    {
-      "id": "15",
-      "th": "~ได้มั้ย / ~ได้ป่ะ",
-      "roman": "~ dâi mǎi / dâi pà",
-      "ko": "~해도 될까? / ~할 수 있어?",
-      "formula": "동사구 + ได้มั้ย (dâi mǎi) / ได้ป่ะ (dâi bpà)",
-      "nuance": ""
-    },
-    {
-      "id": "16",
-      "th": "~หรือเปล่า",
-      "roman": "~ rǔe-plào",
-      "ko": "~인지 아닌지 / ~야?",
-      "formula": "문장 + หรือเปล่า (rʉ̌ʉ-bplào)",
-      "nuance": ""
-    },
-    {
-      "id": "17",
-      "th": "~ใช่มั้ย / ~ใช่ป่ะ",
-      "roman": "~ châi mǎi / châi pà",
-      "ko": "~맞지? / ~그렇지?",
-      "formula": "문장 + ใช่มั้ย (châi mǎi) / ใช่ป่ะ (châi bpà)",
-      "nuance": ""
-    },
-    {
-      "id": "18",
-      "th": "~หรือยัง / ~ยัง",
-      "roman": "~ rǔe-yang / yang",
-      "ko": "벌써 ~했어?",
-      "formula": "동사구 + หรือยัง (rʉ̌ʉ-yang) / ยัง",
-      "nuance": ""
-    },
-    {
-      "id": "19",
-      "th": "เดี๋ยว + 주어 + 동사 (+ ให้)",
-      "roman": "dǐao + S + V (+ hâi)",
-      "ko": "곧 / 내가 ~해 줄게",
-      "formula": "เดี๋ยว (dǐao) + 주어 + 동사 + (ให้)",
-      "nuance": ""
-    },
-    {
-      "id": "20",
-      "th": "แค่ + 구 (+ ก็พอ/ก็...)",
-      "roman": "khâe + ... (+ kô phoo)",
-      "ko": "그저 ~뿐 / ~하기만 해도",
-      "formula": "แค่ (khɛ̂ɛ) + 구 + (ก็พอ)",
-      "nuance": ""
-    },
-    {
-      "id": "21",
-      "th": "น่าจะ + 동사/형용사",
-      "roman": "nâa-jà + V/Adj",
-      "ko": "~일 것 같아",
-      "formula": "น่าจะ (nâa-jà) + 동사/형용사",
-      "nuance": ""
-    },
-    {
-      "id": "22",
-      "th": "อาจจะ + 동사/형용사",
-      "roman": "àat-jà + V/Adj",
-      "ko": "~일지도 몰라",
-      "formula": "อาจจะ (àat-jà) + 동사/형용사",
-      "nuance": ""
-    },
-    {
-      "id": "23",
-      "th": "ไม่น่า + 동사 (+ เลย)",
-      "roman": "mâi nâa + V (+ loei)",
-      "ko": "~하지 말았어야 했는데 / ~할 리 없어",
-      "formula": "ไม่น่า (mâi nâa) + 동사 + (เลย)",
-      "nuance": ""
-    },
-    {
-      "id": "24",
-      "th": "ทำไม (ต้อง/ถึง) + 동사",
-      "roman": "tham-mai (tông/thǔeng) + V",
-      "ko": "왜 (꼭) ~해?",
-      "formula": "ทำไม (tham-mai) + (ต้อง/ถึง) + 동사",
-      "nuance": ""
-    },
-    {
-      "id": "25",
-      "th": "~ยังไง / ~ได้ยังไง",
-      "roman": "~ yang-ngai / dâi yang-ngai",
-      "ko": "어떻게 ~해? / 어떻게 ~할 수 있어?",
-      "formula": "동사 + ยังไง (yang-ngai) / ได้ยังไง",
-      "nuance": ""
-    },
-    {
-      "id": "26",
-      "th": "~ก็เลย~",
-      "roman": "~ kô-loei ~",
-      "ko": "그래서 ~했어",
-      "formula": "원인 + ก็เลย (gɔ̂ɔ-ləəi) + 결과",
-      "nuance": ""
-    },
-    {
-      "id": "27",
-      "th": "~จะได้~",
-      "roman": "~ jà-dâi ~",
-      "ko": "~할 수 있도록 / 그래야 ~하지",
-      "formula": "동사 A + จะได้ (jà-dâi) + 동사 B",
-      "nuance": ""
-    },
-    {
-      "id": "28",
       "th": "ทำให้ + 대상 + 상태/동사",
       "roman": "tham-hâi + O + Adj/V",
       "ko": "~를 ~하게 만들다",
@@ -625,71 +497,31 @@ window.DRAMA_DATA["girl-rules"] = {
       "nuance": ""
     },
     {
-      "id": "29",
-      "th": "~อยู่แล้ว",
-      "roman": "~ yùu láeo",
-      "ko": "원래 ~해 / 당연히 ~지",
-      "formula": "동사/형용사 + อยู่แล้ว (yùu lɛ́ɛo)",
+      "id": "13",
+      "th": "ทำไม (ต้อง/ถึง) + 동사",
+      "roman": "tham-mai (tông/thǔeng) + V",
+      "ko": "왜 (꼭) ~해?",
+      "formula": "ทำไม (tham-mai) + (ต้อง/ถึง) + 동사",
       "nuance": ""
     },
     {
-      "id": "30",
-      "th": "~เหมือนกัน",
-      "roman": "~ mǔean-kan",
-      "ko": "~도 마찬가지야 / 꽤 ~하네",
-      "formula": "문장/형용사 + เหมือนกัน (mʉ̌an-gan)",
+      "id": "14",
+      "th": "น่าจะ + 동사/형용사",
+      "roman": "nâa-jà + V/Adj",
+      "ko": "~일 것 같아",
+      "formula": "น่าจะ (nâa-jà) + 동사/형용사",
       "nuance": ""
     },
     {
-      "id": "31",
-      "th": "เคย / ไม่เคย + 동사",
-      "roman": "khoei / mâi khoei + V",
-      "ko": "~한 적 있어 / 한 적 없어",
-      "formula": "(ไม่) เคย (khəəi) + 동사",
+      "id": "15",
+      "th": "~ยังไง / ~ได้ยังไง",
+      "roman": "~ yang-ngai / dâi yang-ngai",
+      "ko": "어떻게 ~해? / 어떻게 ~할 수 있어?",
+      "formula": "동사 + ยังไง (yang-ngai) / ได้ยังไง",
       "nuance": ""
     },
     {
-      "id": "32",
-      "th": "เพิ่ง + 동사",
-      "roman": "phôeng + V",
-      "ko": "방금 / 이제 막 ~했어",
-      "formula": "เพิ่ง (phə̂ng) + 동사",
-      "nuance": ""
-    },
-    {
-      "id": "33",
-      "th": "กำลัง + 동사 (+ อยู่)",
-      "roman": "kam-lang + V (+ yùu)",
-      "ko": "지금 ~하는 중이야",
-      "formula": "กำลัง (gam-lang) + 동사 + (อยู่)",
-      "nuance": ""
-    },
-    {
-      "id": "34",
-      "th": "~กว่า / ~มากกว่า",
-      "roman": "~ kwàa / mâak kwàa",
-      "ko": "~보다 더 ~하다",
-      "formula": "형용사/동사 + กว่า (gwàa) + 비교대상",
-      "nuance": ""
-    },
-    {
-      "id": "35",
-      "th": "~ดีกว่า",
-      "roman": "~ dii kwàa",
-      "ko": "~하는 게 낫겠어",
-      "formula": "동사구 + ดีกว่า (dii gwàa)",
-      "nuance": ""
-    },
-    {
-      "id": "36",
-      "th": "~ก็ได้",
-      "roman": "~ kô-dâi",
-      "ko": "~해도 돼 / ~라도 괜찮아",
-      "formula": "동사/명사 + ก็ได้ (gɔ̂ɔ-dâi)",
-      "nuance": ""
-    },
-    {
-      "id": "37",
+      "id": "16",
       "th": "ลอง + 동사 + ดู",
       "roman": "loong + V + duu",
       "ko": "한번 ~해 봐",
@@ -697,7 +529,71 @@ window.DRAMA_DATA["girl-rules"] = {
       "nuance": ""
     },
     {
-      "id": "38",
+      "id": "17",
+      "th": "~หรือยัง / ~ยัง",
+      "roman": "~ rǔe-yang / yang",
+      "ko": "벌써 ~했어?",
+      "formula": "동사구 + หรือยัง (rʉ̌ʉ-yang) / ยัง",
+      "nuance": ""
+    },
+    {
+      "id": "18",
+      "th": "~หรือเปล่า",
+      "roman": "~ rǔe-plào",
+      "ko": "~인지 아닌지 / ~야?",
+      "formula": "문장 + หรือเปล่า (rʉ̌ʉ-bplào)",
+      "nuance": ""
+    },
+    {
+      "id": "19",
+      "th": "ห้าม + 동사",
+      "roman": "hâam + V",
+      "ko": "~금지 / 절대 ~하지 마",
+      "formula": "ห้าม (hâam) + 동사",
+      "nuance": ""
+    },
+    {
+      "id": "20",
+      "th": "อยาก + 동사 / อยากให้...",
+      "roman": "yàak + V / yàak hâi...",
+      "ko": "~하고 싶어 / ~해 주길 바라",
+      "formula": "อยาก (yàak) + 동사 / อยากให้ + 주어 + 동사",
+      "nuance": ""
+    },
+    {
+      "id": "21",
+      "th": "~อยู่แล้ว",
+      "roman": "~ yùu láeo",
+      "ko": "원래 ~해 / 당연히 ~지",
+      "formula": "동사/형용사 + อยู่แล้ว (yùu lɛ́ɛo)",
+      "nuance": ""
+    },
+    {
+      "id": "22",
+      "th": "อย่าเพิ่ง + 동사",
+      "roman": "yàa-phôeng + V",
+      "ko": "아직 ~하지 마",
+      "formula": "อย่าเพิ่ง (yàa-phə̂ng) + 동사",
+      "nuance": ""
+    },
+    {
+      "id": "23",
+      "th": "อย่า + 동사 (+ เลย/นะ/สิ)",
+      "roman": "yàa + V (+ loei/ná/sì)",
+      "ko": "~하지 마",
+      "formula": "อย่า (yàa) + 동사 + (เลย/นะ/สิ)",
+      "nuance": ""
+    },
+    {
+      "id": "24",
+      "th": "อาจจะ + 동사/형용사",
+      "roman": "àat-jà + V/Adj",
+      "ko": "~일지도 몰라",
+      "formula": "อาจจะ (àat-jà) + 동사/형용사",
+      "nuance": ""
+    },
+    {
+      "id": "25",
       "th": "~เกินไป / ~ไปหน่อย",
       "roman": "~ koen-pai / pai nòi",
       "ko": "너무 ~하다 / 좀 지나쳐",
@@ -705,11 +601,115 @@ window.DRAMA_DATA["girl-rules"] = {
       "nuance": ""
     },
     {
-      "id": "39",
+      "id": "26",
+      "th": "เคย / ไม่เคย + 동사",
+      "roman": "khoei / mâi khoei + V",
+      "ko": "~한 적 있어 / 한 적 없어",
+      "formula": "(ไม่) เคย (khəəi) + 동사",
+      "nuance": ""
+    },
+    {
+      "id": "27",
+      "th": "เดี๋ยว + 주어 + 동사 (+ ให้)",
+      "roman": "dǐao + S + V (+ hâi)",
+      "ko": "곧 / 내가 ~해 줄게",
+      "formula": "เดี๋ยว (dǐao) + 주어 + 동사 + (ให้)",
+      "nuance": ""
+    },
+    {
+      "id": "28",
+      "th": "เพิ่ง + 동사",
+      "roman": "phôeng + V",
+      "ko": "방금 / 이제 막 ~했어",
+      "formula": "เพิ่ง (phə̂ng) + 동사",
+      "nuance": ""
+    },
+    {
+      "id": "29",
+      "th": "~เหมือนกัน",
+      "roman": "~ mǔean-kan",
+      "ko": "~도 마찬가지야 / 꽤 ~하네",
+      "formula": "문장/형용사 + เหมือนกัน (mʉ̌an-gan)",
+      "nuance": ""
+    },
+    {
+      "id": "30",
+      "th": "แค่ + 구 (+ ก็พอ/ก็...)",
+      "roman": "khâe + ... (+ kô phoo)",
+      "ko": "그저 ~뿐 / ~하기만 해도",
+      "formula": "แค่ (khɛ̂ɛ) + 구 + (ก็พอ)",
+      "nuance": ""
+    },
+    {
+      "id": "31",
       "th": "โคตร~ / ~จะตาย",
       "roman": "khôt ~ / ~ jà taai",
       "ko": "진짜 / 엄청 ~해",
       "formula": "โคตร (khôt) + 형용사 / 형용사 + จะตาย",
+      "nuance": ""
+    },
+    {
+      "id": "32",
+      "th": "~ใช่มั้ย / ~ใช่ป่ะ",
+      "roman": "~ châi mǎi / châi pà",
+      "ko": "~맞지? / ~그렇지?",
+      "formula": "문장 + ใช่มั้ย (châi mǎi) / ใช่ป่ะ (châi bpà)",
+      "nuance": ""
+    },
+    {
+      "id": "33",
+      "th": "~ได้มั้ย / ~ได้ป่ะ",
+      "roman": "~ dâi mǎi / dâi pà",
+      "ko": "~해도 될까? / ~할 수 있어?",
+      "formula": "동사구 + ได้มั้ย (dâi mǎi) / ได้ป่ะ (dâi bpà)",
+      "nuance": ""
+    },
+    {
+      "id": "34",
+      "th": "ไม่ต้อง + 동사 (+ หรอก/ก็ได้)",
+      "roman": "mâi tông + V",
+      "ko": "~할 필요 없어",
+      "formula": "ไม่ต้อง (mâi dtɔ̂ɔng) + 동사 + (หรอก/ก็ได้)",
+      "nuance": ""
+    },
+    {
+      "id": "35",
+      "th": "ไม่น่า + 동사 (+ เลย)",
+      "roman": "mâi nâa + V (+ loei)",
+      "ko": "~하지 말았어야 했는데 / ~할 리 없어",
+      "formula": "ไม่น่า (mâi nâa) + 동사 + (เลย)",
+      "nuance": ""
+    },
+    {
+      "id": "36",
+      "th": "ไม่ว่า...ก็...",
+      "roman": "mâi wâa...kô...",
+      "ko": "~이든 상관없이 ~하다",
+      "formula": "ไม่ว่า (mâi wâa) + 절 + ก็ (gɔ̂ɔ) + 주절",
+      "nuance": ""
+    },
+    {
+      "id": "37",
+      "th": "ไม่อยาก + 동사",
+      "roman": "mâi yàak + V",
+      "ko": "~하고 싶지 않아",
+      "formula": "ไม่อยาก (mâi yàak) + 동사",
+      "nuance": ""
+    },
+    {
+      "id": "38",
+      "th": "ไม่เป็นไร (+ หรอก/นะ)",
+      "roman": "mâi pen rai",
+      "ko": "괜찮아 / 신경 쓰지 마",
+      "formula": "ไม่เป็นไร (mâi bpen rai) + (หรอก/นะ)",
+      "nuance": ""
+    },
+    {
+      "id": "39",
+      "th": "ไม่ได้ + 동사 (+ หรอก)",
+      "roman": "mâi dâi + V",
+      "ko": "~한 게 아니야 / 못 ~하다",
+      "formula": "ไม่ได้ (mâi dâi) + 동사 + (หรอก)",
       "nuance": ""
     },
     {
@@ -724,7 +724,7 @@ window.DRAMA_DATA["girl-rules"] = {
   "scenes": [
     {
       "pair": "prim-bambi",
-      "p": "07",
+      "p": "20",
       "ep": 1,
       "part": 1,
       "vid": "2NSh0zYsH_o",
@@ -755,7 +755,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "15",
+      "p": "33",
       "ep": 1,
       "part": 1,
       "vid": "2NSh0zYsH_o",
@@ -786,7 +786,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "01",
+      "p": "19",
       "ep": 1,
       "part": 1,
       "vid": "2NSh0zYsH_o",
@@ -817,7 +817,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "14",
+      "p": "39",
       "ep": 1,
       "part": 1,
       "vid": "2NSh0zYsH_o",
@@ -843,7 +843,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "04",
+      "p": "34",
       "ep": 1,
       "part": 2,
       "vid": "nMDbjQ1rDf4",
@@ -874,7 +874,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "36",
+      "p": "05",
       "ep": 1,
       "part": 2,
       "vid": "nMDbjQ1rDf4",
@@ -931,7 +931,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-kornya",
-      "p": "17",
+      "p": "32",
       "ep": 1,
       "part": 2,
       "vid": "nMDbjQ1rDf4",
@@ -962,7 +962,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "39",
+      "p": "31",
       "ep": 1,
       "part": 3,
       "vid": "QfsMdiu4R48",
@@ -993,7 +993,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "15",
+      "p": "33",
       "ep": 1,
       "part": 3,
       "vid": "QfsMdiu4R48",
@@ -1024,7 +1024,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "11",
+      "p": "10",
       "ep": 1,
       "part": 3,
       "vid": "QfsMdiu4R48",
@@ -1055,7 +1055,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "35",
+      "p": "08",
       "ep": 1,
       "part": 3,
       "vid": "QfsMdiu4R48",
@@ -1086,7 +1086,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-min",
-      "p": "35",
+      "p": "08",
       "ep": 1,
       "part": 4,
       "vid": "RJoB5Z0k5RI",
@@ -1117,7 +1117,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-bambi",
-      "p": "21",
+      "p": "14",
       "ep": 1,
       "part": 4,
       "vid": "RJoB5Z0k5RI",
@@ -1179,7 +1179,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-min",
-      "p": "05",
+      "p": "38",
       "ep": 2,
       "part": 1,
       "vid": "ChKeXeQvGD0",
@@ -1210,7 +1210,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "10",
+      "p": "11",
       "ep": 2,
       "part": 1,
       "vid": "ChKeXeQvGD0",
@@ -1241,7 +1241,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "kornya-bambi",
-      "p": "05",
+      "p": "38",
       "ep": 2,
       "part": 1,
       "vid": "ChKeXeQvGD0",
@@ -1272,7 +1272,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "04",
+      "p": "34",
       "ep": 2,
       "part": 1,
       "vid": "ChKeXeQvGD0",
@@ -1303,7 +1303,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "08",
+      "p": "37",
       "ep": 2,
       "part": 2,
       "vid": "dpDYn1a0R7w",
@@ -1329,7 +1329,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "03",
+      "p": "22",
       "ep": 2,
       "part": 2,
       "vid": "dpDYn1a0R7w",
@@ -1386,7 +1386,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "20",
+      "p": "30",
       "ep": 2,
       "part": 3,
       "vid": "Imlc6ZShCPM",
@@ -1412,7 +1412,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "11",
+      "p": "10",
       "ep": 2,
       "part": 3,
       "vid": "Imlc6ZShCPM",
@@ -1443,7 +1443,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-min",
-      "p": "27",
+      "p": "07",
       "ep": 2,
       "part": 4,
       "vid": "Ia6mWMPu-SU",
@@ -1474,7 +1474,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "29",
+      "p": "21",
       "ep": 2,
       "part": 4,
       "vid": "Ia6mWMPu-SU",
@@ -1500,7 +1500,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-bambi",
-      "p": "19",
+      "p": "27",
       "ep": 2,
       "part": 4,
       "vid": "Ia6mWMPu-SU",
@@ -1526,7 +1526,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "13",
+      "p": "01",
       "ep": 2,
       "part": 4,
       "vid": "Ia6mWMPu-SU",
@@ -1557,7 +1557,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "10",
+      "p": "11",
       "ep": 3,
       "part": 1,
       "vid": "opRiJrRYbsY",
@@ -1588,7 +1588,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-baipor",
-      "p": "04",
+      "p": "34",
       "ep": 3,
       "part": 2,
       "vid": "z5wr_Xk0sAw",
@@ -1619,7 +1619,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "04",
+      "p": "34",
       "ep": 3,
       "part": 2,
       "vid": "z5wr_Xk0sAw",
@@ -1650,7 +1650,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "kornya-bambi",
-      "p": "14",
+      "p": "39",
       "ep": 3,
       "part": 2,
       "vid": "z5wr_Xk0sAw",
@@ -1681,7 +1681,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-baipor",
-      "p": "02",
+      "p": "23",
       "ep": 3,
       "part": 3,
       "vid": "sJuLaQdEs-I",
@@ -1712,7 +1712,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "20",
+      "p": "30",
       "ep": 3,
       "part": 3,
       "vid": "sJuLaQdEs-I",
@@ -1738,7 +1738,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "15",
+      "p": "33",
       "ep": 3,
       "part": 3,
       "vid": "sJuLaQdEs-I",
@@ -1764,7 +1764,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-kornya",
-      "p": "23",
+      "p": "35",
       "ep": 3,
       "part": 4,
       "vid": "t-0CyIwwX80",
@@ -1795,7 +1795,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "36",
+      "p": "05",
       "ep": 3,
       "part": 4,
       "vid": "t-0CyIwwX80",
@@ -1821,7 +1821,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "21",
+      "p": "14",
       "ep": 4,
       "part": 1,
       "vid": "daXnghV3VeU",
@@ -1847,7 +1847,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "03",
+      "p": "22",
       "ep": 4,
       "part": 1,
       "vid": "daXnghV3VeU",
@@ -1873,7 +1873,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "07",
+      "p": "20",
       "ep": 4,
       "part": 2,
       "vid": "8c7X0oUtvU4",
@@ -1899,7 +1899,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "03",
+      "p": "22",
       "ep": 4,
       "part": 2,
       "vid": "8c7X0oUtvU4",
@@ -1925,7 +1925,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "12",
+      "p": "36",
       "ep": 4,
       "part": 2,
       "vid": "8c7X0oUtvU4",
@@ -1956,7 +1956,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "39",
+      "p": "31",
       "ep": 4,
       "part": 4,
       "vid": "E2hhEeYSFY8",
@@ -1982,7 +1982,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "02",
+      "p": "23",
       "ep": 4,
       "part": 4,
       "vid": "E2hhEeYSFY8",
@@ -2034,7 +2034,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "31",
+      "p": "26",
       "ep": 4,
       "part": 4,
       "vid": "E2hhEeYSFY8",
@@ -2065,7 +2065,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "10",
+      "p": "11",
       "ep": 5,
       "part": 1,
       "vid": "_lRj0osHCS0",
@@ -2096,7 +2096,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "01",
+      "p": "19",
       "ep": 5,
       "part": 1,
       "vid": "_lRj0osHCS0",
@@ -2122,7 +2122,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "31",
+      "p": "26",
       "ep": 5,
       "part": 2,
       "vid": "7GBTg_DD_Ak",
@@ -2148,7 +2148,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "07",
+      "p": "20",
       "ep": 5,
       "part": 2,
       "vid": "7GBTg_DD_Ak",
@@ -2174,7 +2174,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-kornya",
-      "p": "08",
+      "p": "37",
       "ep": 5,
       "part": 2,
       "vid": "7GBTg_DD_Ak",
@@ -2200,7 +2200,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "10",
+      "p": "11",
       "ep": 5,
       "part": 2,
       "vid": "7GBTg_DD_Ak",
@@ -2226,7 +2226,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "38",
+      "p": "25",
       "ep": 5,
       "part": 3,
       "vid": "mzSA-RKX7vE",
@@ -2278,7 +2278,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "kornya-bambi",
-      "p": "16",
+      "p": "18",
       "ep": 5,
       "part": 3,
       "vid": "mzSA-RKX7vE",
@@ -2309,7 +2309,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "kornya-bambi",
-      "p": "14",
+      "p": "39",
       "ep": 5,
       "part": 3,
       "vid": "mzSA-RKX7vE",
@@ -2361,7 +2361,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kris",
-      "p": "33",
+      "p": "03",
       "ep": 5,
       "part": 4,
       "vid": "y1IO_Hqk6_c",
@@ -2413,7 +2413,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "34",
+      "p": "02",
       "ep": 5,
       "part": 4,
       "vid": "y1IO_Hqk6_c",
@@ -2439,7 +2439,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "02",
+      "p": "23",
       "ep": 6,
       "part": 1,
       "vid": "k12AcnpEt68",
@@ -2465,7 +2465,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "38",
+      "p": "25",
       "ep": 6,
       "part": 2,
       "vid": "KXWNdETvBXE",
@@ -2491,7 +2491,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "24",
+      "p": "13",
       "ep": 6,
       "part": 2,
       "vid": "KXWNdETvBXE",
@@ -2517,7 +2517,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "04",
+      "p": "34",
       "ep": 6,
       "part": 2,
       "vid": "KXWNdETvBXE",
@@ -2543,7 +2543,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "11",
+      "p": "10",
       "ep": 6,
       "part": 3,
       "vid": "dNGHfOxoXpE",
@@ -2569,7 +2569,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "15",
+      "p": "33",
       "ep": 6,
       "part": 3,
       "vid": "dNGHfOxoXpE",
@@ -2595,7 +2595,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "38",
+      "p": "25",
       "ep": 6,
       "part": 4,
       "vid": "zc2zSNgrXE4",
@@ -2626,7 +2626,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "27",
+      "p": "07",
       "ep": 6,
       "part": 4,
       "vid": "zc2zSNgrXE4",
@@ -2657,7 +2657,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "12",
+      "p": "36",
       "ep": 6,
       "part": 4,
       "vid": "zc2zSNgrXE4",
@@ -2688,7 +2688,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "11",
+      "p": "10",
       "ep": 6,
       "part": 4,
       "vid": "zc2zSNgrXE4",
@@ -2719,7 +2719,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "02",
+      "p": "23",
       "ep": 6,
       "part": 4,
       "vid": "zc2zSNgrXE4",
@@ -2750,7 +2750,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "20",
+      "p": "30",
       "ep": 6,
       "part": 4,
       "vid": "zc2zSNgrXE4",
@@ -2781,7 +2781,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "32",
+      "p": "28",
       "ep": 7,
       "part": 1,
       "vid": "VHO8poNzoBs",
@@ -2807,7 +2807,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-bambi",
-      "p": "24",
+      "p": "13",
       "ep": 7,
       "part": 1,
       "vid": "VHO8poNzoBs",
@@ -2838,7 +2838,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-bambi",
-      "p": "22",
+      "p": "24",
       "ep": 7,
       "part": 1,
       "vid": "VHO8poNzoBs",
@@ -2864,7 +2864,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-kornya",
-      "p": "14",
+      "p": "39",
       "ep": 7,
       "part": 1,
       "vid": "VHO8poNzoBs",
@@ -2890,7 +2890,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "15",
+      "p": "33",
       "ep": 7,
       "part": 2,
       "vid": "sDKf_pJ1m_s",
@@ -2916,7 +2916,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "11",
+      "p": "10",
       "ep": 7,
       "part": 2,
       "vid": "sDKf_pJ1m_s",
@@ -2947,7 +2947,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "19",
+      "p": "27",
       "ep": 7,
       "part": 2,
       "vid": "sDKf_pJ1m_s",
@@ -2973,7 +2973,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "34",
+      "p": "02",
       "ep": 7,
       "part": 2,
       "vid": "sDKf_pJ1m_s",
@@ -3004,7 +3004,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "01",
+      "p": "19",
       "ep": 7,
       "part": 3,
       "vid": "OyghV4SB9xk",
@@ -3035,7 +3035,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "22",
+      "p": "24",
       "ep": 7,
       "part": 3,
       "vid": "OyghV4SB9xk",
@@ -3061,7 +3061,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-baipor",
-      "p": "04",
+      "p": "34",
       "ep": 8,
       "part": 1,
       "vid": "Sl-WdeFT0d0",
@@ -3092,7 +3092,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-min",
-      "p": "34",
+      "p": "02",
       "ep": 8,
       "part": 1,
       "vid": "Sl-WdeFT0d0",
@@ -3118,7 +3118,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "32",
+      "p": "28",
       "ep": 8,
       "part": 1,
       "vid": "Sl-WdeFT0d0",
@@ -3149,7 +3149,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "19",
+      "p": "27",
       "ep": 8,
       "part": 1,
       "vid": "Sl-WdeFT0d0",
@@ -3180,7 +3180,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "37",
+      "p": "16",
       "ep": 8,
       "part": 1,
       "vid": "Sl-WdeFT0d0",
@@ -3206,7 +3206,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kris",
-      "p": "15",
+      "p": "33",
       "ep": 8,
       "part": 2,
       "vid": "vCTs24dUWcU",
@@ -3232,7 +3232,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "26",
+      "p": "04",
       "ep": 8,
       "part": 3,
       "vid": "H28BLji7KtQ",
@@ -3258,7 +3258,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "02",
+      "p": "23",
       "ep": 8,
       "part": 3,
       "vid": "H28BLji7KtQ",
@@ -3289,7 +3289,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "14",
+      "p": "39",
       "ep": 8,
       "part": 3,
       "vid": "H28BLji7KtQ",
@@ -3315,7 +3315,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "39",
+      "p": "31",
       "ep": 8,
       "part": 3,
       "vid": "H28BLji7KtQ",
@@ -3341,7 +3341,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "33",
+      "p": "03",
       "ep": 8,
       "part": 3,
       "vid": "H28BLji7KtQ",
@@ -3393,7 +3393,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-baipor",
-      "p": "01",
+      "p": "19",
       "ep": 8,
       "part": 4,
       "vid": "QVADYNdfVCE",
@@ -3424,7 +3424,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "36",
+      "p": "05",
       "ep": 8,
       "part": 4,
       "vid": "QVADYNdfVCE",
@@ -3476,7 +3476,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "kornya-kris",
-      "p": "16",
+      "p": "18",
       "ep": 9,
       "part": 1,
       "vid": "PTwz4RjZBOI",
@@ -3502,7 +3502,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "kornya-kris",
-      "p": "21",
+      "p": "14",
       "ep": 9,
       "part": 1,
       "vid": "PTwz4RjZBOI",
@@ -3533,7 +3533,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "25",
+      "p": "15",
       "ep": 9,
       "part": 1,
       "vid": "PTwz4RjZBOI",
@@ -3559,7 +3559,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "30",
+      "p": "29",
       "ep": 9,
       "part": 1,
       "vid": "PTwz4RjZBOI",
@@ -3585,7 +3585,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "37",
+      "p": "16",
       "ep": 9,
       "part": 1,
       "vid": "PTwz4RjZBOI",
@@ -3611,7 +3611,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "20",
+      "p": "30",
       "ep": 9,
       "part": 1,
       "vid": "PTwz4RjZBOI",
@@ -3637,7 +3637,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "16",
+      "p": "18",
       "ep": 9,
       "part": 1,
       "vid": "PTwz4RjZBOI",
@@ -3663,7 +3663,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "33",
+      "p": "03",
       "ep": 9,
       "part": 1,
       "vid": "PTwz4RjZBOI",
@@ -3689,7 +3689,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "20",
+      "p": "30",
       "ep": 9,
       "part": 1,
       "vid": "PTwz4RjZBOI",
@@ -3720,7 +3720,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "kornya-kris",
-      "p": "02",
+      "p": "23",
       "ep": 9,
       "part": 2,
       "vid": "x_SuoehHioQ",
@@ -3746,7 +3746,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-bambi",
-      "p": "05",
+      "p": "38",
       "ep": 9,
       "part": 3,
       "vid": "UjdNgeL6DGM",
@@ -3777,7 +3777,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-min",
-      "p": "02",
+      "p": "23",
       "ep": 9,
       "part": 4,
       "vid": "a2h6TiF_wT4",
@@ -3808,7 +3808,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "12",
+      "p": "36",
       "ep": 10,
       "part": 1,
       "vid": "qEaaQt6c9Io",
@@ -3834,7 +3834,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "03",
+      "p": "22",
       "ep": 10,
       "part": 1,
       "vid": "qEaaQt6c9Io",
@@ -3860,7 +3860,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "38",
+      "p": "25",
       "ep": 10,
       "part": 1,
       "vid": "qEaaQt6c9Io",
@@ -3886,7 +3886,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "18",
+      "p": "17",
       "ep": 10,
       "part": 1,
       "vid": "qEaaQt6c9Io",
@@ -3912,7 +3912,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "22",
+      "p": "24",
       "ep": 10,
       "part": 1,
       "vid": "qEaaQt6c9Io",
@@ -3938,7 +3938,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-min",
-      "p": "14",
+      "p": "39",
       "ep": 10,
       "part": 1,
       "vid": "qEaaQt6c9Io",
@@ -3964,7 +3964,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "28",
+      "p": "12",
       "ep": 10,
       "part": 4,
       "vid": "7zfizg2sfm8",
@@ -3995,7 +3995,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "27",
+      "p": "07",
       "ep": 10,
       "part": 4,
       "vid": "7zfizg2sfm8",
@@ -4021,7 +4021,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "01",
+      "p": "19",
       "ep": 10,
       "part": 4,
       "vid": "7zfizg2sfm8",
@@ -4052,7 +4052,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-min",
-      "p": "04",
+      "p": "34",
       "ep": 11,
       "part": 1,
       "vid": "iws0AvC9fio",
@@ -4083,7 +4083,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "25",
+      "p": "15",
       "ep": 11,
       "part": 1,
       "vid": "iws0AvC9fio",
@@ -4109,7 +4109,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "37",
+      "p": "16",
       "ep": 11,
       "part": 1,
       "vid": "iws0AvC9fio",
@@ -4135,7 +4135,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "kornya-bambi",
-      "p": "02",
+      "p": "23",
       "ep": 11,
       "part": 2,
       "vid": "2pw6EPMVbKk",
@@ -4161,7 +4161,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "34",
+      "p": "02",
       "ep": 11,
       "part": 2,
       "vid": "2pw6EPMVbKk",
@@ -4192,7 +4192,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-min",
-      "p": "10",
+      "p": "11",
       "ep": 11,
       "part": 4,
       "vid": "oaU1Tc8vdDM",
@@ -4218,7 +4218,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-min",
-      "p": "26",
+      "p": "04",
       "ep": 11,
       "part": 4,
       "vid": "oaU1Tc8vdDM",
@@ -4244,7 +4244,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "08",
+      "p": "37",
       "ep": 11,
       "part": 4,
       "vid": "oaU1Tc8vdDM",
@@ -4270,7 +4270,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "36",
+      "p": "05",
       "ep": 11,
       "part": 4,
       "vid": "oaU1Tc8vdDM",
@@ -4296,7 +4296,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "25",
+      "p": "15",
       "ep": 12,
       "part": 1,
       "vid": "KEf6Br-OhgE",
@@ -4322,7 +4322,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-min",
-      "p": "17",
+      "p": "32",
       "ep": 12,
       "part": 1,
       "vid": "KEf6Br-OhgE",
@@ -4353,7 +4353,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-min",
-      "p": "02",
+      "p": "23",
       "ep": 12,
       "part": 1,
       "vid": "KEf6Br-OhgE",
@@ -4384,7 +4384,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-bambi",
-      "p": "04",
+      "p": "34",
       "ep": 12,
       "part": 1,
       "vid": "KEf6Br-OhgE",
@@ -4415,7 +4415,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-bambi",
-      "p": "34",
+      "p": "02",
       "ep": 12,
       "part": 1,
       "vid": "KEf6Br-OhgE",
@@ -4441,7 +4441,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "11",
+      "p": "10",
       "ep": 12,
       "part": 2,
       "vid": "a8XjfmGCDTo",
@@ -4472,7 +4472,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "28",
+      "p": "12",
       "ep": 12,
       "part": 3,
       "vid": "CLHV48bb_Bo",
@@ -4498,7 +4498,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-baipor",
-      "p": "02",
+      "p": "23",
       "ep": 12,
       "part": 3,
       "vid": "CLHV48bb_Bo",
@@ -4529,7 +4529,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "kornya-bambi",
-      "p": "26",
+      "p": "04",
       "ep": 12,
       "part": 3,
       "vid": "CLHV48bb_Bo",
@@ -4555,7 +4555,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "35",
+      "p": "08",
       "ep": 12,
       "part": 3,
       "vid": "CLHV48bb_Bo",
@@ -4581,7 +4581,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "23",
+      "p": "35",
       "ep": 12,
       "part": 3,
       "vid": "CLHV48bb_Bo",
@@ -4612,7 +4612,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-kornya",
-      "p": "18",
+      "p": "17",
       "ep": 12,
       "part": 3,
       "vid": "CLHV48bb_Bo",
@@ -4638,7 +4638,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-min",
-      "p": "31",
+      "p": "26",
       "ep": 12,
       "part": 4,
       "vid": "O0uTfyJAKEA",
@@ -4664,7 +4664,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "prim-bambi",
-      "p": "10",
+      "p": "11",
       "ep": 12,
       "part": 4,
       "vid": "O0uTfyJAKEA",

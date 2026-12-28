@@ -280,150 +280,6 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
   "patterns": [
     {
       "id": "01",
-      "th": "ถ้า... ก็...",
-      "roman": "thâa ... kô ...",
-      "ko": "만약 ~하면 ~하다",
-      "formula": "ถ้า (thâa) + 조건 + ก็ (gɔ̂ɔ) + 결과",
-      "nuance": "구어 최빈출 조건·가정 연결 표현."
-    },
-    {
-      "id": "02",
-      "th": "ไม่ได้... แค่...",
-      "roman": "mâi dâi ... khâe ...",
-      "ko": "~한 게 아니라 단지 ~일 뿐",
-      "formula": "ไม่ได้ (mâi dâi) + A + แค่ (khɛ̂ɛ) + B",
-      "nuance": "오해 해명 및 본래 의도 강조 표현."
-    },
-    {
-      "id": "03",
-      "th": "ทำไม(ถึง)...",
-      "roman": "tham-mai (thǔeng) ...",
-      "ko": "왜 ~하는 거야?",
-      "formula": "ทำไม (tham-mai) + 주어 + (ถึง) + 동사",
-      "nuance": "이유 질문 및 추궁·의아함 표현."
-    },
-    {
-      "id": "04",
-      "th": "แค่... ก็พอ",
-      "roman": "khâe ... kô phoo",
-      "ko": "그냥 ~만 하면 돼",
-      "formula": "แค่ (khɛ̂ɛ) + 구 + ก็พอ (gɔ̂ɔ phɔɔ)",
-      "nuance": "최소 조건 제시 및 선 긋기 표현."
-    },
-    {
-      "id": "05",
-      "th": "...ใช่ไหม / ใช่ป่ะ",
-      "roman": "... châi mǎi / châi pà",
-      "ko": "~맞지? / ~이지?",
-      "formula": "문장 + ใช่ไหม / ใช่ป่ะ",
-      "nuance": "확인 및 동의를 구하는 부가의문 어미."
-    },
-    {
-      "id": "06",
-      "th": "ไม่เป็นไร...",
-      "roman": "mâi pen rai ...",
-      "ko": "괜찮아 / 신경 쓰지 마",
-      "formula": "ไม่เป็นไร (mâi bpen rai) + 문장",
-      "nuance": "위로·수용 및 부담 완화 표현."
-    },
-    {
-      "id": "07",
-      "th": "เพราะ(ว่า)...",
-      "roman": "phró (wâa) ...",
-      "ko": "~이기 때문이야",
-      "formula": "เพราะ(ว่า) (phrɔ́ wâa) + 이유",
-      "nuance": "행동·감정의 원인 제시 연결어."
-    },
-    {
-      "id": "08",
-      "th": "แต่(ว่า)...",
-      "roman": "tàe (wâa) ...",
-      "ko": "하지만 / 그런데",
-      "formula": "แต่(ว่า) (dtɛ̀ɛ wâa) + 절",
-      "nuance": "앞 내용을 수용한 뒤 반론·전환 연결."
-    },
-    {
-      "id": "09",
-      "th": "...ได้ไหม / ...มั้ย",
-      "roman": "... dâi mǎi / ... mǎi",
-      "ko": "~할래? / ~할 수 있어?",
-      "formula": "동사 + ได้ไหม / มั้ย",
-      "nuance": "의향·가능 여부 질문 및 가벼운 제안."
-    },
-    {
-      "id": "10",
-      "th": "...แล้ว (นะ/ล่ะ)",
-      "roman": "... láeo (ná / lâ)",
-      "ko": "이미 ~했어 / 이제 ~이야",
-      "formula": "동사/형용사 + แล้ว (lɛ́ɛo)",
-      "nuance": "완료 또는 상태 변화 표지."
-    },
-    {
-      "id": "11",
-      "th": "อยาก(จะ)...",
-      "roman": "yàak (jà) ...",
-      "ko": "~하고 싶어",
-      "formula": "อยาก(จะ) (yàak jà) + 동사",
-      "nuance": "희망·바람·의지 표현 조동사."
-    },
-    {
-      "id": "12",
-      "th": "...ให้...",
-      "roman": "... hâi ...",
-      "ko": "~해 주다 / ~하게 하다",
-      "formula": "동사 + ให้ (hâi) + 대상/결과",
-      "nuance": "수혜·사역·목적 연결 기능."
-    },
-    {
-      "id": "13",
-      "th": "...มาก / ...มากๆ เลย",
-      "roman": "... mâak / ... mâak-mâak loei",
-      "ko": "정말 많이 ~해",
-      "formula": "형용사/동사 + มาก(ๆ เลย)",
-      "nuance": "정도·감정 강조 부사 표현."
-    },
-    {
-      "id": "14",
-      "th": "ต้อง...",
-      "roman": "tông ...",
-      "ko": "~해야 해 / 분명 ~일 거야",
-      "formula": "ต้อง (dtɔ̂ɔng) + 동사",
-      "nuance": "의무·필요 및 강한 추측 표현."
-    },
-    {
-      "id": "15",
-      "th": "ไม่ต้อง...",
-      "roman": "mâi tông ...",
-      "ko": "~할 필요 없어 / ~하지 마",
-      "formula": "ไม่ต้อง (mâi dtɔ̂ɔng) + 동사",
-      "nuance": "불필요·만류·안심 표현."
-    },
-    {
-      "id": "16",
-      "th": "อย่า...",
-      "roman": "yàa ...",
-      "ko": "~하지 마",
-      "formula": "อย่า (yàa) + 동사 + (นะ / เลย)",
-      "nuance": "금지·당부 명령 표현."
-    },
-    {
-      "id": "17",
-      "th": "ห้าม...",
-      "roman": "hâam ...",
-      "ko": "절대 ~하면 안 돼 / ~금지",
-      "formula": "ห้าม (hâam) + 동사",
-      "nuance": "규칙·비밀 유지 등 강한 금지 표현."
-    },
-    {
-      "id": "18",
-      "th": "เดี๋ยว...ให้ / เดี๋ยว...",
-      "roman": "dǐao ... (hâi)",
-      "ko": "내가 금방 ~해 줄게 / 이따가 ~할게",
-      "formula": "เดี๋ยว (dǐao) + 주어 + 동사 + (ให้)",
-      "nuance": "즉각적 행동·도움·배려 제안 표현."
-    },
-    {
-      "id": "19",
       "th": "...ก็เลย...",
       "roman": "... kô-loei ...",
       "ko": "그래서 ~했어",
@@ -431,95 +287,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "nuance": "구어체 자연스러운 인과 연결 표현."
     },
     {
-      "id": "20",
-      "th": "น่าจะ...",
-      "roman": "nâa-jà ...",
-      "ko": "~일 것 같아 / 아마 ~할 거야",
-      "formula": "น่าจะ (nâa-jà) + 동사/형용사",
-      "nuance": "근거 있는 추측·짐작 표현."
-    },
-    {
-      "id": "21",
-      "th": "อาจจะ...",
-      "roman": "àat-jà ...",
-      "ko": "~일지도 몰라",
-      "formula": "อาจจะ (àat-jà) + 동사/형용사",
-      "nuance": "불확실한 가능성·완곡한 추측 표현."
-    },
-    {
-      "id": "22",
-      "th": "ไม่อยาก(ให้)...",
-      "roman": "mâi yàak (hâi) ...",
-      "ko": "~하고 싶지 않아 / ~하게 두기 싫어",
-      "formula": "ไม่อยาก(ให้) + 동사",
-      "nuance": "거부·회피 및 상대 걱정 표현."
-    },
-    {
-      "id": "23",
-      "th": "...ดีกว่า",
-      "roman": "... dii kwàa",
-      "ko": "~하는 게 낫겠어",
-      "formula": "동사구 + ดีกว่า (dii gwàa)",
-      "nuance": "더 나은 선택 제안·결심 표현."
-    },
-    {
-      "id": "24",
-      "th": "...จะได้...",
-      "roman": "... jà-dâi ...",
-      "ko": "~할 수 있도록 / 그래야 ~하지",
-      "formula": "앞절 + จะได้ (jà-dâi) + 목적절",
-      "nuance": "목적·기대 결과 연결 기능."
-    },
-    {
-      "id": "25",
-      "th": "ขอโทษ(นะ/ที่)...",
-      "roman": "khǒo-thôot (ná/thîi) ...",
-      "ko": "미안해 / ~해서 미안해",
-      "formula": "ขอโทษ + นะ / ที่ + 절",
-      "nuance": "사과 및 유감 표현."
-    },
-    {
-      "id": "26",
-      "th": "...เกินไป",
-      "roman": "... koen-pai",
-      "ko": "너무 ~하다 / 지나치다",
-      "formula": "형용사/부사 + เกินไป (gəən-bpai)",
-      "nuance": "정도 과도함 지적 표현."
-    },
-    {
-      "id": "27",
-      "th": "ไม่เคย...",
-      "roman": "mâi khoei ...",
-      "ko": "한 번도 ~한 적 없어",
-      "formula": "ไม่เคย (mâi khəəi) + 동사",
-      "nuance": "경험 완전 부정 표현."
-    },
-    {
-      "id": "28",
-      "th": "...อยู่แล้ว",
-      "roman": "... yùu láeo",
-      "ko": "원래 ~해 / 당연히 ~지",
-      "formula": "동사/형용사 + อยู่แล้ว (yùu lɛ́ɛo)",
-      "nuance": "당연함·기정사실 강조 표현."
-    },
-    {
-      "id": "29",
-      "th": "ลอง...ดู",
-      "roman": "loong ... duu",
-      "ko": "한번 ~해 봐",
-      "formula": "ลอง (lɔɔng) + 동사 + ดู (duu)",
-      "nuance": "가벼운 시도·권유 표현."
-    },
-    {
-      "id": "30",
-      "th": "...เหมือนกัน",
-      "roman": "... mǔean-kan",
-      "ko": "~도 마찬가지야 / 꽤 ~하네",
-      "formula": "문장/형용사 + เหมือนกัน (mʉ̌an-gan)",
-      "nuance": "공감·동일함 또는 의외의 감탄 표현."
-    },
-    {
-      "id": "31",
+      "id": "02",
       "th": "...ก็ได้",
       "roman": "... kô dâi",
       "ko": "~해도 돼 / ~라도 괜찮아",
@@ -527,47 +295,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "nuance": "허용·양보·무관함 표현."
     },
     {
-      "id": "32",
-      "th": "...หรือเปล่า",
-      "roman": "... rǔe-plào",
-      "ko": "~인지 아닌지 / ~한 거야?",
-      "formula": "문장 + หรือเปล่า (rʉ̌ʉ-bplào)",
-      "nuance": "사실 여부 확인 의문 어미."
-    },
-    {
-      "id": "33",
-      "th": "ต่อให้... / ถึงแม้ว่า...",
-      "roman": "tòo-hâi ... / thǔeng-máe-wâa ...",
-      "ko": "설령 ~하더라도 / 비록 ~하지만",
-      "formula": "ต่อให้ / ถึงแม้ว่า + 양보절 + ก็ + 주절",
-      "nuance": "강한 양보 및 변치 않는 결심 표현."
-    },
-    {
-      "id": "34",
-      "th": "ไม่ว่า... ก็...",
-      "roman": "mâi-wâa ... kô ...",
-      "ko": "무엇이든 / 어떤 ~이든 상관없이",
-      "formula": "ไม่ว่า (mâi-wâa) + 조건 + ก็ (gɔ̂ɔ) + 결과",
-      "nuance": "조건 무관 포용·단언 표현."
-    },
-    {
-      "id": "35",
-      "th": "...ต่างหาก",
-      "roman": "... tàang-hàak",
-      "ko": "(그게 아니라) 오히려 ~쪽이야",
-      "formula": "명사/절 + ต่างหาก (dtàang-hàak)",
-      "nuance": "상대 추측 반전 및 진짜 핵심 지적 표현."
-    },
-    {
-      "id": "36",
-      "th": "ควร(จะ)...",
-      "roman": "khuan (jà) ...",
-      "ko": "~하는 게 마땅해 / ~해야 해",
-      "formula": "ควร(จะ) (khuan jà) + 동사",
-      "nuance": "당위·조언·후회 표현."
-    },
-    {
-      "id": "37",
+      "id": "03",
       "th": "ขอ...หน่อย / ขอ...",
       "roman": "khǒo ... (nòi)",
       "ko": "~ 좀 부탁해 / ~해도 될까",
@@ -575,15 +303,23 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "nuance": "정중한 요청·청유 표현."
     },
     {
-      "id": "38",
-      "th": "...ไว้ / ...ก่อน",
-      "roman": "... wái / ... kòon",
-      "ko": "~해 두다 / 먼저 ~하다",
-      "formula": "동사 + ไว้ (wái) / ก่อน (gɔ̀ɔn)",
-      "nuance": "상태 유지·사전 준비·선행 동작 표현."
+      "id": "04",
+      "th": "ขอโทษ(นะ/ที่)...",
+      "roman": "khǒo-thôot (ná/thîi) ...",
+      "ko": "미안해 / ~해서 미안해",
+      "formula": "ขอโทษ + นะ / ที่ + 절",
+      "nuance": "사과 및 유감 표현."
     },
     {
-      "id": "39",
+      "id": "05",
+      "th": "ควร(จะ)...",
+      "roman": "khuan (jà) ...",
+      "ko": "~하는 게 마땅해 / ~해야 해",
+      "formula": "ควร(จะ) (khuan jà) + 동사",
+      "nuance": "당위·조언·후회 표현."
+    },
+    {
+      "id": "06",
       "th": "...จะตาย / ...จัง",
       "roman": "... jà-taai / ... jang",
       "ko": "엄청 ~해 / 정말 ~하네",
@@ -591,17 +327,281 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "nuance": "구어체 강한 감탄·강조 표현."
     },
     {
-      "id": "40",
+      "id": "07",
+      "th": "...จะได้...",
+      "roman": "... jà-dâi ...",
+      "ko": "~할 수 있도록 / 그래야 ~하지",
+      "formula": "앞절 + จะได้ (jà-dâi) + 목적절",
+      "nuance": "목적·기대 결과 연결 기능."
+    },
+    {
+      "id": "08",
+      "th": "...ดีกว่า",
+      "roman": "... dii kwàa",
+      "ko": "~하는 게 낫겠어",
+      "formula": "동사구 + ดีกว่า (dii gwàa)",
+      "nuance": "더 나은 선택 제안·결심 표현."
+    },
+    {
+      "id": "09",
+      "th": "ต่อให้... / ถึงแม้ว่า...",
+      "roman": "tòo-hâi ... / thǔeng-máe-wâa ...",
+      "ko": "설령 ~하더라도 / 비록 ~하지만",
+      "formula": "ต่อให้ / ถึงแม้ว่า + 양보절 + ก็ + 주절",
+      "nuance": "강한 양보 및 변치 않는 결심 표현."
+    },
+    {
+      "id": "10",
+      "th": "...ต่างหาก",
+      "roman": "... tàang-hàak",
+      "ko": "(그게 아니라) 오히려 ~쪽이야",
+      "formula": "명사/절 + ต่างหาก (dtàang-hàak)",
+      "nuance": "상대 추측 반전 및 진짜 핵심 지적 표현."
+    },
+    {
+      "id": "11",
+      "th": "ต้อง...",
+      "roman": "tông ...",
+      "ko": "~해야 해 / 분명 ~일 거야",
+      "formula": "ต้อง (dtɔ̂ɔng) + 동사",
+      "nuance": "의무·필요 및 강한 추측 표현."
+    },
+    {
+      "id": "12",
+      "th": "ถ้า... ก็...",
+      "roman": "thâa ... kô ...",
+      "ko": "만약 ~하면 ~하다",
+      "formula": "ถ้า (thâa) + 조건 + ก็ (gɔ̂ɔ) + 결과",
+      "nuance": "구어 최빈출 조건·가정 연결 표현."
+    },
+    {
+      "id": "13",
+      "th": "ทำไม(ถึง)...",
+      "roman": "tham-mai (thǔeng) ...",
+      "ko": "왜 ~하는 거야?",
+      "formula": "ทำไม (tham-mai) + 주어 + (ถึง) + 동사",
+      "nuance": "이유 질문 및 추궁·의아함 표현."
+    },
+    {
+      "id": "14",
+      "th": "น่าจะ...",
+      "roman": "nâa-jà ...",
+      "ko": "~일 것 같아 / 아마 ~할 거야",
+      "formula": "น่าจะ (nâa-jà) + 동사/형용사",
+      "nuance": "근거 있는 추측·짐작 표현."
+    },
+    {
+      "id": "15",
+      "th": "...มาก / ...มากๆ เลย",
+      "roman": "... mâak / ... mâak-mâak loei",
+      "ko": "정말 많이 ~해",
+      "formula": "형용사/동사 + มาก(ๆ เลย)",
+      "nuance": "정도·감정 강조 부사 표현."
+    },
+    {
+      "id": "16",
+      "th": "ลอง...ดู",
+      "roman": "loong ... duu",
+      "ko": "한번 ~해 봐",
+      "formula": "ลอง (lɔɔng) + 동사 + ดู (duu)",
+      "nuance": "가벼운 시도·권유 표현."
+    },
+    {
+      "id": "17",
+      "th": "...หรือเปล่า",
+      "roman": "... rǔe-plào",
+      "ko": "~인지 아닌지 / ~한 거야?",
+      "formula": "문장 + หรือเปล่า (rʉ̌ʉ-bplào)",
+      "nuance": "사실 여부 확인 의문 어미."
+    },
+    {
+      "id": "18",
+      "th": "ห้าม...",
+      "roman": "hâam ...",
+      "ko": "절대 ~하면 안 돼 / ~금지",
+      "formula": "ห้าม (hâam) + 동사",
+      "nuance": "규칙·비밀 유지 등 강한 금지 표현."
+    },
+    {
+      "id": "19",
+      "th": "อยาก(จะ)...",
+      "roman": "yàak (jà) ...",
+      "ko": "~하고 싶어",
+      "formula": "อยาก(จะ) (yàak jà) + 동사",
+      "nuance": "희망·바람·의지 표현 조동사."
+    },
+    {
+      "id": "20",
+      "th": "...อยู่แล้ว",
+      "roman": "... yùu láeo",
+      "ko": "원래 ~해 / 당연히 ~지",
+      "formula": "동사/형용사 + อยู่แล้ว (yùu lɛ́ɛo)",
+      "nuance": "당연함·기정사실 강조 표현."
+    },
+    {
+      "id": "21",
+      "th": "อย่า...",
+      "roman": "yàa ...",
+      "ko": "~하지 마",
+      "formula": "อย่า (yàa) + 동사 + (นะ / เลย)",
+      "nuance": "금지·당부 명령 표현."
+    },
+    {
+      "id": "22",
+      "th": "อาจจะ...",
+      "roman": "àat-jà ...",
+      "ko": "~일지도 몰라",
+      "formula": "อาจจะ (àat-jà) + 동사/형용사",
+      "nuance": "불확실한 가능성·완곡한 추측 표현."
+    },
+    {
+      "id": "23",
+      "th": "...เกินไป",
+      "roman": "... koen-pai",
+      "ko": "너무 ~하다 / 지나치다",
+      "formula": "형용사/부사 + เกินไป (gəən-bpai)",
+      "nuance": "정도 과도함 지적 표현."
+    },
+    {
+      "id": "24",
+      "th": "เดี๋ยว...ให้ / เดี๋ยว...",
+      "roman": "dǐao ... (hâi)",
+      "ko": "내가 금방 ~해 줄게 / 이따가 ~할게",
+      "formula": "เดี๋ยว (dǐao) + 주어 + 동사 + (ให้)",
+      "nuance": "즉각적 행동·도움·배려 제안 표현."
+    },
+    {
+      "id": "25",
+      "th": "เพราะ(ว่า)...",
+      "roman": "phró (wâa) ...",
+      "ko": "~이기 때문이야",
+      "formula": "เพราะ(ว่า) (phrɔ́ wâa) + 이유",
+      "nuance": "행동·감정의 원인 제시 연결어."
+    },
+    {
+      "id": "26",
+      "th": "...เหมือนกัน",
+      "roman": "... mǔean-kan",
+      "ko": "~도 마찬가지야 / 꽤 ~하네",
+      "formula": "문장/형용사 + เหมือนกัน (mʉ̌an-gan)",
+      "nuance": "공감·동일함 또는 의외의 감탄 표현."
+    },
+    {
+      "id": "27",
+      "th": "แค่... ก็พอ",
+      "roman": "khâe ... kô phoo",
+      "ko": "그냥 ~만 하면 돼",
+      "formula": "แค่ (khɛ̂ɛ) + 구 + ก็พอ (gɔ̂ɔ phɔɔ)",
+      "nuance": "최소 조건 제시 및 선 긋기 표현."
+    },
+    {
+      "id": "28",
+      "th": "แต่(ว่า)...",
+      "roman": "tàe (wâa) ...",
+      "ko": "하지만 / 그런데",
+      "formula": "แต่(ว่า) (dtɛ̀ɛ wâa) + 절",
+      "nuance": "앞 내용을 수용한 뒤 반론·전환 연결."
+    },
+    {
+      "id": "29",
+      "th": "...แล้ว (นะ/ล่ะ)",
+      "roman": "... láeo (ná / lâ)",
+      "ko": "이미 ~했어 / 이제 ~이야",
+      "formula": "동사/형용사 + แล้ว (lɛ́ɛo)",
+      "nuance": "완료 또는 상태 변화 표지."
+    },
+    {
+      "id": "30",
+      "th": "...ใช่ไหม / ใช่ป่ะ",
+      "roman": "... châi mǎi / châi pà",
+      "ko": "~맞지? / ~이지?",
+      "formula": "문장 + ใช่ไหม / ใช่ป่ะ",
+      "nuance": "확인 및 동의를 구하는 부가의문 어미."
+    },
+    {
+      "id": "31",
+      "th": "...ให้...",
+      "roman": "... hâi ...",
+      "ko": "~해 주다 / ~하게 하다",
+      "formula": "동사 + ให้ (hâi) + 대상/결과",
+      "nuance": "수혜·사역·목적 연결 기능."
+    },
+    {
+      "id": "32",
+      "th": "...ได้ไหม / ...มั้ย",
+      "roman": "... dâi mǎi / ... mǎi",
+      "ko": "~할래? / ~할 수 있어?",
+      "formula": "동사 + ได้ไหม / มั้ย",
+      "nuance": "의향·가능 여부 질문 및 가벼운 제안."
+    },
+    {
+      "id": "33",
+      "th": "ไม่ต้อง...",
+      "roman": "mâi tông ...",
+      "ko": "~할 필요 없어 / ~하지 마",
+      "formula": "ไม่ต้อง (mâi dtɔ̂ɔng) + 동사",
+      "nuance": "불필요·만류·안심 표현."
+    },
+    {
+      "id": "34",
       "th": "ไม่รู้(ว่า)...",
       "roman": "mâi rúu (wâa) ...",
       "ko": "~인지 모르겠어",
       "formula": "ไม่รู้(ว่า) (mâi rúu wâa) + 절",
       "nuance": "불확실성·혼란·솔직한 토로 표현."
+    },
+    {
+      "id": "35",
+      "th": "ไม่ว่า... ก็...",
+      "roman": "mâi-wâa ... kô ...",
+      "ko": "무엇이든 / 어떤 ~이든 상관없이",
+      "formula": "ไม่ว่า (mâi-wâa) + 조건 + ก็ (gɔ̂ɔ) + 결과",
+      "nuance": "조건 무관 포용·단언 표현."
+    },
+    {
+      "id": "36",
+      "th": "ไม่อยาก(ให้)...",
+      "roman": "mâi yàak (hâi) ...",
+      "ko": "~하고 싶지 않아 / ~하게 두기 싫어",
+      "formula": "ไม่อยาก(ให้) + 동사",
+      "nuance": "거부·회피 및 상대 걱정 표현."
+    },
+    {
+      "id": "37",
+      "th": "ไม่เคย...",
+      "roman": "mâi khoei ...",
+      "ko": "한 번도 ~한 적 없어",
+      "formula": "ไม่เคย (mâi khəəi) + 동사",
+      "nuance": "경험 완전 부정 표현."
+    },
+    {
+      "id": "38",
+      "th": "ไม่เป็นไร...",
+      "roman": "mâi pen rai ...",
+      "ko": "괜찮아 / 신경 쓰지 마",
+      "formula": "ไม่เป็นไร (mâi bpen rai) + 문장",
+      "nuance": "위로·수용 및 부담 완화 표현."
+    },
+    {
+      "id": "39",
+      "th": "ไม่ได้... แค่...",
+      "roman": "mâi dâi ... khâe ...",
+      "ko": "~한 게 아니라 단지 ~일 뿐",
+      "formula": "ไม่ได้ (mâi dâi) + A + แค่ (khɛ̂ɛ) + B",
+      "nuance": "오해 해명 및 본래 의도 강조 표현."
+    },
+    {
+      "id": "40",
+      "th": "...ไว้ / ...ก่อน",
+      "roman": "... wái / ... kòon",
+      "ko": "~해 두다 / 먼저 ~하다",
+      "formula": "동사 + ไว้ (wái) / ก่อน (gɔ̀ɔn)",
+      "nuance": "상태 유지·사전 준비·선행 동작 표현."
     }
   ],
   "scenes": [
     {
-      "p": "20",
+      "p": "14",
       "ep": 1,
       "part": 1,
       "vid": "0EPN_IlU2gU",
@@ -626,7 +626,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "35",
+      "p": "10",
       "ep": 1,
       "part": 1,
       "vid": "0EPN_IlU2gU",
@@ -656,7 +656,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "22",
+      "p": "36",
       "ep": 1,
       "part": 1,
       "vid": "0EPN_IlU2gU",
@@ -686,7 +686,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "24",
+      "p": "07",
       "ep": 1,
       "part": 1,
       "vid": "0EPN_IlU2gU",
@@ -711,7 +711,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "28",
+      "p": "20",
       "ep": 1,
       "part": 1,
       "vid": "0EPN_IlU2gU",
@@ -736,7 +736,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "15",
+      "p": "33",
       "ep": 1,
       "part": 1,
       "vid": "0EPN_IlU2gU",
@@ -761,7 +761,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "18",
+      "p": "24",
       "ep": 1,
       "part": 2,
       "vid": "s8JHogHchZU",
@@ -786,7 +786,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "19",
+      "p": "01",
       "ep": 1,
       "part": 2,
       "vid": "s8JHogHchZU",
@@ -811,7 +811,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "16",
+      "p": "21",
       "ep": 1,
       "part": 2,
       "vid": "s8JHogHchZU",
@@ -836,7 +836,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "23",
+      "p": "08",
       "ep": 1,
       "part": 2,
       "vid": "s8JHogHchZU",
@@ -861,7 +861,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "11",
+      "p": "19",
       "ep": 1,
       "part": 3,
       "vid": "0sx2_SvRHRM",
@@ -886,7 +886,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "30",
+      "p": "26",
       "ep": 1,
       "part": 4,
       "vid": "_iLooWOfDA8",
@@ -906,7 +906,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "25",
+      "p": "04",
       "ep": 1,
       "part": 4,
       "vid": "_iLooWOfDA8",
@@ -931,7 +931,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "31",
+      "p": "02",
       "ep": 1,
       "part": 4,
       "vid": "_iLooWOfDA8",
@@ -956,7 +956,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "09",
+      "p": "32",
       "ep": 1,
       "part": 4,
       "vid": "_iLooWOfDA8",
@@ -981,7 +981,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "01",
+      "p": "12",
       "ep": 2,
       "part": 1,
       "vid": "n2YrTsKYsMM",
@@ -1006,7 +1006,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "21",
+      "p": "22",
       "ep": 2,
       "part": 1,
       "vid": "n2YrTsKYsMM",
@@ -1031,7 +1031,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "37",
+      "p": "03",
       "ep": 2,
       "part": 1,
       "vid": "n2YrTsKYsMM",
@@ -1056,7 +1056,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "39",
+      "p": "06",
       "ep": 2,
       "part": 1,
       "vid": "n2YrTsKYsMM",
@@ -1081,7 +1081,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "23",
+      "p": "08",
       "ep": 2,
       "part": 2,
       "vid": "RfA67TyAjS4",
@@ -1106,7 +1106,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "04",
+      "p": "27",
       "ep": 2,
       "part": 2,
       "vid": "RfA67TyAjS4",
@@ -1131,7 +1131,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "15",
+      "p": "33",
       "ep": 2,
       "part": 3,
       "vid": "cbu-QYg50-I",
@@ -1156,7 +1156,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "25",
+      "p": "04",
       "ep": 2,
       "part": 3,
       "vid": "cbu-QYg50-I",
@@ -1176,7 +1176,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "22",
+      "p": "36",
       "ep": 2,
       "part": 3,
       "vid": "cbu-QYg50-I",
@@ -1201,7 +1201,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "30",
+      "p": "26",
       "ep": 2,
       "part": 3,
       "vid": "cbu-QYg50-I",
@@ -1226,7 +1226,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "01",
+      "p": "12",
       "ep": 2,
       "part": 3,
       "vid": "cbu-QYg50-I",
@@ -1251,7 +1251,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "26",
+      "p": "23",
       "ep": 2,
       "part": 3,
       "vid": "cbu-QYg50-I",
@@ -1276,7 +1276,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "29",
+      "p": "16",
       "ep": 2,
       "part": 3,
       "vid": "cbu-QYg50-I",
@@ -1301,7 +1301,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "31",
+      "p": "02",
       "ep": 2,
       "part": 3,
       "vid": "cbu-QYg50-I",
@@ -1326,7 +1326,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "05",
+      "p": "30",
       "ep": 2,
       "part": 4,
       "vid": "IYABof5lJXI",
@@ -1351,7 +1351,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "35",
+      "p": "10",
       "ep": 2,
       "part": 4,
       "vid": "IYABof5lJXI",
@@ -1376,7 +1376,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "38",
+      "p": "40",
       "ep": 3,
       "part": 1,
       "vid": "ejFW1_12Exk",
@@ -1401,7 +1401,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "17",
+      "p": "18",
       "ep": 3,
       "part": 1,
       "vid": "ejFW1_12Exk",
@@ -1426,7 +1426,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "27",
+      "p": "37",
       "ep": 3,
       "part": 1,
       "vid": "ejFW1_12Exk",
@@ -1451,7 +1451,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "24",
+      "p": "07",
       "ep": 3,
       "part": 1,
       "vid": "ejFW1_12Exk",
@@ -1476,7 +1476,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "02",
+      "p": "39",
       "ep": 3,
       "part": 2,
       "vid": "uHtcgRA8wdg",
@@ -1501,7 +1501,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "01",
+      "p": "12",
       "ep": 3,
       "part": 2,
       "vid": "uHtcgRA8wdg",
@@ -1526,7 +1526,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "24",
+      "p": "07",
       "ep": 3,
       "part": 2,
       "vid": "uHtcgRA8wdg",
@@ -1551,7 +1551,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "06",
+      "p": "38",
       "ep": 3,
       "part": 3,
       "vid": "b2RXlkJYkf4",
@@ -1576,7 +1576,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "23",
+      "p": "08",
       "ep": 3,
       "part": 3,
       "vid": "b2RXlkJYkf4",
@@ -1601,7 +1601,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "26",
+      "p": "23",
       "ep": 3,
       "part": 3,
       "vid": "b2RXlkJYkf4",
@@ -1626,7 +1626,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "14",
+      "p": "11",
       "ep": 3,
       "part": 3,
       "vid": "b2RXlkJYkf4",
@@ -1651,7 +1651,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "27",
+      "p": "37",
       "ep": 3,
       "part": 4,
       "vid": "_0taVuq_eTw",
@@ -1676,7 +1676,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "24",
+      "p": "07",
       "ep": 3,
       "part": 4,
       "vid": "_0taVuq_eTw",
@@ -1701,7 +1701,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "19",
+      "p": "01",
       "ep": 4,
       "part": 1,
       "vid": "KkKsNU21U3w",
@@ -1726,7 +1726,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "15",
+      "p": "33",
       "ep": 4,
       "part": 1,
       "vid": "KkKsNU21U3w",
@@ -1751,7 +1751,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "06",
+      "p": "38",
       "ep": 4,
       "part": 2,
       "vid": "H50jdxOZ_dY",
@@ -1776,7 +1776,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "31",
+      "p": "02",
       "ep": 4,
       "part": 2,
       "vid": "H50jdxOZ_dY",
@@ -1801,7 +1801,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "28",
+      "p": "20",
       "ep": 4,
       "part": 3,
       "vid": "2mphTdMxFI0",
@@ -1826,7 +1826,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "29",
+      "p": "16",
       "ep": 4,
       "part": 3,
       "vid": "2mphTdMxFI0",
@@ -1851,7 +1851,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "07",
+      "p": "25",
       "ep": 4,
       "part": 3,
       "vid": "2mphTdMxFI0",
@@ -1876,7 +1876,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "17",
+      "p": "18",
       "ep": 4,
       "part": 3,
       "vid": "2mphTdMxFI0",
@@ -1896,7 +1896,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "25",
+      "p": "04",
       "ep": 4,
       "part": 4,
       "vid": "mvNAthnaI5o",
@@ -1921,7 +1921,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "06",
+      "p": "38",
       "ep": 4,
       "part": 4,
       "vid": "mvNAthnaI5o",
@@ -1946,7 +1946,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "38",
+      "p": "40",
       "ep": 5,
       "part": 1,
       "vid": "rxEnWtunbUY",
@@ -1971,7 +1971,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "18",
+      "p": "24",
       "ep": 5,
       "part": 1,
       "vid": "rxEnWtunbUY",
@@ -1996,7 +1996,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "09",
+      "p": "32",
       "ep": 5,
       "part": 1,
       "vid": "rxEnWtunbUY",
@@ -2021,7 +2021,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "37",
+      "p": "03",
       "ep": 5,
       "part": 2,
       "vid": "tP2TZqtIems",
@@ -2046,7 +2046,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "33",
+      "p": "09",
       "ep": 5,
       "part": 2,
       "vid": "tP2TZqtIems",
@@ -2071,7 +2071,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "36",
+      "p": "05",
       "ep": 5,
       "part": 2,
       "vid": "tP2TZqtIems",
@@ -2096,7 +2096,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "22",
+      "p": "36",
       "ep": 5,
       "part": 3,
       "vid": "Y-mhXV1deeU",
@@ -2121,7 +2121,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "23",
+      "p": "08",
       "ep": 5,
       "part": 3,
       "vid": "Y-mhXV1deeU",
@@ -2146,7 +2146,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "25",
+      "p": "04",
       "ep": 5,
       "part": 4,
       "vid": "5mH9ZWhjUEk",
@@ -2171,7 +2171,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "05",
+      "p": "30",
       "ep": 5,
       "part": 4,
       "vid": "5mH9ZWhjUEk",
@@ -2196,7 +2196,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "23",
+      "p": "08",
       "ep": 5,
       "part": 4,
       "vid": "5mH9ZWhjUEk",
@@ -2221,7 +2221,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "15",
+      "p": "33",
       "ep": 5,
       "part": 4,
       "vid": "5mH9ZWhjUEk",
@@ -2246,7 +2246,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "11",
+      "p": "19",
       "ep": 6,
       "part": 1,
       "vid": "m7N0L1C0nig",
@@ -2271,7 +2271,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "18",
+      "p": "24",
       "ep": 6,
       "part": 1,
       "vid": "m7N0L1C0nig",
@@ -2291,7 +2291,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "15",
+      "p": "33",
       "ep": 6,
       "part": 2,
       "vid": "ATRCtanIhHA",
@@ -2311,7 +2311,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "32",
+      "p": "17",
       "ep": 6,
       "part": 2,
       "vid": "ATRCtanIhHA",
@@ -2336,7 +2336,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "35",
+      "p": "10",
       "ep": 6,
       "part": 3,
       "vid": "iFxDKFwY7VA",
@@ -2361,7 +2361,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "34",
+      "p": "35",
       "ep": 6,
       "part": 3,
       "vid": "iFxDKFwY7VA",
@@ -2386,7 +2386,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "29",
+      "p": "16",
       "ep": 6,
       "part": 3,
       "vid": "iFxDKFwY7VA",
@@ -2411,7 +2411,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "11",
+      "p": "19",
       "ep": 6,
       "part": 4,
       "vid": "3ZHajg945oQ",
@@ -2436,7 +2436,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "13",
+      "p": "15",
       "ep": 6,
       "part": 4,
       "vid": "3ZHajg945oQ",
@@ -2461,7 +2461,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "15",
+      "p": "33",
       "ep": 6,
       "part": 4,
       "vid": "3ZHajg945oQ",
@@ -2486,7 +2486,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "16",
+      "p": "21",
       "ep": 7,
       "part": 1,
       "vid": "tqmuq_UmRb4",
@@ -2511,7 +2511,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "06",
+      "p": "38",
       "ep": 7,
       "part": 1,
       "vid": "tqmuq_UmRb4",
@@ -2531,7 +2531,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "25",
+      "p": "04",
       "ep": 7,
       "part": 1,
       "vid": "tqmuq_UmRb4",
@@ -2556,7 +2556,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "11",
+      "p": "19",
       "ep": 7,
       "part": 1,
       "vid": "tqmuq_UmRb4",
@@ -2581,7 +2581,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "03",
+      "p": "13",
       "ep": 7,
       "part": 1,
       "vid": "tqmuq_UmRb4",
@@ -2606,7 +2606,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "13",
+      "p": "15",
       "ep": 7,
       "part": 1,
       "vid": "tqmuq_UmRb4",
@@ -2631,7 +2631,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "34",
+      "p": "35",
       "ep": 7,
       "part": 1,
       "vid": "tqmuq_UmRb4",
@@ -2656,7 +2656,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "10",
+      "p": "29",
       "ep": 7,
       "part": 1,
       "vid": "tqmuq_UmRb4",
@@ -2681,7 +2681,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "02",
+      "p": "39",
       "ep": 7,
       "part": 2,
       "vid": "WJxy0WIaNW8",
@@ -2706,7 +2706,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "16",
+      "p": "21",
       "ep": 7,
       "part": 2,
       "vid": "WJxy0WIaNW8",
@@ -2731,7 +2731,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "40",
+      "p": "34",
       "ep": 7,
       "part": 3,
       "vid": "I00-xKlFuCE",
@@ -2756,7 +2756,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "25",
+      "p": "04",
       "ep": 8,
       "part": 1,
       "vid": "DhnFa-c5I3o",
@@ -2776,7 +2776,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "16",
+      "p": "21",
       "ep": 8,
       "part": 1,
       "vid": "DhnFa-c5I3o",
@@ -2801,7 +2801,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "39",
+      "p": "06",
       "ep": 8,
       "part": 1,
       "vid": "DhnFa-c5I3o",
@@ -2826,7 +2826,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "26",
+      "p": "23",
       "ep": 8,
       "part": 1,
       "vid": "DhnFa-c5I3o",
@@ -2846,7 +2846,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "19",
+      "p": "01",
       "ep": 8,
       "part": 2,
       "vid": "zA8gsdqj5GQ",
@@ -2871,7 +2871,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "01",
+      "p": "12",
       "ep": 8,
       "part": 2,
       "vid": "zA8gsdqj5GQ",
@@ -2896,7 +2896,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "25",
+      "p": "04",
       "ep": 8,
       "part": 2,
       "vid": "zA8gsdqj5GQ",
@@ -2916,7 +2916,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "03",
+      "p": "13",
       "ep": 8,
       "part": 2,
       "vid": "zA8gsdqj5GQ",
@@ -2941,7 +2941,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "18",
+      "p": "24",
       "ep": 8,
       "part": 3,
       "vid": "DiVA8byF60E",
@@ -2966,7 +2966,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "12",
+      "p": "31",
       "ep": 8,
       "part": 4,
       "vid": "-IeQBx8qYho",
@@ -2991,7 +2991,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "08",
+      "p": "28",
       "ep": 8,
       "part": 4,
       "vid": "-IeQBx8qYho",
@@ -3016,7 +3016,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "02",
+      "p": "39",
       "ep": 9,
       "part": 1,
       "vid": "7Am1PNq6fzo",
@@ -3036,7 +3036,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "04",
+      "p": "27",
       "ep": 9,
       "part": 2,
       "vid": "uLz7qZQ4K5k",
@@ -3061,7 +3061,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "38",
+      "p": "40",
       "ep": 9,
       "part": 2,
       "vid": "uLz7qZQ4K5k",
@@ -3086,7 +3086,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "25",
+      "p": "04",
       "ep": 10,
       "part": 1,
       "vid": "DxhklTu8DLM",
@@ -3111,7 +3111,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "13",
+      "p": "15",
       "ep": 10,
       "part": 1,
       "vid": "DxhklTu8DLM",
@@ -3136,7 +3136,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "30",
+      "p": "26",
       "ep": 10,
       "part": 1,
       "vid": "DxhklTu8DLM",
@@ -3161,7 +3161,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "11",
+      "p": "19",
       "ep": 10,
       "part": 1,
       "vid": "DxhklTu8DLM",
@@ -3186,7 +3186,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "27",
+      "p": "37",
       "ep": 10,
       "part": 1,
       "vid": "DxhklTu8DLM",
@@ -3211,7 +3211,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "40",
+      "p": "34",
       "ep": 10,
       "part": 1,
       "vid": "DxhklTu8DLM",
@@ -3236,7 +3236,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "15",
+      "p": "33",
       "ep": 10,
       "part": 2,
       "vid": "ySV96GQyQ_8",
@@ -3261,7 +3261,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "07",
+      "p": "25",
       "ep": 10,
       "part": 2,
       "vid": "ySV96GQyQ_8",
@@ -3286,7 +3286,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "29",
+      "p": "16",
       "ep": 10,
       "part": 2,
       "vid": "ySV96GQyQ_8",
@@ -3311,7 +3311,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "22",
+      "p": "36",
       "ep": 10,
       "part": 2,
       "vid": "ySV96GQyQ_8",
@@ -3336,7 +3336,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "16",
+      "p": "21",
       "ep": 10,
       "part": 2,
       "vid": "ySV96GQyQ_8",
@@ -3361,7 +3361,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "25",
+      "p": "04",
       "ep": 10,
       "part": 3,
       "vid": "HlZygkNvlkA",
@@ -3381,7 +3381,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "33",
+      "p": "09",
       "ep": 10,
       "part": 3,
       "vid": "HlZygkNvlkA",
@@ -3406,7 +3406,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "12",
+      "p": "31",
       "ep": 10,
       "part": 3,
       "vid": "HlZygkNvlkA",
@@ -3431,7 +3431,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "23",
+      "p": "08",
       "ep": 10,
       "part": 4,
       "vid": "ev7gpRNvzMA",
@@ -3451,7 +3451,7 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
-      "p": "39",
+      "p": "06",
       "ep": 10,
       "part": 4,
       "vid": "ev7gpRNvzMA",
