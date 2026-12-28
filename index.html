@@ -2094,28 +2094,45 @@
       }
       .player-controls {
         flex-wrap: nowrap;
-        justify-content: flex-start;
-        overflow-x: auto;
-        scrollbar-width: none;
-        gap: 4px;
-        padding-bottom: 2px;
+        justify-content: space-between;
+        overflow-x: visible;
+        gap: 3px;
       }
-      .player-controls::-webkit-scrollbar {
-        display: none;
+      .player-controls .ctrl-btn {
+        flex: 1 1 auto;
+        justify-content: center;
+        padding: 5px 2px;
+        font-size: 9.8px;
+        letter-spacing: -0.02em;
       }
-      .ctrl-btn {
-        padding: 5px 7px;
-        font-size: 10.5px;
+      .now-playing-actions .ctrl-btn {
+        padding: 4px 7px;
+        font-size: 10px;
       }
     }
 
-    /* 대사 속 패턴 하이라이트 (킨포크 톤) */
+    /* 대사 속 패턴 하이라이트 (드라마 포인트컬러 형광펜 20%) */
     .pat-hl {
-      background: transparent;
+      background: color-mix(in srgb, var(--accent, #8B6F56) 20%, transparent);
       color: inherit;
-      border-bottom: 1.5px solid var(--accent, #8B6F56);
-      padding-bottom: 1px;
-      border-radius: 1px;
+      border-bottom: none;
+      padding: 0 3px;
+      border-radius: 4px;
+    }
+
+    .now-playing-text {
+      min-width: 0;
+      flex: 1;
+    }
+    .now-playing-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+    .now-playing-actions .ctrl-btn {
+      padding: 4px 8px;
+      font-size: 10.5px;
     }
 
     /* 작은 화면 점프 시 상단 영상 가림 방지 */
@@ -2300,6 +2317,10 @@
         </div>
         <div class="now-playing-bar">
           <div id="nowPlayingText" class="now-playing-text">재생 중인 장면 없음</div>
+          <div class="now-playing-actions">
+            <button type="button" id="ctrlSizeToggle" class="ctrl-btn">작게</button>
+            <a id="ctrlYoutubeExt" class="ctrl-btn" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">유튜브 ↗</a>
+          </div>
         </div>
         <div class="player-controls">
           <button type="button" id="btnPrevScene" class="ctrl-btn">◂ 이전</button>
@@ -2311,8 +2332,6 @@
           <button type="button" class="ctrl-btn speed-btn" data-rate="0.75">0.75x</button>
           <button type="button" class="ctrl-btn speed-btn" data-rate="0.9">0.9x</button>
           <button type="button" class="ctrl-btn speed-btn active" data-rate="1">1.0x</button>
-          <button type="button" id="ctrlSizeToggle" class="ctrl-btn">작게</button>
-          <a id="ctrlYoutubeExt" class="ctrl-btn" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">유튜브 ↗</a>
         </div>
       </div>
 
