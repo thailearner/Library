@@ -3364,7 +3364,7 @@
       'ม่านมุก', 'แมวน้ำ', 'กอหญ้า', 'แบมบี้', 'สายธาร', 'มิเชล', 'ลลิน',
       'ลัลล์', 'อนิล', 'ไวน์', 'ม่อน', 'เมย์', 'วาฬ', 'แพม', 'พิม',
       'กวี', 'ติ๊ต่าง', 'ภีม', 'เอก', 'ช่า', 'ปลิม', 'มิน', 'แพรว', 'แอร์รี่',
-      'แป้ง', 'ไออุ่น', 'อุ้ม', 'ปริม', 'พราว', 'แจน', 'ไอซ์', 'คิม', 'เจนนี่', 'ลิซ่า'
+      'แป้ง', 'ไออุ่น', 'อุ้ม', 'ปริม', 'พราว', 'แจน', 'ไอซ์', 'คิม', 'เจนนี่', 'ลิซ่า', 'เพียว', 'ลอฟต์', 'แลมป์'
     ].sort((a, b) => b.length - a.length);
 
     const LEADING_VOWELS = new Set(['เ', 'แ', 'โ', 'ใ', 'ไ']);
@@ -3391,7 +3391,9 @@
         // 1) Protected character/proper names: keep intact without inner word chips
         const activeNames = (typeof currentDrama !== 'undefined' && currentDrama && currentDrama.id === 'gap')
           ? PROTECTED_NAMES.concat(['สาม'])
-          : PROTECTED_NAMES;
+          : ((typeof currentDrama !== 'undefined' && currentDrama && currentDrama.id === 'rollercoaster')
+            ? PROTECTED_NAMES.concat(['แอร์'])
+            : PROTECTED_NAMES);
         for (let p = 0; p < activeNames.length; p++) {
           const nm = activeNames[p];
           if (text.startsWith(nm, i)) {
