@@ -123,7 +123,7 @@ window.LIBRARY_CATALOG = [
     "spineH": 98,
     "cover": "./covers/gap.jpg",
     "dataFile": "./data/gap.js",
-    "totalScenes": 60,
-    "totalPatterns": 24
+    "totalScenes": 240,
+    "totalPatterns": 50
   }
 ];
