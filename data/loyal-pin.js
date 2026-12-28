@@ -435,8 +435,8 @@ window.DRAMA_DATA["loyal-pin"] = {
   "patterns": [
     {
       "id": "01",
-      "th": "~กว่า",
-      "roman": "~kwàa",
+      "th": "~กว่า~",
+      "roman": "~kwàa~",
       "ko": "~보다 더 ~해",
       "formula": "형용사/동사 + กว่า (kwàa, ~보다 더) (+ 비교 대상)",
       "nuance": "두 대상의 정도나 마음을 비교해 우위를 나타낼 때 사용."
@@ -515,16 +515,16 @@ window.DRAMA_DATA["loyal-pin"] = {
     },
     {
       "id": "11",
-      "th": "ถ้า~",
-      "roman": "thâa~",
+      "th": "ถ้า~ก็~",
+      "roman": "thâa~kô~",
       "ko": "만약 ~라면",
       "formula": "ถ้า (thâa, 만약) + 조건절 + 결과절",
       "nuance": "일상과 격식 대화 모두에서 가장 자연스럽게 조건이나 가정을 말할 때 사용."
     },
     {
       "id": "12",
-      "th": "ทำไม~ถึง",
-      "roman": "tham-mai~thǔeng",
+      "th": "ทำไม(ถึง)~",
+      "roman": "tham-mai (thǔeng)~",
       "ko": "왜 ~하는 거야? / 어째서 ~해요?",
       "formula": "ทำไม (tham-mai, 왜) + 주어 + ถึง (thǔeng, ~에 이르러) + 동사",
       "nuance": "ถึง (thǔeng)을 함께 넣어 의아함이나 서운한 감정을 담아 이유를 물을 때 사용."
@@ -603,8 +603,8 @@ window.DRAMA_DATA["loyal-pin"] = {
     },
     {
       "id": "22",
-      "th": "อย่า~เลย",
-      "roman": "yàa~loei",
+      "th": "อย่า~",
+      "roman": "yàa~",
       "ko": "제발 ~하지 마 / ~하지 말아요",
       "formula": "อย่า (yàa, ~하지 마라) + 동사 + เลย (loei, 제발/부디)",
       "nuance": "금지 표현 อย่า (yàa) 끝에 เลย (loei)를 붙여 부드럽고 애틋하게 만류할 때 사용."
@@ -627,8 +627,8 @@ window.DRAMA_DATA["loyal-pin"] = {
     },
     {
       "id": "25",
-      "th": "~เถอะ / เถิด",
-      "roman": "~thòe / thòet",
+      "th": "~เถอะ",
+      "roman": "~thòe",
       "ko": "~하자 / ~해요",
       "formula": "동사구 + เถอะ (thòe, ~하자/~해) / เถิด (thòet, [격식어] ~하자/~해)",
       "nuance": "상대에게 권유하거나 달랠 때 쓰며, เถิด (thòet)은 구어 เถอะ (thòe)의 격식·문어체 형태표현."

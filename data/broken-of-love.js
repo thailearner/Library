@@ -215,8 +215,8 @@ window.DRAMA_DATA["broken-of-love"] = {
     },
     {
       "id": "02",
-      "th": "ก็เลย~",
-      "roman": "kô loei~",
+      "th": "~ก็เลย~",
+      "roman": "~kô loei~",
       "ko": "그래서 ~했다",
       "formula": "원인절 + ก็เลย (kô loei, 그래서) + 결과절",
       "nuance": "앞선 이유나 상황 때문에 자연스럽게 이어진 결과를 연결하는 표현."
@@ -239,8 +239,8 @@ window.DRAMA_DATA["broken-of-love"] = {
     },
     {
       "id": "05",
-      "th": "ขอโทษ~",
-      "roman": "khǒo-thôot~",
+      "th": "ขอโทษ(ที่)~",
+      "roman": "khǒo-thôot (thîi)~",
       "ko": "미안해 / 죄송합니다",
       "formula": "ขอโทษ (khǒo-thôot, 미안하다) (+ ที่ + 이유)",
       "nuance": "상대에게 사과하거나 양해를 구할 때 쓰는 표현."
@@ -287,16 +287,16 @@ window.DRAMA_DATA["broken-of-love"] = {
     },
     {
       "id": "11",
-      "th": "ต่อไปนี้",
-      "roman": "tòo-pai-níi",
+      "th": "ต่อจากนี้ / ต่อไปนี้",
+      "roman": "tòo-jàak-níi / tòo-pai-níi",
       "ko": "앞으로는 / 지금부터",
       "formula": "ต่อไปนี้ (tòo-pai-níi, 앞으로는) + 미래/다짐 문장",
       "nuance": "현재를 기점으로 앞으로의 변화나 약속을 선언하는 표현."
     },
     {
       "id": "12",
-      "th": "ต่างหาก",
-      "roman": "tàang-hàak",
+      "th": "~ต่างหาก",
+      "roman": "~tàang-hàak",
       "ko": "오히려 ~인걸",
       "formula": "명사/문장 + ต่างหาก (tàang-hàak, 오히려 ~쪽)",
       "nuance": "상대의 말을 정정하며 진짜 대상이나 이유를 강조하는 표현."
@@ -447,16 +447,16 @@ window.DRAMA_DATA["broken-of-love"] = {
     },
     {
       "id": "31",
-      "th": "เพราะว่า~",
-      "roman": "phró-wâa~",
+      "th": "เพราะ(ว่า)~",
+      "roman": "phró (wâa)~",
       "ko": "왜냐하면 ~이기 때문에",
       "formula": "เพราะว่า (phró-wâa, ~때문에) + 이유절",
       "nuance": "앞선 상황이나 행동의 직접적인 원인을 설명하는 접속 표현."
     },
     {
       "id": "32",
-      "th": "เหมือนกัน",
-      "roman": "mǔean kan",
+      "th": "~เหมือนกัน",
+      "roman": "~mǔean kan",
       "ko": "마찬가지로 / 똑같다",
       "formula": "문장/형용사 + เหมือนกัน (mǔean-kan, 마찬가지로/같다)",
       "nuance": "상대와 같은 감정이나 상태를 공유함을 나타내는 표현."

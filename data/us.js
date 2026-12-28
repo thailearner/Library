@@ -346,8 +346,8 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "03",
-      "th": "กำลัง~(อยู่)",
-      "roman": "kam-lang~(yùu)",
+      "th": "กำลัง~",
+      "roman": "kam-lang~",
       "ko": "지금 ~하는 중이다",
       "formula": "กำลัง + 동사 + (อยู่) (gam-lang + V + (yùu))",
       "nuance": ""
@@ -434,8 +434,8 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "14",
-      "th": "ถึง(แม้)~ก็~",
-      "roman": "thǔeng(máe)~kô~",
+      "th": "ถึง~ก็~",
+      "roman": "thǔeng~kô~",
       "ko": "비록 ~라도 ~하다",
       "formula": "ถึง(แม้) + A + ก็ + B (thʉ̌ng(mɛ́ɛ) + A + gɔ̂ɔ + B)",
       "nuance": ""
@@ -450,16 +450,16 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "16",
-      "th": "ถ้า~(ก็)~",
-      "roman": "thâa~(kô)~",
+      "th": "ถ้า~ก็~",
+      "roman": "thâa~kô~",
       "ko": "만약 ~라면 ~하다",
       "formula": "ถ้า + 조건 + (ก็) + 결과 (thâa + 조건 + (gɔ̂ɔ) + 결과)",
       "nuance": ""
     },
     {
       "id": "17",
-      "th": "~ทำให้~",
-      "roman": "~tham hâi~",
+      "th": "ทำให้~",
+      "roman": "tham hâi~",
       "ko": "~를 ~하게 만들다",
       "formula": "A + ทำให้ + B + 동사/형용사 (A + tham-hâi + B + V/Adj)",
       "nuance": ""
@@ -498,8 +498,8 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "22",
-      "th": "ลอง~ดู(สิ)",
-      "roman": "loong~duu (sì)",
+      "th": "ลอง~ดู",
+      "roman": "loong~duu",
       "ko": "한번 ~해 봐",
       "formula": "ลอง + 동사 + ดู(สิ) (lɔɔng + V + duu (sì))",
       "nuance": ""
@@ -538,8 +538,8 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "27",
-      "th": "อย่า~(เพิ่ง)~",
-      "roman": "yàa~(phôeng)~",
+      "th": "อย่า~",
+      "roman": "yàa~",
       "ko": "~하지 마 / 아직 ~하지 마",
       "formula": "อย่า + (เพิ่ง) + 동사 (yàa + (phə̂ng) + V)",
       "nuance": ""
@@ -554,8 +554,8 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "29",
-      "th": "~เกินไป / ไป(หน่อย)",
-      "roman": "~koen pai / pai (nòi)",
+      "th": "~เกินไป / ~ไปหน่อย",
+      "roman": "~koen pai / ~pai nòi",
       "ko": "너무 ~하다 / 조금 지나치다",
       "formula": "형용사/부사 + เกินไป / ไป(หน่อย) (Adj/Adv + gəən-bpai / bpai (nɔ̀i))",
       "nuance": ""
@@ -578,8 +578,8 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "32",
-      "th": "~เพราะ(ว่า)~",
-      "roman": "~phró(wâa)~",
+      "th": "เพราะ(ว่า)~",
+      "roman": "phró (wâa)~",
       "ko": "~때문에 ~하다",
       "formula": "결과 + เพราะ(ว่า) + 이유 (결과 + phrɔ́(wâa) + 이유)",
       "nuance": ""
@@ -610,8 +610,8 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "36",
-      "th": "~ได้ / ได้ไหม",
-      "roman": "~dâi / dâi mǎi",
+      "th": "~ได้ไหม",
+      "roman": "~dâi mǎi",
       "ko": "~할 수 있다 / ~해도 될까?",
       "formula": "동사 + (목적어) + ได้ / ได้ไหม (V + (O) + dâi / dâi mǎi)",
       "nuance": ""
@@ -642,8 +642,8 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "40",
-      "th": "~ไว้",
-      "roman": "~wái",
+      "th": "~ไว้ / ~ก่อน",
+      "roman": "~wái / ~kòon",
       "ko": "~해 두다",
       "formula": "동사 + ไว้ (V + wái)",
       "nuance": ""

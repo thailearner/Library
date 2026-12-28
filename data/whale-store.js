@@ -281,7 +281,7 @@ window.DRAMA_DATA["whale-store"] = {
     {
       "id": "01",
       "th": "~กันมั้ย / ~ดีมั้ย",
-      "roman": "~kan mái / ~di mái",
+      "roman": "~kan mái / ~dii mái",
       "ko": "같이 ~할까? / ~하는 게 어때?",
       "formula": "동사 + กันมั้ย (kan mái) / ดีมั้ย (di mái)",
       "nuance": ""
@@ -312,8 +312,8 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "05",
-      "th": "~ก่อน",
-      "roman": "~kòn",
+      "th": "~ไว้ / ~ก่อน",
+      "roman": "~wái / ~kòon",
       "ko": "먼저 ~해 / 일단 ~해",
       "formula": "동사 + ก่อน (kòn) / ไปก่อน (pai kòn)",
       "nuance": ""
@@ -321,7 +321,7 @@ window.DRAMA_DATA["whale-store"] = {
     {
       "id": "06",
       "th": "คิดว่า~",
-      "roman": "khít wâ~",
+      "roman": "khít wâa~",
       "ko": "~라고 생각해",
       "formula": "คิดว่า (khít wâ) + 절",
       "nuance": ""
@@ -329,7 +329,7 @@ window.DRAMA_DATA["whale-store"] = {
     {
       "id": "07",
       "th": "~จะตาย / โคตร~",
-      "roman": "~jà tai / khôt~",
+      "roman": "~jà taai / khôot~",
       "ko": "엄청 ~해 / 진짜 ~해",
       "formula": "형용사 + จะตาย (chà tai) / โคตร (khôt) + 형용사",
       "nuance": ""
@@ -352,8 +352,8 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "10",
-      "th": "ต่อให้~ / ถึงแม้ว่า~",
-      "roman": "tòo hâi~ / thǔeng máe wâa~",
+      "th": "ต่อให้~ก็~",
+      "roman": "tòo hâi~kô~",
       "ko": "설령 ~하더라도 / 비록 ~하지만",
       "formula": "ต่อให้ (tò hâi) / ถึงแม้ว่า (thǔeng máe wâ) + 절 + แต่ (tàe) + 절",
       "nuance": ""
@@ -376,8 +376,8 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "13",
-      "th": "ทำไมถึง~",
-      "roman": "tham-mai thǔeng~",
+      "th": "ทำไม(ถึง)~",
+      "roman": "tham-mai (thǔeng)~",
       "ko": "왜 ~해? / 어째서 ~하는 거야?",
       "formula": "ทำไม (tham-mai) + (ถึง thǔeng) + 주어/동사",
       "nuance": ""
@@ -401,15 +401,15 @@ window.DRAMA_DATA["whale-store"] = {
     {
       "id": "16",
       "th": "พอ~ก็~",
-      "roman": "pho~kô~",
+      "roman": "phoo~kô~",
       "ko": "~하자마자 / ~하니까 바로",
       "formula": "พอ (pho) + 사건 + ก็ (kô) + 결과",
       "nuance": ""
     },
     {
       "id": "17",
-      "th": "~ยังไง / ได้ยังไง",
-      "roman": "~yang-ngai / dâi yang-ngai",
+      "th": "~ยังไง / ~ได้ยังไง",
+      "roman": "~yang-ngai / ~dâi yang-ngai",
       "ko": "어떻게 ~해? / 어떻게 ~할 수 있어?",
       "formula": "동사 + ยังไง (yang-ngai) / ได้ยังไง (dâi yang-ngai)",
       "nuance": ""
@@ -480,8 +480,8 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "26",
-      "th": "เคย~ / ไม่เคย~",
-      "roman": "khoei~ / mâi khoei~",
+      "th": "เคย / ไม่เคย~",
+      "roman": "khoei / mâi khoei~",
       "ko": "~한 적 있어 / ~한 적 없어",
       "formula": "(ไม่ mâi) เคย (khoei) + 동사",
       "nuance": ""
@@ -536,24 +536,24 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "33",
-      "th": "~ใช่มั้ย",
-      "roman": "~châi mái",
+      "th": "~ใช่ไหม / ใช่ป่ะ",
+      "roman": "~châi mǎi / châi pà",
       "ko": "~맞지? / ~그렇지?",
       "formula": "문장 + ใช่ไหม (châi mǎi) / ใช่มั้ย (châi mái)",
       "nuance": ""
     },
     {
       "id": "34",
-      "th": "ให้~",
-      "roman": "hâi~",
+      "th": "~ให้~",
+      "roman": "~hâi~",
       "ko": "~하게 하다 / ~에게 ~해 주다",
       "formula": "동사 + ให้ (hâi) / ทำให้ (tham hâi) + 대상 + 동사",
       "nuance": ""
     },
     {
       "id": "35",
-      "th": "~ได้มั้ย",
-      "roman": "~dâi mái",
+      "th": "~ได้ไหม",
+      "roman": "~dâi mǎi",
       "ko": "~할 수 있어? / ~해도 돼?",
       "formula": "동사 + ได้มั้ย (dâi mái) / ได้หรือเปล่า (dâi rǔe plào)",
       "nuance": ""
@@ -592,8 +592,8 @@ window.DRAMA_DATA["whale-store"] = {
     },
     {
       "id": "40",
-      "th": "ไม่ได้~(หรอก / สักหน่อย)",
-      "roman": "mâi dâi~(ròk / sàk nòi)",
+      "th": "ไม่ได้~",
+      "roman": "mâi dâi~",
       "ko": "~한 게 아니야 / ~도 아니잖아",
       "formula": "ไม่ได้ (mâi dâi) + 동사 + (หรอก ròk / สักหน่อย sàk nòi)",
       "nuance": ""

@@ -296,16 +296,16 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
     },
     {
       "id": "03",
-      "th": "ขอ~หน่อย / ขอ~",
-      "roman": "khǒo~(nòi)",
+      "th": "ขอ~หน่อย(ได้ไหม)",
+      "roman": "khǒo~nòi (dâi mǎi)",
       "ko": "~ 좀 부탁해 / ~해도 될까",
       "formula": "ขอ (khɔ̌ɔ) + 명사/동사 + (หน่อย)",
       "nuance": "정중한 요청·청유 표현."
     },
     {
       "id": "04",
-      "th": "ขอโทษ(นะ / ที่)~",
-      "roman": "khǒo-thôot (ná / thîi)~",
+      "th": "ขอโทษ(ที่)~",
+      "roman": "khǒo-thôot (thîi)~",
       "ko": "미안해 / ~해서 미안해",
       "formula": "ขอโทษ + นะ / ที่ + 절",
       "nuance": "사과 및 유감 표현."
@@ -320,8 +320,8 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
     },
     {
       "id": "06",
-      "th": "~จะตาย / ~จัง",
-      "roman": "~jà taai / ~jang",
+      "th": "~จะตาย / โคตร~",
+      "roman": "~jà taai / khôot~",
       "ko": "엄청 ~해 / 정말 ~하네",
       "formula": "형용사 + จะตาย / จัง",
       "nuance": "구어체 강한 감탄·강조 표현."
@@ -344,8 +344,8 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
     },
     {
       "id": "09",
-      "th": "ต่อให้~ / ถึงแม้ว่า~",
-      "roman": "tòo hâi~ / thǔeng máe wâa~",
+      "th": "ต่อให้~ก็~",
+      "roman": "tòo hâi~kô~",
       "ko": "설령 ~하더라도 / 비록 ~하지만",
       "formula": "ต่อให้ / ถึงแม้ว่า + 양보절 + ก็ + 주절",
       "nuance": "강한 양보 및 변치 않는 결심 표현."
@@ -424,8 +424,8 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
     },
     {
       "id": "19",
-      "th": "อยาก(จะ)~",
-      "roman": "yàak (jà)~",
+      "th": "อยาก~",
+      "roman": "yàak~",
       "ko": "~하고 싶어",
       "formula": "อยาก(จะ) (yàak jà) + 동사",
       "nuance": "희망·바람·의지 표현 조동사."
@@ -456,16 +456,16 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
     },
     {
       "id": "23",
-      "th": "~เกินไป",
-      "roman": "~koen pai",
+      "th": "~เกินไป / ~ไปหน่อย",
+      "roman": "~koen pai / ~pai nòi",
       "ko": "너무 ~하다 / 지나치다",
       "formula": "형용사/부사 + เกินไป (gəən-bpai)",
       "nuance": "정도 과도함 지적 표현."
     },
     {
       "id": "24",
-      "th": "เดี๋ยว~ให้ / เดี๋ยว~",
-      "roman": "dǐao~(hâi)",
+      "th": "เดี๋ยว~ให้",
+      "roman": "dǐao~hâi",
       "ko": "내가 금방 ~해 줄게 / 이따가 ~할게",
       "formula": "เดี๋ยว (dǐao) + 주어 + 동사 + (ให้)",
       "nuance": "즉각적 행동·도움·배려 제안 표현."
@@ -496,8 +496,8 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
     },
     {
       "id": "29",
-      "th": "~แล้ว (นะ / ล่ะ)",
-      "roman": "~láeo (ná / lâ)",
+      "th": "~แล้ว",
+      "roman": "~láeo",
       "ko": "이미 ~했어 / 이제 ~이야",
       "formula": "동사/형용사 + แล้ว (lɛ́ɛo)",
       "nuance": "완료 또는 상태 변화 표지."
@@ -520,8 +520,8 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
     },
     {
       "id": "32",
-      "th": "~ได้ไหม / ~มั้ย",
-      "roman": "~dâi mǎi / ~mǎi",
+      "th": "~ได้ไหม",
+      "roman": "~dâi mǎi",
       "ko": "~할래? / ~할 수 있어?",
       "formula": "동사 + ได้ไหม / มั้ย",
       "nuance": "의향·가능 여부 질문 및 가벼운 제안."
@@ -552,8 +552,8 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
     },
     {
       "id": "36",
-      "th": "ไม่อยาก(ให้)~",
-      "roman": "mâi yàak (hâi)~",
+      "th": "ไม่อยาก~",
+      "roman": "mâi yàak~",
       "ko": "~하고 싶지 않아 / ~하게 두기 싫어",
       "formula": "ไม่อยาก(ให้) + 동사",
       "nuance": "거부·회피 및 상대 걱정 표현."
@@ -568,8 +568,8 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
     },
     {
       "id": "38",
-      "th": "ไม่เป็นไร~",
-      "roman": "mâi pen rai~",
+      "th": "ไม่เป็นไร",
+      "roman": "mâi pen rai",
       "ko": "괜찮아 ~",
       "formula": "ไม่เป็นไร (mâi bpen rai) + 문장",
       "nuance": "위로·수용 및 부담 완화 표현."
