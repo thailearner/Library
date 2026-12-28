@@ -5872,7 +5872,7 @@ window.DRAMA_DATA["gap"] = {
       "note": ""
     },
     {
-      "p": "19",
+      "p": "18",
       "ep": 11,
       "part": 1,
       "vid": "7lJaCtesA7w",
@@ -6827,7 +6827,7 @@ window.DRAMA_DATA["gap"] = {
       "note": ""
     },
     {
-      "p": "40",
+      "p": "43",
       "ep": 12,
       "part": 1,
       "vid": "O3EfuIRVOdA",

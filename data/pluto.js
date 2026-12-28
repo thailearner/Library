@@ -1232,7 +1232,7 @@ window.DRAMA_DATA["pluto"] = {
     },
     {
       "id": "PL086",
-      "p": "09",
+      "p": "08",
       "ep": 2,
       "part": 2,
       "vid": "YHIlgMAROUo",
