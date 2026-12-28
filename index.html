@@ -1954,6 +1954,88 @@
     }
     .gs-clear.visible { display: inline-flex; }
     .gs-meta { margin-top: 7px; font-size: 11px; color: var(--lib-muted); }
+    .ph-filter-row {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 2px 0 8px;
+      margin-bottom: 6px;
+      scrollbar-width: none;
+    }
+    .ph-filter-row::-webkit-scrollbar { display: none; }
+    .ph-chip {
+      flex: 0 0 auto;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--paper-rule, #D8D1C5);
+      background: transparent;
+      color: var(--ink-muted, #6E675F);
+      font-size: 12px;
+      font-family: inherit;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .ph-chip.active {
+      background: var(--ink, #2B2825);
+      color: #F2EFE9;
+      border-color: var(--ink, #2B2825);
+    }
+    .ph-item {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--paper-rule, #DED7CB);
+      border-radius: 10px;
+      background: rgba(255,255,255,0.6);
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .ph-item:hover { background: #FFFFFF; }
+    .ph-item-top {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .ph-drama-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: #ECE7DE;
+      color: #4A443E;
+    }
+    .ph-num {
+      font-size: 11px;
+      font-weight: 600;
+      color: #8A8177;
+    }
+    .ph-th {
+      font-family: 'Sarabun', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: #2B2825;
+    }
+    .ph-roman {
+      font-size: 12px;
+      color: #7A7269;
+    }
+    .ph-ko {
+      font-size: 12.5px;
+      color: #554F48;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .ph-cnt {
+      font-size: 11px;
+      color: #8A8177;
+      white-space: nowrap;
+    }
+
     .gs-results {
       margin-top: 9px; max-height: 340px; overflow-y: auto;
       display: flex; flex-direction: column; gap: 7px;
@@ -1988,6 +2070,7 @@
           <span class="lib-brand-ko">시청각자료실</span>
         </button>
         <div class="lib-topbar-actions">
+          <button type="button" id="btnTogglePatternHub" class="lib-search-btn" aria-expanded="false">패턴 모아보기</button>
           <button type="button" id="btnToggleGlobalSearch" class="lib-search-btn" aria-expanded="false">통합검색</button>
           <button type="button" id="btnOpenBackup" class="lib-backup-btn">기록 백업</button>
         </div>
@@ -2000,6 +2083,16 @@
         </div>
         <div id="globalSearchMeta" class="gs-meta"></div>
         <div id="globalSearchResults" class="gs-results"></div>
+      </div>
+
+      <div id="patternHubPanel" class="global-search-panel is-hidden">
+        <div class="gs-input-row">
+          <input id="patternHubInput" class="gs-input" type="search" autocomplete="off" placeholder="전 작품 패턴 태국어 · 병음 · 한국어 필터">
+          <button id="patternHubClear" class="gs-clear" type="button" aria-label="지우기">×</button>
+        </div>
+        <div id="patternHubDramas" class="ph-filter-row"></div>
+        <div id="patternHubMeta" class="gs-meta"></div>
+        <div id="patternHubResults" class="gs-results"></div>
       </div>
 
       <div class="lib-editorial-strip">
@@ -4008,6 +4101,164 @@
 
       input.addEventListener('input', e => runGlobalSearch(e.target.value));
       clearBtn.addEventListener('click', () => { input.value = ''; runGlobalSearch(''); input.focus(); });
+    })();
+
+    // ==================== 서재 홈 패턴만 모아보기 ====================
+    (function initPatternHub() {
+      const btn = $('btnTogglePatternHub');
+      const panel = $('patternHubPanel');
+      const input = $('patternHubInput');
+      const clearBtn = $('patternHubClear');
+      const dramasEl = $('patternHubDramas');
+      const metaEl = $('patternHubMeta');
+      const resEl = $('patternHubResults');
+      if (!btn || !panel) return;
+
+      let allPatterns = null;
+      let loading = false;
+      let selectedDramaId = 'ALL';
+
+      function stripTone(s) {
+        return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      }
+
+      async function ensurePatternsLoaded() {
+        if (allPatterns) return allPatterns;
+        if (loading) return null;
+        loading = true;
+        metaEl.textContent = '전 작품 패턴 불러오는 중...';
+        const results = await Promise.allSettled(CATALOG.map(c => loadDramaData(c.id)));
+        const list = [];
+        results.forEach((r, idx) => {
+          if (r.status !== 'fulfilled' || !r.value) return;
+          const d = r.value;
+          const c = CATALOG[idx];
+          const countMap = {};
+          (d.scenes || []).forEach(s => {
+            countMap[s.p] = (countMap[s.p] || 0) + 1;
+          });
+          (d.patterns || []).forEach(p => {
+            list.push({
+              dramaId: c.id,
+              dramaTitle: c.titleEn,
+              pattern: p,
+              sceneCount: countMap[p.id] || 0,
+              hay: (p.th + ' ' + stripTone(p.roman) + ' ' + p.ko + ' ' + c.titleEn).toLowerCase()
+            });
+          });
+        });
+        list.sort((a, b) => {
+          const ta = (a.pattern.th.match(/[\u0E00-\u0E7F]+/g) || []).join('');
+          const tb = (b.pattern.th.match(/[\u0E00-\u0E7F]+/g) || []).join('');
+          return ta.localeCompare(tb, 'th') || a.dramaTitle.localeCompare(b.dramaTitle);
+        });
+        allPatterns = list;
+        loading = false;
+        return allPatterns;
+      }
+
+      function renderDramaChips() {
+        const chips = [{ id: 'ALL', label: '전체 (' + CATALOG.length + ')' }].concat(
+          CATALOG.map(c => ({ id: c.id, label: c.titleEn }))
+        );
+        dramasEl.innerHTML = chips.map(ch =>
+          '<button type="button" class="ph-chip' + (selectedDramaId === ch.id ? ' active' : '') + '" data-did="' + escHtml(ch.id) + '">' + escHtml(ch.label) + '</button>'
+        ).join('');
+        dramasEl.querySelectorAll('.ph-chip').forEach(b => {
+          b.addEventListener('click', () => {
+            selectedDramaId = b.dataset.did;
+            renderDramaChips();
+            renderPatternHub(input.value);
+          });
+        });
+      }
+
+      async function renderPatternHub(rawQ) {
+        const q = (rawQ || '').trim();
+        clearBtn.classList.toggle('visible', q.length > 0);
+        const list = await ensurePatternsLoaded();
+        if (!list) return;
+        const qLow = q.toLowerCase();
+        const qNorm = stripTone(q);
+        const hits = list.filter(item => {
+          if (selectedDramaId !== 'ALL' && item.dramaId !== selectedDramaId) return false;
+          if (!q) return true;
+          return item.hay.includes(qLow) || item.hay.includes(qNorm);
+        });
+        metaEl.textContent = '총 ' + hits.length + '개 패턴';
+        if (!hits.length) {
+          resEl.innerHTML = '<div class="empty-state">조건에 맞는 패턴이 없습니다.</div>';
+          return;
+        }
+        const frag = document.createDocumentFragment();
+        hits.forEach(item => {
+          const p = item.pattern;
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'ph-item';
+          b.innerHTML =
+            '<div class="ph-item-top">' +
+              '<span class="ph-drama-tag">' + escHtml(item.dramaTitle) + '</span>' +
+              '<span class="ph-num">' + escHtml(p.id) + '</span>' +
+              '<span class="ph-th">' + escHtml(p.th) + '</span>' +
+              '<span class="ph-roman">' + escHtml(p.roman) + '</span>' +
+            '</div>' +
+            '<div class="ph-ko">' +
+              '<span>' + escHtml(p.ko) + '</span>' +
+              '<span class="ph-cnt">' + item.sceneCount + '개 장면</span>' +
+            '</div>';
+          b.addEventListener('click', async () => {
+            try {
+              const drama = await loadDramaData(item.dramaId);
+              setActiveDrama(drama);
+              panel.classList.add('is-hidden');
+              btn.classList.remove('is-open');
+              btn.setAttribute('aria-expanded', 'false');
+              navigateTo({ view: 'study', dramaId: drama.id, tab: 'patterns', patternId: p.id, pairId: 'ALL', workId: 'ALL' }, true);
+            } catch (e) {}
+          });
+          frag.appendChild(b);
+        });
+        resEl.innerHTML = '';
+        resEl.appendChild(frag);
+      }
+
+      btn.addEventListener('click', () => {
+        const gsPanel = $('globalSearchPanel');
+        const gsBtn = $('btnToggleGlobalSearch');
+        if (gsPanel && !gsPanel.classList.contains('is-hidden')) {
+          gsPanel.classList.add('is-hidden');
+          if (gsBtn) {
+            gsBtn.classList.remove('is-open');
+            gsBtn.setAttribute('aria-expanded', 'false');
+          }
+        }
+        const isHidden = panel.classList.toggle('is-hidden');
+        btn.classList.toggle('is-open', !isHidden);
+        btn.setAttribute('aria-expanded', String(!isHidden));
+        if (!isHidden) {
+          renderDramaChips();
+          renderPatternHub(input.value);
+          input.focus();
+        } else {
+          input.value = '';
+          resEl.innerHTML = '';
+          clearBtn.classList.remove('visible');
+        }
+      });
+
+      let phDebounce = null;
+      input.addEventListener('input', e => {
+        clearBtn.classList.toggle('visible', e.target.value.length > 0);
+        clearTimeout(phDebounce);
+        phDebounce = setTimeout(() => renderPatternHub(e.target.value), 180);
+      });
+      clearBtn.addEventListener('click', () => {
+        clearTimeout(phDebounce);
+        input.value = '';
+        renderPatternHub('');
+        input.focus();
+      });
     })();
   </script>
 </body>
