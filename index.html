@@ -2272,6 +2272,18 @@
   </style>
 </head>
 <body>
+  <div id="wordDictPopup" class="dict-popup is-hidden" role="dialog" aria-label="단어 사전 팝업">
+    <div class="dict-pop-head">
+      <div class="dict-pop-th" id="dictPopTh"></div>
+      <div class="dict-pop-actions">
+        <button type="button" id="dictPopSpeak" class="dict-pop-btn">🔊 듣기</button>
+        <button type="button" id="dictPopClose" class="dict-pop-btn">닫기</button>
+      </div>
+    </div>
+    <div class="dict-pop-meta" id="dictPopMeta"></div>
+    <div class="dict-pop-mean" id="dictPopMean"></div>
+    <div class="dict-pop-parts" id="dictPopParts"></div>
+  </div>
   <main class="app-shell">
     <!-- ==================== 1. LIBRARY 서재 메인 (Kinfolk Editorial) ==================== -->
     <section id="libraryView" aria-label="시청각자료실 메인">
@@ -4734,17 +4746,5 @@
       });
     })();
   </script>
-  <div id="wordDictPopup" class="dict-popup is-hidden" role="dialog" aria-label="단어 사전 팝업">
-    <div class="dict-pop-head">
-      <div class="dict-pop-th" id="dictPopTh"></div>
-      <div class="dict-pop-actions">
-        <button type="button" id="dictPopSpeak" class="dict-pop-btn">🔊 듣기</button>
-        <button type="button" id="dictPopClose" class="dict-pop-btn">닫기</button>
-      </div>
-    </div>
-    <div class="dict-pop-meta" id="dictPopMeta"></div>
-    <div class="dict-pop-mean" id="dictPopMean"></div>
-    <div class="dict-pop-parts" id="dictPopParts"></div>
-  </div>
 </body>
 </html>
