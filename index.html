@@ -3364,14 +3364,17 @@
       'ม่านมุก', 'แมวน้ำ', 'กอหญ้า', 'แบมบี้', 'สายธาร', 'มิเชล', 'ลลิน',
       'ลัลล์', 'อนิล', 'ไวน์', 'ม่อน', 'เมย์', 'วาฬ', 'แพม', 'พิม',
       'กวี', 'ติ๊ต่าง', 'ภีม', 'เอก', 'ช่า', 'ปลิม', 'มิน', 'แพรว', 'แอร์รี่',
-      'แป้ง', 'ไออุ่น', 'อุ้ม', 'ปริม', 'พราว', 'แจน', 'ไอซ์', 'คิม', 'เจนนี่', 'ลิซ่า', 'เพียว', 'ลอฟต์', 'แลมป์'
+      'แป้ง', 'ไออุ่น', 'อุ้ม', 'ปริม', 'พราว', 'แจน', 'ไอซ์', 'คิม', 'เจนนี่', 'ลิซ่า', 'เพียว', 'ลอฟต์', 'แลมป์',
+      'ดอกรัก', 'ใบปอ', 'คริส', 'วุ้นเส้น', 'หม่อมย่า', 'หม่อมบอส', 'จิม', 'นพ', 'ยูกิ',
+      'ปริก', 'ตำหนักบัว', 'ตำหนักสน', 'แครอน', 'ดาวพลูโต', 'พลูโต',
+      'พี่กร', 'อลิสา', 'เจ๊เฟิร์น', 'พี่กุ้ง', 'พี่ปิ่น', 'เม้าส์มาร์ท'
     ].sort((a, b) => b.length - a.length);
 
     const LEADING_VOWELS = new Set(['เ', 'แ', 'โ', 'ใ', 'ไ']);
 
     function isGoodThaiBoundary(text, i, j) {
       // Prevent slicing right before a trailing Thai vowel/tone mark or leaving a stray leading vowel
-      if (j < text.length && /[\u0E30-\u0E4E]/.test(text[j])) return false;
+      if (j < text.length && /[\u0E30-\u0E3A\u0E45\u0E47-\u0E4E]/.test(text[j])) return false;
       if (i > 0 && LEADING_VOWELS.has(text[i - 1])) return false;
       return true;
     }
@@ -3389,15 +3392,19 @@
         let bestKind = 'plain';
 
         // 1) Protected character/proper names: keep intact without inner word chips
-        const activeNames = (typeof currentDrama !== 'undefined' && currentDrama && currentDrama.id === 'gap')
-          ? PROTECTED_NAMES.concat(['สาม'])
-          : ((typeof currentDrama !== 'undefined' && currentDrama && currentDrama.id === 'rollercoaster')
-            ? PROTECTED_NAMES.concat(['แอร์'])
-            : PROTECTED_NAMES);
+        const DRAMA_EXTRA_NAMES = {
+          'gap': ['สาม'],
+          'rollercoaster': ['แอร์'],
+          'pluto': ['ไอ'],
+          'kapook-ciize': ['พิมพ์', 'แตงกวา', 'ซี']
+        };
+        const extraNm = (typeof currentDrama !== 'undefined' && currentDrama && DRAMA_EXTRA_NAMES[currentDrama.id]) || null;
+        const activeNames = extraNm ? PROTECTED_NAMES.concat(extraNm) : PROTECTED_NAMES;
         for (let p = 0; p < activeNames.length; p++) {
           const nm = activeNames[p];
           if (text.startsWith(nm, i)) {
             const j = i + nm.length;
+            if (!isGoodThaiBoundary(text, i, j)) continue;
             const sc = nm.length * 3 + 4 + dpScore[j];
             if (sc > bestScore) {
               bestScore = sc;
