@@ -125,5 +125,22 @@ window.LIBRARY_CATALOG = [
     "dataFile": "./data/gap.js",
     "totalScenes": 240,
     "totalPatterns": 50
+  },
+  {
+    "id": "broken-of-love",
+    "titleEn": "Broken of Love",
+    "spineTitle": "Broken of Love",
+    "titleTh": "หัวใจช้ำรัก",
+    "shelf": 3,
+    "slot": 5,
+    "spineColor": "#423838",
+    "spineBg": "linear-gradient(90deg, #2E2626 0%, #524646 28%, #423838 82%, #292222 100%)",
+    "spineTextColor": "#F7F3EE",
+    "spineW": 20,
+    "spineH": 98,
+    "cover": "./covers/broken-of-love.jpg",
+    "dataFile": "./data/broken-of-love.js",
+    "totalScenes": 148,
+    "totalPatterns": 45
   }
 ];
