@@ -934,7 +934,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 161,
       "spk": "메이",
       "th": "งั้นเดี๋ยวเมย์เล่านิทานให้ฟัง",
-      "roman": "ngán dǐao May lâo ní-thaan hâi fang",
+      "roman": "ngán dǐao May lâo níi-thaan hâi fang",
       "ko": "그럼 메이가 동화 들려줄게.",
       "vocab": [
         [
@@ -1964,7 +1964,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 717,
       "spk": "메이",
       "th": "เหมือนกำลังอ่านนิยายอยู่เลย",
-      "roman": "mǔean kam-lang àan ní-yaai yùu loei",
+      "roman": "mǔean kam-lang àan níi-yaai yùu loei",
       "ko": "마치 소설 읽고 있는 것 같아.",
       "vocab": [
         [
@@ -3484,7 +3484,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 109,
       "spk": "메이",
       "th": "เมย์ชอบนิยายของไอ เมย์ก็เลยมาขอลายเซ็น",
-      "roman": "May chôop ní-yaai khǒong Ai, May kô loei maa khǒo laai-sen",
+      "roman": "May chôop níi-yaai khǒong Ai, May kô loei maa khǒo laai-sen",
       "ko": "메이는 아이의 소설을 좋아하니까 그래서 사인받으러 왔지.",
       "vocab": [
         [
@@ -3619,7 +3619,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 301,
       "spk": "아이운 (독백)",
       "th": "ฉันกำลังเริ่มเขียนนิยายเรื่องใหม่ เช่นเดียวกับที่ชีวิตทุกคนกำลังจะเริ่มต้นสิ่งใหม่",
-      "roman": "chǎn kam-lang rôem khǐan ní-yaai rûeang mài, chên diao kàp thîi chii-wít thúk khon kam-lang jà rôem-tôn sìng mài",
+      "roman": "chǎn kam-lang rôem khǐan níi-yaai rûeang mài, chên diao kàp thîi chii-wít thúk khon kam-lang jà rôem-tôn sìng mài",
       "ko": "난 새로운 소설을 쓰기 시작했다. 모두의 삶이 새로운 시작을 맞이하는 것처럼.",
       "vocab": [
         [
@@ -3704,7 +3704,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 448,
       "spk": "메이",
       "th": "ที่ไอตั้งชื่อนิยายว่า You're My Charon หมายถึงอะไรเหรอ",
-      "roman": "thîi Ai tâng chûe ní-yaai wâa You're My Charon mǎai-thǔeng à-rai rǒe",
+      "roman": "thîi Ai tâng chûe níi-yaai wâa You're My Charon mǎai-thǔeng à-rai rǒe",
       "ko": "아이가 소설 제목을 'You're My Charon'이라고 지은 건 무슨 뜻이야?",
       "vocab": [
         [

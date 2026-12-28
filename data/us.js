@@ -1339,7 +1339,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 120,
       "spk": "독락 → 팸",
       "th": "รักคิดว่ากลิ่นวานิลลามันช่วยทำให้เราผ่อนคลายได้",
-      "roman": "rák khít wâa klìn waa-ní-laa man chûai tham-hâi rao phòn-khlaai dâi",
+      "roman": "rák khít wâa klìn waa-níi-laa man chûai tham-hâi rao phòn-khlaai dâi",
       "ko": "바닐라 향이 마음을 편안하게 풀어 주는 데 도움이 되는 것 같아요.",
       "vocab": [
         [

@@ -495,14 +495,6 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "nuance": "최소 조건 제시 및 선 긋기 표현."
     },
     {
-      "id": "28",
-      "th": "แต่(ว่า)~",
-      "roman": "tàe (wâa)~",
-      "ko": "하지만 / 그런데",
-      "formula": "แต่(ว่า) (dtɛ̀ɛ wâa) + 절",
-      "nuance": "앞 내용을 수용한 뒤 반론·전환 연결."
-    },
-    {
       "id": "29",
       "th": "~แล้ว (นะ / ล่ะ)",
       "roman": "~láeo (ná / lâ)",

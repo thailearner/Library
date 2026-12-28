@@ -924,7 +924,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 175,
       "spk": "아닌",
       "th": "คุณปิ่นยังคงเก็บกังหันลมกระดาษนี้อยู่อีกรึ",
-      "roman": "khun pìn yang khong kèp kang-hǎn-lom krà-dàat níi yùu ìik rú",
+      "roman": "khun pìn yang khong kèp kang-hǎn-lom krà-dàat níi yùu ìik rúu",
       "ko": "쿤 핀, 이 종이 바람개비 아직도 가지고 있는 거야?",
       "vocab": [
         [

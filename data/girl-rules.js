@@ -3945,7 +3945,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 1054,
       "spk": "프림 → 민",
       "th": "ไม่ได้ว่ะมึง กูรับงานนี้ไม่ได้จริงๆ มึงก็เห็นไงว่าเกิดอะไรขึ้นกับแบมบี้",
-      "roman": "mâi dâi wâ mueng, kuu ráp ngaan níi mâi dâi jing-jing, mueng kô hěn ngai wâa kòet à-rai khûen kàp baem-bîi",
+      "roman": "mâi dâi wâa mueng, kuu ráp ngaan níi mâi dâi jing-jing, mueng kô hěn ngai wâa kòet à-rai khûen kàp baem-bîi",
       "ko": "안 돼, 나 이 일 진짜 못 맡아. 밤비한테 무슨 일 있었는지 너도 봤잖아.",
       "vocab": [
         [
@@ -4645,7 +4645,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 34,
       "spk": "제앤(결혼식 연설)",
       "th": "กูไม่เคยคิดเลยว่ากูจะมีงานแต่งเป็นของตัวเองว่ะ",
-      "roman": "kuu mâi khoei khít loei wâa kuu jà mii ngaan-tàeng pen khǒong tua-eeng wâ",
+      "roman": "kuu mâi khoei khít loei wâa kuu jà mii ngaan-tàeng pen khǒong tua-eeng wâa",
       "ko": "내가 내 결혼식을 올리게 될 거라곤 한 번도 생각해 본 적 없어.",
       "vocab": [
         [
