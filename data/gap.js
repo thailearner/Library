@@ -4799,7 +4799,7 @@ window.DRAMA_DATA["gap"] = {
         ],
         [
           "ค่อย",
-          "khôi",
+          "khôoi",
           "그때 가서 ~하다"
         ]
       ],
@@ -5464,7 +5464,7 @@ window.DRAMA_DATA["gap"] = {
         ],
         [
           "น่าน้อยใจ",
-          "nâa nói-jai",
+          "nâa nóoi-jai",
           "서운하다"
         ]
       ],

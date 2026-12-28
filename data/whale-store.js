@@ -425,7 +425,7 @@ window.DRAMA_DATA["whale-store"] = {
     {
       "id": "19",
       "th": "น่าจะ~",
-      "roman": "nâ chà ~",
+      "roman": "nâ jà ~",
       "ko": "~일 것 같아 / 아마 ~할 거야",
       "formula": "น่าจะ (nâ chà) + 동사/형용사",
       "nuance": ""
@@ -433,7 +433,7 @@ window.DRAMA_DATA["whale-store"] = {
     {
       "id": "20",
       "th": "อาจจะ~",
-      "roman": "àt chà ~",
+      "roman": "àt jà ~",
       "ko": "~일지도 몰라 / ~할 수도 있어",
       "formula": "อาจจะ (àt chà) + 동사/형용사",
       "nuance": ""
@@ -577,7 +577,7 @@ window.DRAMA_DATA["whale-store"] = {
     {
       "id": "38",
       "th": "~จะตาย / โคตร~",
-      "roman": "~ chà tai / khôt ~",
+      "roman": "~ jà tai / khôt ~",
       "ko": "엄청 ~해 / 진짜 ~해",
       "formula": "형용사 + จะตาย (chà tai) / โคตร (khôt) + 형용사",
       "nuance": ""
@@ -585,7 +585,7 @@ window.DRAMA_DATA["whale-store"] = {
     {
       "id": "39",
       "th": "~จัง / ~จังเลย",
-      "roman": "~ chang / ~ chang loei",
+      "roman": "~ jang / ~ jang loei",
       "ko": "정말 ~하다 / ~하네",
       "formula": "형용사/동사 + จัง (chang) / จังเลย (chang loei)",
       "nuance": ""
@@ -609,7 +609,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 205,
       "spk": "매우남",
       "th": "มันน่าจะวิ่งไล่หนูแล้วก็มาติดตรงซอกเนี้ย",
-      "roman": "man nâ chà wîng lâi nǔ láeo kô ma tìt trong sôk nía",
+      "roman": "man nâ jà wîng lâi nǔ láeo kô ma tìt trong sôk nía",
       "ko": "쥐를 쫓아가다가 이 틈에 낀 것 같아요.",
       "vocab": [
         [
@@ -619,7 +619,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "น่าจะ",
-          "nâ chà",
+          "nâa jà",
           "~일 것 같다"
         ],
         [
@@ -684,7 +684,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 227,
       "spk": "완",
       "th": "โอ้โห ดื้อจังเลย",
-      "roman": "ô-hǒ dûe chang loei",
+      "roman": "ô-hǒ dûe jang loei",
       "ko": "어휴, 고집이 엄청 세네.",
       "vocab": [
         [
@@ -699,7 +699,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "จังเลย",
-          "chang loei",
+          "jang loei",
           "정말 ~하네"
         ]
       ],
@@ -794,7 +794,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ดู",
-          "du",
+          "duu",
           "보다/살피다"
         ],
         [
@@ -814,12 +814,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 259,
       "spk": "매우남",
       "th": "น่าจะได้แล้วนะคะคุณวาฬ",
-      "roman": "nâ chà dâi láeo ná khá khun wan",
+      "roman": "nâ jà dâi láeo ná khá khun wan",
       "ko": "이제 된 것 같아요, 완 씨.",
       "vocab": [
         [
           "น่าจะ",
-          "nâ chà",
+          "nâa jà",
           "~일 것 같다"
         ],
         [
@@ -854,22 +854,22 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "อันนี้",
-          "an ní",
+          "an níi",
           "이것"
         ],
         [
           "ซ่อม",
-          "sôm",
+          "sôom",
           "고치다"
         ],
         [
           "สำรอง",
-          "sǎm-rong",
+          "sǎm-roong",
           "임시/예비의"
         ],
         [
           "ก่อน",
-          "kòn",
+          "kòon",
           "우선/먼저"
         ]
       ],
@@ -889,7 +889,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ถ้าเกิดว่า",
-          "thâ kòet wâ",
+          "thâa kòet wâa",
           "만약 ~하면"
         ],
         [
@@ -934,7 +934,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "รู้จัก",
-          "rú-chàk",
+          "rúu-chàk",
           "알다"
         ],
         [
@@ -969,12 +969,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ชอบ",
-          "chôp",
+          "chôop",
           "자주 ~하다/좋아하다"
         ],
         [
           "พูดถึง",
-          "phût-thǔeng",
+          "phûut-thǔeng",
           "~에 대해 말하다"
         ],
         [
@@ -1009,7 +1009,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "กลับมา",
-          "klàp ma",
+          "klàp maa",
           "돌아오다"
         ],
         [
@@ -1039,7 +1039,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "พอ",
-          "pho",
+          "phoo",
           "~하자마자"
         ],
         [
@@ -1054,7 +1054,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "รีบ",
-          "rîp",
+          "rîip",
           "서두르다"
         ]
       ],
@@ -1074,12 +1074,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "พอ",
-          "pho",
+          "phoo",
           "~할 때/~하면"
         ],
         [
           "โทรมา",
-          "tho ma",
+          "thoo maa",
           "전화하다"
         ],
         [
@@ -1114,7 +1114,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "มาหา",
-          "ma hǎ",
+          "maa hǎa",
           "찾으러 오다"
         ],
         [
@@ -1179,12 +1179,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยู่กับ",
-          "yù kàp",
+          "yùu kàp",
           "~와 함께 있다"
         ],
         [
           "ที่นี่",
-          "thî nî",
+          "thîi nîi",
           "여기"
         ]
       ],
@@ -1204,12 +1204,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ป๊า",
-          "pá",
+          "páa",
           "아빠"
         ],
         [
           "กลับมา",
-          "klàp ma",
+          "klàp maa",
           "돌아오다"
         ],
         [
@@ -1234,12 +1234,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ถ้าเกิดว่า",
-          "thâ kòet wâ",
+          "thâa kòet wâa",
           "만약 ~하면"
         ],
         [
           "มีอะไร",
-          "mi à-rai",
+          "mii à-rai",
           "무슨 일이 있다"
         ],
         [
@@ -1279,7 +1279,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยู่",
-          "yù",
+          "yùu",
           "~한 상태이다"
         ]
       ],
@@ -1299,7 +1299,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "หมายถึงว่า",
-          "mǎi-thǔeng wâ",
+          "mǎi-thǔeng wâa",
           "~라는 뜻이다"
         ],
         [
@@ -1309,7 +1309,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยู่แล้ว",
-          "yù láeo",
+          "yùu láeo",
           "원래 ~하다"
         ]
       ],
@@ -1329,7 +1329,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "โอเคขึ้น",
-          "o-khe khûen",
+          "oo-khee khûen",
           "좀 나아지다"
         ],
         [
@@ -1364,7 +1364,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ก่อน",
-          "kòn",
+          "kòon",
           "먼저"
         ],
         [
@@ -1374,7 +1374,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ดีๆ",
-          "di-di",
+          "dii-dii",
           "조심히/잘"
         ]
       ],
@@ -1389,7 +1389,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 763,
       "spk": "완",
       "th": "ไม่ต้องเกรงใจน่า เดี๋ยวเราซ่อมให้เอง",
-      "roman": "mâi tông kreng-chai nâ dǐao rao sôm hâi eng",
+      "roman": "mâi tông kreng-jai nâ dǐao rao sôm hâi eng",
       "ko": "부담 갖지 마, 내가 직접 고쳐줄게.",
       "vocab": [
         [
@@ -1399,12 +1399,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "เกรงใจ",
-          "kreng-chai",
+          "kreng-jai",
           "미안해하다/부담 갖다"
         ],
         [
           "ซ่อม",
-          "sôm",
+          "sôom",
           "고치다"
         ],
         [
@@ -1429,7 +1429,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "มา",
-          "ma",
+          "maa",
           "이리 와/이리 줘"
         ],
         [
@@ -1439,7 +1439,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ซ่อมให้",
-          "sôm hâi",
+          "sôom hâi",
           "고쳐주다"
         ]
       ],
@@ -1514,7 +1514,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "แน่นอน",
-          "nâe-non",
+          "nâe-noon",
           "확실히"
         ]
       ],
@@ -1529,7 +1529,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 199,
       "spk": "매우남",
       "th": "ไม่เป็นไรค่ะ เดี๋ยวเราเอาน็อตมาไขอีกนิดนึงก็น่าจะโอเคแล้ว",
-      "roman": "mâi pen rai khâ dǐao rao ao nót ma khǎi ìk nít-nueng kô nâ chà o-khe láeo",
+      "roman": "mâi pen rai khâ dǐao rao ao nót ma khǎi ìk nít-nueng kô nâ jà o-khe láeo",
       "ko": "괜찮아요, 나사만 좀 더 조이면 될 것 같아요.",
       "vocab": [
         [
@@ -1544,12 +1544,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อีกนิดนึง",
-          "ìk nít-nueng",
+          "ìik nít-nueng",
           "조금 더"
         ],
         [
           "น่าจะ",
-          "nâ chà",
+          "nâa jà",
           "~일 것 같다"
         ]
       ],
@@ -1579,7 +1579,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "รู้สึก",
-          "rú-sùek",
+          "rúu-sùek",
           "느끼다"
         ],
         [
@@ -1609,12 +1609,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ซ่อม",
-          "sôm",
+          "sôom",
           "고치다"
         ],
         [
           "อยาก",
-          "yàk",
+          "yàak",
           "~하고 싶다"
         ],
         [
@@ -1634,7 +1634,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 225,
       "spk": "완",
       "th": "แต่เชื่อพี่เถอะ มันจะต้องมีวันที่ฝนหยุดนะ",
-      "roman": "tàe chûea phî thòe man chà tông mi wan thî fǒn yùt ná",
+      "roman": "tàe chûea phî thòe man jà tông mi wan thî fǒn yùt ná",
       "ko": "근데 언니 말 믿어, 분명 비가 그치는 날이 올 거야.",
       "vocab": [
         [
@@ -1644,12 +1644,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "จะต้อง",
-          "chà tông",
+          "jà tông",
           "반드시 ~할 것이다"
         ],
         [
           "วันที่",
-          "wan thî",
+          "wan thîi",
           "~하는 날"
         ],
         [
@@ -1669,7 +1669,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 238,
       "spk": "완",
       "th": "ต่อให้มันไม่ได้เพอร์เฟกต์อะไรมาก แต่เราตั้งใจทำให้เธอมากเลยนะ",
-      "roman": "tò hâi man mâi dâi phoe-fèk à-rai mâk tàe rao tâng-chai tham hâi thoe mâk loei ná",
+      "roman": "tò hâi man mâi dâi phoe-fèk à-rai mâk tàe rao tâng-jai tham hâi thoe mâk loei ná",
       "ko": "완벽하진 않더라도 널 위해 진심으로 만든 거야.",
       "vocab": [
         [
@@ -1679,7 +1679,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ตั้งใจ",
-          "tâng-chai",
+          "tâng-jai",
           "진심을 다하다/열심히 하다"
         ],
         [
@@ -1714,7 +1714,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "พูดผิด",
-          "phût phìt",
+          "phûut phìt",
           "말실수하다"
         ]
       ],
@@ -1739,7 +1739,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ร้อง",
-          "róng",
+          "róong",
           "울다(ร้องไห้ 줄임)"
         ]
       ],
@@ -1759,7 +1759,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "โอเคขึ้น",
-          "o-khe khûen",
+          "oo-khee khûen",
           "좀 괜찮아지다"
         ],
         [
@@ -1799,12 +1799,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "เห็นหน้า",
-          "hěn nâ",
+          "hěn nâa",
           "얼굴을 보다"
         ],
         [
           "หายเหนื่อย",
-          "hǎi nùeai",
+          "hǎai nùeai",
           "피로가 풀리다"
         ]
       ],
@@ -1854,17 +1854,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 182,
       "spk": "완",
       "th": "บอกชื่อดีๆ ก็ได้ จริงๆ เรารู้แล้วแหละว่าเธอชื่อแมวน้ำ",
-      "roman": "bòk chûe di-di kô dâi ching-ching rao rú láeo làe wâ thoe chûe maeo-nám",
+      "roman": "bòk chûe di-di kô dâi jing-jing rao rú láeo làe wâ thoe chûe maeo-nám",
       "ko": "이름 제대로 말해도 되잖아, 사실 네 이름 매우남인 거 이미 알아.",
       "vocab": [
         [
           "บอกชื่อ",
-          "bòk chûe",
+          "bòok chûe",
           "이름을 말하다"
         ],
         [
           "ดีๆ",
-          "di-di",
+          "dii-dii",
           "제대로/곱게"
         ],
         [
@@ -1874,7 +1874,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "รู้แล้ว",
-          "rú láeo",
+          "rúu láeo",
           "이미 알다"
         ]
       ],
@@ -1889,7 +1889,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 221,
       "spk": "매우남",
       "th": "แต่เราจะบอกเฉพาะคนที่เราอยากให้เรียกเท่านั้น",
-      "roman": "tàe rao chà bòk chà-phó khon thî rao yàk hâi rîak thâo nán",
+      "roman": "tàe rao jà bòk jà-phó khon thî rao yàk hâi rîak thâo nán",
       "ko": "근데 제가 부르게 하고 싶은 사람한테만 알려줄 거예요.",
       "vocab": [
         [
@@ -1899,7 +1899,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยากให้",
-          "yàk hâi",
+          "yàak hâi",
           "~하기를 바라다"
         ],
         [
@@ -1929,7 +1929,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "แสดงว่า",
-          "sà-daeng wâ",
+          "sà-daeng wâa",
           "그렇다는 건/그럼"
         ],
         [
@@ -1939,7 +1939,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ตลอดไป",
-          "tà-lòt pai",
+          "tà-lòot pai",
           "계속/영원히"
         ],
         [
@@ -1959,17 +1959,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 334,
       "spk": "완",
       "th": "เราคิดว่าเราน่าจะอยู่ที่นี่ยาวๆ เลยอ่ะ",
-      "roman": "rao khít wâ rao nâ chà yù thî nî yao-yao loei à",
+      "roman": "rao khít wâ rao nâ jà yù thî nî yao-yao loei à",
       "ko": "나 여기 오래 있을 것 같아.",
       "vocab": [
         [
           "คิดว่า",
-          "khít wâ",
+          "khít wâa",
           "~라고 생각하다"
         ],
         [
           "น่าจะ",
-          "nâ chà",
+          "nâa jà",
           "~일 것 같다"
         ],
         [
@@ -2004,12 +2004,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "หาอะไรกิน",
-          "hǎ à-rai kin",
+          "hǎa à-rai kin",
           "먹을 걸 찾다"
         ],
         [
           "ดีกว่า",
-          "di kwà",
+          "dii kwà",
           "~하는 게 낫겠다"
         ]
       ],
@@ -2029,7 +2029,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "พอดีว่า",
-          "pho-di wâ",
+          "phoo-dii wâa",
           "마침 ~해서"
         ],
         [
@@ -2044,7 +2044,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "มาช่วย",
-          "ma chûai",
+          "maa chûai",
           "도우러 오다"
         ]
       ],
@@ -2064,12 +2064,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "มีอะไร",
-          "mi à-rai",
+          "mii à-rai",
           "무슨 일이 있다"
         ],
         [
           "อยากให้",
-          "yàk hâi",
+          "yàak hâi",
           "~해 주길 원하다"
         ],
         [
@@ -2079,7 +2079,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "บอกได้เลย",
-          "bòk dâi loei",
+          "bòok dâi loei",
           "바로 말해도 되다"
         ]
       ],
@@ -2099,7 +2099,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "เรียนไปทำงานไป",
-          "rian pai tham-ngan pai",
+          "rian pai tham-ngaan pai",
           "공부하면서 일하다"
         ],
         [
@@ -2124,22 +2124,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 811,
       "spk": "완",
       "th": "ร้านชำนึกว่าจะไม่ยาก แต่สุดท้ายก็ไม่ง่ายเลยอ่ะ",
-      "roman": "rán-cham núek wâ chà mâi yâk tàe sùt-thái kô mâi ngâi loei à",
+      "roman": "rán-cham núek wâ jà mâi yâk tàe sùt-thái kô mâi ngâi loei à",
       "ko": "잡화점은 안 어려울 줄 알았는데 결국 쉽지가 않네.",
       "vocab": [
         [
           "ร้านชำ",
-          "rán-cham",
+          "ráan-cham",
           "잡화점"
         ],
         [
           "นึกว่า",
-          "núek wâ",
+          "núek wâa",
           "~인 줄 알았다"
         ],
         [
           "ยาก",
-          "yâk",
+          "yâak",
           "어렵다"
         ],
         [
@@ -2149,7 +2149,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ง่าย",
-          "ngâi",
+          "ngâai",
           "쉽다"
         ]
       ],
@@ -2164,7 +2164,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 815,
       "spk": "매우남",
       "th": "งั้นเดี๋ยววันนี้แมวน้ำนวดหัวให้นะคะ จะได้โล่ง",
-      "roman": "ngán dǐao wan ní maeo-nám nûat hǔa hâi ná khá chà dâi lông",
+      "roman": "ngán dǐao wan ní maeo-nám nûat hǔa hâi ná khá jà dâi lông",
       "ko": "그럼 오늘 매우남이 머리 마사지 해드릴게요, 개운해지게.",
       "vocab": [
         [
@@ -2224,7 +2224,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ขนาดนี้",
-          "khà-nàt ní",
+          "khà-nàt níi",
           "이 정도로"
         ]
       ],
@@ -2244,12 +2244,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "รู้จัก",
-          "rú-chàk",
+          "rúu-chàk",
           "알다"
         ],
         [
           "ร้าน",
-          "rán",
+          "ráan",
           "가게"
         ],
         [
@@ -2279,7 +2279,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ถ้า",
-          "thâ",
+          "thâa",
           "만약"
         ],
         [
@@ -2309,7 +2309,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ทำแบบที่",
-          "tham bàep thî",
+          "tham bàep thîi",
           "~한 방식대로 하다"
         ],
         [
@@ -2334,17 +2334,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 537,
       "spk": "완",
       "th": "ถ้าจะมากวนก็กลับไปเลยไป",
-      "roman": "thâ chà ma kuan kô klàp pai loei pai",
+      "roman": "thâ jà ma kuan kô klàp pai loei pai",
       "ko": "놀리러 온 거면 당장 돌아가.",
       "vocab": [
         [
           "ถ้าจะ",
-          "thâ chà",
+          "thâa jà",
           "~할 거라면"
         ],
         [
           "มากวน",
-          "ma kuan",
+          "maa kuan",
           "놀리러/방해하러 오다"
         ],
         [
@@ -2374,7 +2374,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ทำยังไงดี",
-          "tham yang-ngai di",
+          "tham yang-ngai dii",
           "어떻게 하면 좋을까"
         ]
       ],
@@ -2394,7 +2394,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "เราว่า",
-          "rao wâ",
+          "rao wâa",
           "내 생각엔"
         ],
         [
@@ -2409,7 +2409,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อีกหน่อย",
-          "ìk nòi",
+          "ìik nòi",
           "조금 더"
         ]
       ],
@@ -2424,7 +2424,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 577,
       "spk": "매우남",
       "th": "คุณวาฬเก่งอยู่แล้ว มั่นใจในตัวเองเถอะค่ะ",
-      "roman": "khun wan kèng yù láeo mân-chai nai tua-eng thòe khâ",
+      "roman": "khun wan kèng yù láeo mân-jai nai tua-eng thòe khâ",
       "ko": "완 씨는 원래 잘하시잖아요, 자신감 가지세요.",
       "vocab": [
         [
@@ -2434,12 +2434,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยู่แล้ว",
-          "yù láeo",
+          "yùu láeo",
           "원래 ~하다"
         ],
         [
           "มั่นใจ",
-          "mân-chai",
+          "mân-jai",
           "자신감을 갖다"
         ],
         [
@@ -2459,7 +2459,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 741,
       "spk": "매우남",
       "th": "ทุกคนเริ่มเข้าใจคุณวาฬแล้วล่ะค่ะ ไม่ต้องห่วงหรอก",
-      "roman": "thúk khon rôem khâo-chai khun wan láeo lâ khâ mâi tông hùang ròk",
+      "roman": "thúk khon rôem khâo-jai khun wan láeo lâ khâ mâi tông hùang ròk",
       "ko": "다들 완 씨를 이해하기 시작했어요, 걱정하지 마세요.",
       "vocab": [
         [
@@ -2474,7 +2474,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "เข้าใจ",
-          "khâo-chai",
+          "khâo-jai",
           "이해하다"
         ],
         [
@@ -2534,7 +2534,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ไม่อยาก",
-          "mâi yàk",
+          "mâi yàak",
           "~하고 싶지 않다"
         ],
         [
@@ -2549,7 +2549,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ตลอดไป",
-          "tà-lòt pai",
+          "tà-lòot pai",
           "평생/영원히"
         ]
       ],
@@ -2564,12 +2564,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 819,
       "spk": "완",
       "th": "ไม่โกรธหรอก แมวน้ำเก่งจะตาย",
-      "roman": "mâi kròt ròk maeo-nám kèng chà tai",
+      "roman": "mâi kròt ròk maeo-nám kèng jà tai",
       "ko": "화 안 나, 매우남 얼마나 잘하는데.",
       "vocab": [
         [
           "ไม่โกรธ",
-          "mâi kròt",
+          "mâi kròot",
           "화나지 않다"
         ],
         [
@@ -2579,7 +2579,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "จะตาย",
-          "chà tai",
+          "jà tai",
           "엄청 ~하다/죽을 만큼"
         ]
       ],
@@ -2624,27 +2624,27 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 262,
       "spk": "완",
       "th": "อย่าตากฝนแบบนี้ เดี๋ยวจะไม่สบายนะ",
-      "roman": "yà tàk fǒn bàep ní dǐao chà mâi sà-bai ná",
+      "roman": "yà tàk fǒn bàep ní dǐao jà mâi sà-bai ná",
       "ko": "이렇게 비 맞지 마, 감기 걸려.",
       "vocab": [
         [
           "อย่า",
-          "yà",
+          "yàa",
           "~하지 마"
         ],
         [
           "ตากฝน",
-          "tàk fǒn",
+          "tàak fǒn",
           "비를 맞다"
         ],
         [
           "แบบนี้",
-          "bàep ní",
+          "bàep níi",
           "이렇게"
         ],
         [
           "ไม่สบาย",
-          "mâi sà-bai",
+          "mâi sà-baai",
           "아프다/몸이 안 좋다"
         ]
       ],
@@ -2659,12 +2659,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 277,
       "spk": "완",
       "th": "วันนี้มันอาจจะหนักหนาหน่อย แต่ปัญหามันก็เหมือนฝนนี่แหละ",
-      "roman": "wan ní man àt chà nàk-nǎ nòi tàe pan-hǎ man kô mǔean fǒn nî làe",
+      "roman": "wan ní man àt jà nàk-nǎ nòi tàe pan-hǎ man kô mǔean fǒn nî làe",
       "ko": "오늘은 좀 버거울 수도 있지만, 문제라는 건 비랑 똑같아.",
       "vocab": [
         [
           "อาจจะ",
-          "àt chà",
+          "àat jà",
           "~일지도 모른다"
         ],
         [
@@ -2674,7 +2674,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ปัญหา",
-          "pan-hǎ",
+          "pan-hǎa",
           "문제"
         ],
         [
@@ -2709,7 +2709,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ก่อน",
-          "kòn",
+          "kòon",
           "먼저"
         ],
         [
@@ -2734,7 +2734,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "มีอะไร",
-          "mi à-rai",
+          "mii à-rai",
           "무슨 일이 있다"
         ],
         [
@@ -2754,22 +2754,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 105,
       "spk": "완",
       "th": "ตอนแรกก็จำไม่ได้ แต่พอดูใกล้ๆ ก็หน้าคุ้นๆ แฮะ",
-      "roman": "ton râek kô cham mâi dâi tàe pho du klâi-klâi kô nâ khún-khún háe",
+      "roman": "ton râek kô jam mâi dâi tàe pho du klâi-klâi kô nâ khún-khún háe",
       "ko": "처음엔 기억 안 났는데 가까이서 보니까 낯이 익네.",
       "vocab": [
         [
           "ตอนแรก",
-          "ton râek",
+          "toon râek",
           "처음에"
         ],
         [
           "จำไม่ได้",
-          "cham mâi dâi",
+          "jam mâi dâi",
           "기억이 안 나다"
         ],
         [
           "พอ",
-          "pho",
+          "phoo",
           "~해 보니"
         ],
         [
@@ -2799,7 +2799,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ถ้า",
-          "thâ",
+          "thâa",
           "만약"
         ],
         [
@@ -2829,17 +2829,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 148,
       "spk": "매우남",
       "th": "ตอนนั้นเราก็ไม่เข้าใจว่าทำไมมันถึงเป็นแบบเนี้ย",
-      "roman": "ton nán rao kô mâi khâo-chai wâ tham-mai man thǔeng pen bàep nía",
+      "roman": "ton nán rao kô mâi khâo-jai wâ tham-mai man thǔeng pen bàep nía",
       "ko": "그때는 왜 이런 일이 생기는지 이해가 안 됐어요.",
       "vocab": [
         [
           "ตอนนั้น",
-          "ton nán",
+          "toon nán",
           "그때"
         ],
         [
           "ไม่เข้าใจ",
-          "mâi khâo-chai",
+          "mâi khâo-jai",
           "이해하지 못하다"
         ],
         [
@@ -2864,27 +2864,27 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 152,
       "spk": "매우남",
       "th": "มันรู้สึกเหมือนว่าเรากำลังจะสูญเสียสิ่งที่สำคัญที่สุดในชีวิตไป",
-      "roman": "man rú-sùek mǔean wâ rao kam-lang chà sǔn-sǐa sìng thî sǎm-khan thî sùt nai chi-wít pai",
+      "roman": "man rú-sùek mǔean wâ rao kam-lang jà sǔn-sǐa sìng thî sǎm-khan thî sùt nai chi-wít pai",
       "ko": "인생에서 가장 소중한 걸 잃어버릴 것 같은 기분이었어요.",
       "vocab": [
         [
           "รู้สึกเหมือนว่า",
-          "rú-sùek mǔean wâ",
+          "rúu-sùek mǔean wâa",
           "~인 것 같은 기분이 들다"
         ],
         [
           "กำลังจะ",
-          "kam-lang chà",
+          "kam-lang jà",
           "막 ~하려 하다"
         ],
         [
           "สูญเสีย",
-          "sǔn-sǐa",
+          "sǔun-sǐa",
           "잃다/상실하다"
         ],
         [
           "สำคัญที่สุด",
-          "sǎm-khan thî sùt",
+          "sǎm-khan thîi sùt",
           "가장 소중한"
         ]
       ],
@@ -2899,22 +2899,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 183,
       "spk": "매우남",
       "th": "แต่พอเราโตขึ้น เราก็เข้าใจแล้วอ่ะว่ามันไม่เกี่ยวกับเรา",
-      "roman": "tàe pho rao to khûen rao kô khâo-chai láeo à wâ man mâi kìao-kàp rao",
+      "roman": "tàe pho rao to khûen rao kô khâo-jai láeo à wâ man mâi kìao-kàp rao",
       "ko": "근데 크고 나니까 그게 내 탓이 아니라는 걸 이해했어요.",
       "vocab": [
         [
           "พอ",
-          "pho",
+          "phoo",
           "~하고 나니"
         ],
         [
           "โตขึ้น",
-          "to khûen",
+          "too khûen",
           "크다/성장하다"
         ],
         [
           "เข้าใจแล้ว",
-          "khâo-chai láeo",
+          "khâo-jai láeo",
           "이해했다"
         ],
         [
@@ -2939,12 +2939,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ตอนนี้",
-          "ton ní",
+          "toon níi",
           "지금"
         ],
         [
           "โอเค",
-          "o-khe",
+          "oo-khee",
           "괜찮다"
         ],
         [
@@ -2974,7 +2974,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ย้ายมา",
-          "yái ma",
+          "yáai maa",
           "이사 오다"
         ],
         [
@@ -2999,7 +2999,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 225,
       "spk": "매우남",
       "th": "ดื้อจังอ่ะ งั้นเช็ดด้วยเลยค่ะ",
-      "roman": "dûe chang à ngán chét dûai loei khâ",
+      "roman": "dûe jang à ngán chét dûai loei khâ",
       "ko": "고집 세시네요, 그럼 같이 닦아드릴게요.",
       "vocab": [
         [
@@ -3009,7 +3009,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "จัง",
-          "chang",
+          "jang",
           "정말 ~하네"
         ],
         [
@@ -3034,7 +3034,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 260,
       "spk": "매우남",
       "th": "ฝนมันน่าจะหยุดตกแล้ว เดี๋ยวเรากลับไปเช็ดต่อที่หอก็ได้",
-      "roman": "fǒn man nâ chà yùt tòk láeo dǐao rao klàp pai chét tò thî hǒ kô dâi",
+      "roman": "fǒn man nâ jà yùt tòk láeo dǐao rao klàp pai chét tò thî hǒ kô dâi",
       "ko": "비가 그친 것 같아요, 기숙사 가서 마저 말릴게요.",
       "vocab": [
         [
@@ -3044,7 +3044,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "น่าจะ",
-          "nâ chà",
+          "nâa jà",
           "~일 것 같다"
         ],
         [
@@ -3069,17 +3069,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 282,
       "spk": "완 · 독백",
       "th": "น่ารักจัง",
-      "roman": "nâ-rák chang",
+      "roman": "nâ-rák jang",
       "ko": "진짜 귀엽네.",
       "vocab": [
         [
           "น่ารัก",
-          "nâ-rák",
+          "nâa-rák",
           "귀엽다/사랑스럽다"
         ],
         [
           "จัง",
-          "chang",
+          "jang",
           "정말 ~하네"
         ]
       ],
@@ -3104,7 +3104,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "คิดว่า",
-          "khít wâ",
+          "khít wâa",
           "~라고 생각하다"
         ],
         [
@@ -3114,7 +3114,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "หาย",
-          "hǎi",
+          "hǎai",
           "사라지다/없어지다"
         ]
       ],
@@ -3129,7 +3129,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 672,
       "spk": "완",
       "th": "เรายังไม่ชัวร์ดิ เราอาจจำผิดก็ได้",
-      "roman": "rao yang mâi chua dì rao àt cham phìt kô dâi",
+      "roman": "rao yang mâi chua dì rao àt jam phìt kô dâi",
       "ko": "아직 확실하지 않아, 내가 잘못 기억한 걸 수도 있잖아.",
       "vocab": [
         [
@@ -3144,7 +3144,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "จำผิด",
-          "cham phìt",
+          "jam phìt",
           "잘못 기억하다"
         ],
         [
@@ -3164,7 +3164,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 696,
       "spk": "매우남",
       "th": "คุณวาฬ ติดกล้องวงจรปิดมั้ย เดี๋ยวเราติดให้",
-      "roman": "khun wan tìt klông-wong-chon-pìt mái dǐao rao tìt hâi",
+      "roman": "khun wan tìt klông-wong-joon-pìt mái dǐao rao tìt hâi",
       "ko": "완 씨, CCTV 달까요? 제가 달아드릴게요.",
       "vocab": [
         [
@@ -3174,7 +3174,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "กล้องวงจรปิด",
-          "klông-wong-chon-pìt",
+          "klôong-wong-joon-pìt",
           "CCTV"
         ],
         [
@@ -3239,7 +3239,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "พูด",
-          "phût",
+          "phûut",
           "말하다"
         ],
         [
@@ -3264,7 +3264,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ถ้าวันไหน",
-          "thâ wan nǎi",
+          "thâa wan nǎi",
           "언젠가 ~하면"
         ],
         [
@@ -3274,7 +3274,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ขอดม",
-          "khǒ dom",
+          "khǒo dom",
           "냄새 맡기를 청하다"
         ],
         [
@@ -3304,7 +3304,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยู่แล้ว",
-          "yù láeo",
+          "yùu láeo",
           "당연히 ~하다"
         ]
       ],
@@ -3324,7 +3324,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "คิดว่า",
-          "khít wâ",
+          "khít wâa",
           "~라고 생각하다"
         ],
         [
@@ -3349,17 +3349,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 344,
       "spk": "매우남",
       "th": "ได้ดูกล้องวงจรปิดหรือยัง",
-      "roman": "dâi du klông-wong-chon-pìt rǔe yang",
+      "roman": "dâi du klông-wong-joon-pìt rǔe yang",
       "ko": "CCTV 확인해 보셨어요?",
       "vocab": [
         [
           "ได้ดู",
-          "dâi du",
+          "dâi duu",
           "보았다/확인했다"
         ],
         [
           "กล้องวงจรปิด",
-          "klông-wong-chon-pìt",
+          "klôong-wong-joon-pìt",
           "CCTV"
         ],
         [
@@ -3379,27 +3379,27 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 481,
       "spk": "완",
       "th": "เราไม่รู้ว่าเราจะต้องทำยังไงกับเรื่องนี้ดีอ่ะ เราว่าเราต้องบอกพี่ปิ่น",
-      "roman": "rao mâi rú wâ rao chà tông tham yang-ngai kàp rûeang ní di à rao wâ rao tông bòk phî pìn",
+      "roman": "rao mâi rú wâ rao jà tông tham yang-ngai kàp rûeang ní di à rao wâ rao tông bòk phî pìn",
       "ko": "이 일을 어떻게 해야 할지 모르겠어. 삔 언니한테 말해야 할 것 같아.",
       "vocab": [
         [
           "ไม่รู้ว่า",
-          "mâi rú wâ",
+          "mâi rúu wâa",
           "~인지 모르다"
         ],
         [
           "ทำยังไงดี",
-          "tham yang-ngai di",
+          "tham yang-ngai dii",
           "어떻게 하면 좋을지"
         ],
         [
           "เรื่องนี้",
-          "rûeang ní",
+          "rûeang níi",
           "이 일"
         ],
         [
           "บอก",
-          "bòk",
+          "bòok",
           "말하다"
         ]
       ],
@@ -3414,12 +3414,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 536,
       "spk": "완",
       "th": "ถึงเขาจะเป็นแม่เลี้ยงเดี่ยว การที่ลูกเขาทำผิด เขาก็สมควรที่จะได้รับรู้",
-      "roman": "thǔeng khǎo chà pen mâe-líang-dìao kan thî lûk khǎo tham phìt khǎo kô sǒm-khuan thî chà dâi ráp rú",
+      "roman": "thǔeng khǎo jà pen mâe-líang-dìao kan thî lûk khǎo tham phìt khǎo kô sǒm-khuan thî jà dâi ráp rú",
       "ko": "한부모라도 아들이 잘못했으면 당연히 알아야 해.",
       "vocab": [
         [
           "ถึง...จะ",
-          "thǔeng ... chà",
+          "thǔeng ... jà",
           "비록 ~하더라도"
         ],
         [
@@ -3449,12 +3449,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 560,
       "spk": "매우남",
       "th": "ตัวเอฟวันเองเขาก็อาจจะมีเหตุผลอื่นๆ ที่ขโมยเงินก็ได้อ่ะ",
-      "roman": "tua èf-wan eng khǎo kô àt chà mi hèt-phǒn ùen-ùen thî khà-moi ngoen kô dâi à",
+      "roman": "tua èf-wan eng khǎo kô àt jà mi hèt-phǒn ùen-ùen thî khà-moi ngoen kô dâi à",
       "ko": "F1 본인도 돈을 훔친 다른 이유가 있을 수도 있잖아요.",
       "vocab": [
         [
           "อาจจะ",
-          "àt chà",
+          "àat jà",
           "~일지도 모르다"
         ],
         [
@@ -3494,12 +3494,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "รอคุย",
-          "ro khui",
+          "roo khui",
           "얘기해 보다"
         ],
         [
           "ก่อน",
-          "kòn",
+          "kòon",
           "먼저/일단"
         ],
         [
@@ -3519,7 +3519,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 668,
       "spk": "완",
       "th": "เราไม่ได้ใจร้อนเลยแมวน้ำ เราแค่อยากคุยกับเอฟวันตรงๆ อ่ะ",
-      "roman": "rao mâi dâi chai-rón loei maeo-nám rao khâe yàk khui kàp èf-wan trong-trong à",
+      "roman": "rao mâi dâi jai-rón loei maeo-nám rao khâe yàk khui kàp èf-wan trong-trong à",
       "ko": "나 전혀 성급하게 구는 거 아니야 매우남, 그냥 F1이랑 솔직하게 얘기하고 싶었을 뿐이야.",
       "vocab": [
         [
@@ -3529,7 +3529,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ใจร้อน",
-          "chai-rón",
+          "jai-rón",
           "성급하다/흥분하다"
         ],
         [
@@ -3554,12 +3554,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 234,
       "spk": "매우남",
       "th": "แต่มันก็อาจจะเป็นเพราะว่าไม่มีคนสอน ไม่มีคนเตือนอย่างถูกต้องก็ได้",
-      "roman": "tàe man kô àt chà pen phró wâ mâi mi khon sǒn mâi mi khon tuean yàng thùk-tông kô dâi",
+      "roman": "tàe man kô àt jà pen phró wâ mâi mi khon sǒn mâi mi khon tuean yàng thùk-tông kô dâi",
       "ko": "제대로 가르쳐주고 주의 줄 사람이 없어서 그랬을 수도 있어요.",
       "vocab": [
         [
           "อาจจะเป็นเพราะว่า",
-          "àt chà pen phró wâ",
+          "àat jà pen phró wâa",
           "~때문일 수도 있다"
         ],
         [
@@ -3604,7 +3604,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อย่า",
-          "yà",
+          "yàa",
           "~하지 마"
         ],
         [
@@ -3629,7 +3629,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "อยากกิน",
-          "yàk kin",
+          "yàak kin",
           "먹고 싶다"
         ],
         [
@@ -3654,12 +3654,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 423,
       "spk": "매우남",
       "th": "แค่คิดว่าจะเอาไปหมดนี่เลยดีมั้ย",
-      "roman": "khâe khít wâ chà ao pai mòt nî loei di mái",
+      "roman": "khâe khít wâ jà ao pai mòt nî loei di mái",
       "ko": "이거 다 가져갈까 고민했어요.",
       "vocab": [
         [
           "คิดว่าจะ",
-          "khít wâ chà",
+          "khít wâa jà",
           "~할까 생각하다"
         ],
         [
@@ -3669,12 +3669,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "หมดนี่",
-          "mòt nî",
+          "mòt nîi",
           "이거 전부"
         ],
         [
           "ดีมั้ย",
-          "di mái",
+          "dii mái",
           "~하는 게 좋을까"
         ]
       ],
@@ -3694,7 +3694,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ถ้า",
-          "thâ",
+          "thâa",
           "만약"
         ],
         [
@@ -3724,7 +3724,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 193,
       "spk": "완 · 독백",
       "th": "ทำเป็นเมาแล้วแกล้งหลับดีกว่า จะได้ไม่ต้องตอบคำถาม",
-      "roman": "tham pen mao láeo klâeng làp di kwà chà dâi mâi tông tòp kham-thǎm",
+      "roman": "tham pen mao láeo klâeng làp di kwà jà dâi mâi tông tòp kham-thǎm",
       "ko": "취한 척하고 자는 척하는 게 낫겠다, 질문에 답 안 해도 되게.",
       "vocab": [
         [
@@ -3744,7 +3744,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ดีกว่า",
-          "di kwà",
+          "dii kwà",
           "~하는 게 낫겠다"
         ]
       ],
@@ -3764,7 +3764,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "แสดงว่า",
-          "sà-daeng wâ",
+          "sà-daeng wâa",
           "그렇다면"
         ],
         [
@@ -3799,17 +3799,17 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ชอบ",
-          "chôp",
+          "chôop",
           "좋아하다"
         ],
         [
           "มากเลย",
-          "mâk loei",
+          "mâak loei",
           "정말 많이"
         ],
         [
           "รู้สึก",
-          "rú-sùek",
+          "rúu-sùek",
           "느끼다"
         ],
         [
@@ -3839,17 +3839,17 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "คนตรงหน้า",
-          "khon trong nâ",
+          "khon trong nâa",
           "눈앞의 사람"
         ],
         [
           "ให้ลอง",
-          "hâi long",
+          "hâi loong",
           "~해 보라고 하다"
         ],
         [
           "กอดดู",
-          "kòt du",
+          "kòot duu",
           "안아 보다"
         ]
       ],
@@ -3864,7 +3864,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 452,
       "spk": "완",
       "th": "แต่ก็ไม่แน่นะ บางคนน่ะ อาจจะไปถึงขั้นจูบ",
-      "roman": "tàe kô mâi nâe ná bang khon nâ àt chà pai thǔeng khân chùp",
+      "roman": "tàe kô mâi nâe ná bang khon nâ àt jà pai thǔeng khân jùup",
       "ko": "근데 또 모르지, 어떤 사람은 키스까지 갈 수도 있대.",
       "vocab": [
         [
@@ -3879,7 +3879,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อาจจะ",
-          "àt chà",
+          "àat jà",
           "~일 수도 있다"
         ],
         [
@@ -3909,12 +3909,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "กลับบ้าน",
-          "klàp bân",
+          "klàp bâan",
           "집에 가다"
         ],
         [
           "ก่อนนะ",
-          "kòn ná",
+          "kòon ná",
           "먼저 ~할게요"
         ]
       ],
@@ -3964,12 +3964,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "นึกว่า",
-          "núek wâ",
+          "núek wâa",
           "~인 줄 알았다"
         ],
         [
           "บอกให้",
-          "bòk hâi",
+          "bòok hâi",
           "~하라고 말하다"
         ],
         [
@@ -3989,12 +3989,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 339,
       "spk": "완",
       "th": "จริงๆ แล้วเมื่อคืนเราไม่ได้เมาอ่ะ",
-      "roman": "ching-ching láeo mûea-khuen rao mâi dâi mao à",
+      "roman": "jing-jing láeo mûea-khuen rao mâi dâi mao à",
       "ko": "사실 어젯밤에 나 안 취했었어.",
       "vocab": [
         [
           "จริงๆ แล้ว",
-          "ching-ching láeo",
+          "jing-jing láeo",
           "사실은"
         ],
         [
@@ -4029,12 +4029,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "นึกว่า",
-          "núek wâ",
+          "núek wâa",
           "~인 줄 알았다"
         ],
         [
           "น่ารัก",
-          "nâ-rák",
+          "nâa-rák",
           "귀엽다"
         ]
       ],
@@ -4119,12 +4119,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "อร่อยที่สุด",
-          "à-ròi thî sùt",
+          "à-ròi thîi sùt",
           "가장 맛있다"
         ],
         [
           "ในชีวิต",
-          "nai chi-wít",
+          "nai chii-wít",
           "살면서/인생에서"
         ],
         [
@@ -4134,7 +4134,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "มาม่า",
-          "ma-mâ",
+          "maa-mâa",
           "라면"
         ]
       ],
@@ -4149,7 +4149,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 501,
       "spk": "매우남",
       "th": "ไม่เว่อร์ อร่อยจริงๆ ฝีมือคุณวาฬกินแล้วหายเหนื่อยเลย",
-      "roman": "mâi wôe à-ròi ching-ching fǐ-mue khun wan kin láeo hǎi nùeai loei",
+      "roman": "mâi wôe à-ròi jing-jing fǐ-mue khun wan kin láeo hǎi nùeai loei",
       "ko": "과장 아니에요, 진짜 맛있어요. 완 씨 솜씨 먹으니까 피로가 싹 풀려요.",
       "vocab": [
         [
@@ -4169,7 +4169,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "หายเหนื่อยเลย",
-          "hǎi nùeai loei",
+          "hǎai nùeai loei",
           "피로가 싹 풀리다"
         ]
       ],
@@ -4194,7 +4194,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "กลับก่อน",
-          "klàp kòn",
+          "klàp kòon",
           "먼저 가다"
         ],
         [
@@ -4224,22 +4224,22 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ไม่อยาก",
-          "mâi yàk",
+          "mâi yàak",
           "~하고 싶지 않다"
         ],
         [
           "อยู่แต่ใน",
-          "yù tàe nai",
+          "yùu tàe nai",
           "~안에만 있다"
         ],
         [
           "เอางานมาทำ",
-          "ao ngan ma tham",
+          "ao ngaan maa tham",
           "일을 가져와서 하다"
         ],
         [
           "ที่นี่",
-          "thî nî",
+          "thîi nîi",
           "여기"
         ]
       ],
@@ -4254,7 +4254,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 646,
       "spk": "매우남",
       "th": "คุณวาฬอนุญาตให้แมวน้ำมากวนใจคุณวาฬแล้วใช่ไหมคะ",
-      "roman": "khun wan à-nú-yât hâi maeo-nám ma kuan-chai khun wan láeo châi mǎi khá",
+      "roman": "khun wan à-nú-yât hâi maeo-nám ma kuan-jai khun wan láeo châi mǎi khá",
       "ko": "완 씨가 매우남이 귀찮게 굴어도 된다고 허락하신 거죠?",
       "vocab": [
         [
@@ -4264,7 +4264,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "มากวนใจ",
-          "ma kuan-chai",
+          "maa kuan-jai",
           "마음을 어지럽히다/귀찮게 하다"
         ],
         [
@@ -4319,7 +4319,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ไม่ต้องขอโทษ",
-          "mâi tông khǒ-thôt",
+          "mâi tông khǒo-thôot",
           "사과할 필요 없다"
         ],
         [
@@ -4349,12 +4349,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ที่นี่แหละ",
-          "thî nî làe",
+          "thîi nîi làe",
           "바로 여기"
         ],
         [
           "เสื้อผ้า",
-          "sûea-phâ",
+          "sûea-phâa",
           "옷"
         ],
         [
@@ -4374,17 +4374,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 355,
       "spk": "완 · 독백",
       "th": "ตัวนี้น่าจะใหญ่ไป แต่ตัวนี้คอน่าจะลึกไปนะ",
-      "roman": "tua ní nâ chà yài pai tàe tua ní kho nâ chà lúek pai ná",
+      "roman": "tua ní nâ jà yài pai tàe tua ní kho nâ jà lúek pai ná",
       "ko": "이건 너무 클 것 같고, 이건 목이 너무 팔 것 같네.",
       "vocab": [
         [
           "ตัวนี้",
-          "tua ní",
+          "tua níi",
           "이 옷"
         ],
         [
           "น่าจะ",
-          "nâ chà",
+          "nâa jà",
           "~일 것 같다"
         ],
         [
@@ -4459,7 +4459,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ไปก่อนเลย",
-          "pai kòn loei",
+          "pai kòon loei",
           "먼저 ~해"
         ]
       ],
@@ -4484,12 +4484,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ร้านอื่น",
-          "rán ùen",
+          "ráan ùen",
           "다른 가게"
         ],
         [
           "มีอะไรหรือเปล่า",
-          "mi à-rai rǔe plào",
+          "mii à-rai rǔe plào",
           "무슨 일 있나요"
         ]
       ],
@@ -4509,17 +4509,17 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "พูดน้อย",
-          "phût nói",
+          "phûut nóoi",
           "말수가 적다"
         ],
         [
           "หน้านิ่งๆ",
-          "nâ nîng-nîng",
+          "nâa nîng-nîng",
           "무표정하다"
         ],
         [
           "อยู่แล้ว",
-          "yù láeo",
+          "yùu láeo",
           "원래 ~하다"
         ],
         [
@@ -4544,12 +4544,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "เครื่องซักผ้า",
-          "khrûeang-sák-phâ",
+          "khrûeang-sák-phâa",
           "세탁기"
         ],
         [
           "ซ่อมได้",
-          "sôm dâi",
+          "sôom dâi",
           "고칠 수 있다"
         ],
         [
@@ -4614,12 +4614,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "คำว่าขอโทษ",
-          "kham wâ khǒ-thôt",
+          "kham wâa khǒo-thôot",
           "미안하다는 말"
         ],
         [
           "เก่งมาก",
-          "kèng mâk",
+          "kèng mâak",
           "정말 잘하다"
         ]
       ],
@@ -4639,7 +4639,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "รู้",
-          "rú",
+          "rúu",
           "알다"
         ],
         [
@@ -4669,12 +4669,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ยังไม่รู้เลย",
-          "yang mâi rú loei",
+          "yang mâi rúu loei",
           "아직 전혀 모르다"
         ],
         [
           "รู้สึกยังไง",
-          "rú-sùek yang-ngai",
+          "rúu-sùek yang-ngai",
           "어떻게 느끼는지"
         ],
         [
@@ -4699,12 +4699,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "อยากรู้ว่า",
-          "yàk rú wâ",
+          "yàak rúu wâa",
           "~인지 알고 싶다"
         ],
         [
           "หรือว่า",
-          "rǔe wâ",
+          "rǔe wâa",
           "아니면 ~인지"
         ],
         [
@@ -4729,7 +4729,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ตอบ",
-          "tòp",
+          "tòop",
           "대답하다"
         ],
         [
@@ -4759,12 +4759,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ตอนนี้",
-          "ton ní",
+          "toon níi",
           "지금"
         ],
         [
           "รู้",
-          "rú",
+          "rúu",
           "알다"
         ],
         [
@@ -4784,7 +4784,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 430,
       "spk": "완",
       "th": "ยังๆๆ คือตอนนี้เราจะไม่เป็นอะไรกันทั้งนั้น",
-      "roman": "yang yang yang khue ton ní rao chà mâi pen à-rai kan tháng-nán",
+      "roman": "yang yang yang khue ton ní rao jà mâi pen à-rai kan tháng-nán",
       "ko": "아직, 아직! 지금 우리는 아무 사이도 아니야.",
       "vocab": [
         [
@@ -4794,7 +4794,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ตอนนี้",
-          "ton ní",
+          "toon níi",
           "지금"
         ],
         [
@@ -4829,12 +4829,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยาก",
-          "yàk",
+          "yàak",
           "~하고 싶다"
         ],
         [
           "ค่อยเป็นค่อยไป",
-          "khôi-pen-khôi-pai",
+          "khôoi-pen-khôoi-pai",
           "차근차근/천천히 진행하다"
         ]
       ],
@@ -4874,22 +4874,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 643,
       "spk": "매우남",
       "th": "ไม่หรอกคุณวาฬ คุณวาฬน่ะเก่งจะตาย ทุกปัญหามีทางออกเสมอนะ เดี๋ยวแมวน้ำจะช่วยคุณวาฬเอง",
-      "roman": "mâi ròk khun wan khun wan nâ kèng chà tai thúk pan-hǎ mi thang-òk sà-mǒe ná dǐao maeo-nám chà chûai khun wan eng",
+      "roman": "mâi ròk khun wan khun wan nâ kèng jà tai thúk pan-hǎ mi thang-òk sà-mǒe ná dǐao maeo-nám jà chûai khun wan eng",
       "ko": "아니에요 완 씨, 완 씨 얼마나 잘하시는데요. 모든 문제엔 늘 출구가 있어요. 매우남이 도와드릴게요.",
       "vocab": [
         [
           "เก่งจะตาย",
-          "kèng chà tai",
+          "kèng jà tai",
           "엄청 잘하다"
         ],
         [
           "ทุกปัญหา",
-          "thúk pan-hǎ",
+          "thúk pan-hǎa",
           "모든 문제"
         ],
         [
           "ทางออก",
-          "thang-òk",
+          "thaang-òk",
           "해결책/출구"
         ],
         [
@@ -4909,7 +4909,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 466,
       "spk": "매우남",
       "th": "คิดว่าจะเหมาทั้งร้านเลยดีมั้ย",
-      "roman": "khít wâ chà mǎo tháng rán loei di mái",
+      "roman": "khít wâ jà mǎo tháng rán loei di mái",
       "ko": "가게 통째로 다 쓸어가 버릴까 고민 중이에요.",
       "vocab": [
         [
@@ -4919,12 +4919,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ทั้งร้าน",
-          "tháng rán",
+          "tháng ráan",
           "가게 전체"
         ],
         [
           "ดีมั้ย",
-          "di mái",
+          "dii mái",
           "~할까"
         ]
       ],
@@ -4939,17 +4939,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 689,
       "spk": "완",
       "th": "นึกว่าจะไม่มาซะละ",
-      "roman": "núek wâ chà mâi ma sá lá",
+      "roman": "núek wâ jà mâi ma sá lá",
       "ko": "안 올 줄 알았네.",
       "vocab": [
         [
           "นึกว่า",
-          "núek wâ",
+          "núek wâa",
           "~인 줄 알았다"
         ],
         [
           "จะไม่มา",
-          "chà mâi ma",
+          "jà mâi maa",
           "안 올 것이다"
         ],
         [
@@ -4969,7 +4969,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 692,
       "spk": "완",
       "th": "เปล่า ไม่เห็นเหรอ นี่กำลังจะปิดร้านแล้วเนี่ย",
-      "roman": "plào mâi hěn rǒe nî kam-lang chà pìt rán láeo nîa",
+      "roman": "plào mâi hěn rǒe nî kam-lang jà pìt rán láeo nîa",
       "ko": "아니, 안 보여? 지금 가게 닫으려던 참이잖아.",
       "vocab": [
         [
@@ -4984,12 +4984,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "กำลังจะ",
-          "kam-lang chà",
+          "kam-lang jà",
           "막 ~하려 하다"
         ],
         [
           "ปิดร้าน",
-          "pìt rán",
+          "pìt ráan",
           "가게 문을 닫다"
         ]
       ],
@@ -5009,12 +5009,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "พอเห็น",
-          "pho hěn",
+          "phoo hěn",
           "보자마자"
         ],
         [
           "เปิดอยู่",
-          "pòet yù",
+          "pòet yùu",
           "열려 있다"
         ],
         [
@@ -5024,7 +5024,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "รีบวิ่งมาหา",
-          "rîp wîng ma hǎ",
+          "rîip wîng maa hǎa",
           "급히 달려오다"
         ]
       ],
@@ -5049,7 +5049,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ไม่บอก",
-          "mâi bòk",
+          "mâi bòok",
           "말하지 않다"
         ]
       ],
@@ -5064,12 +5064,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 128,
       "spk": "매우남",
       "th": "ไม่ได้ตั้งใจจะปิดคุณวาฬนะคะ เราตั้งใจจะบอกตั้งแต่เมื่อวานแล้ว",
-      "roman": "mâi dâi tâng-chai chà pìt khun wan ná khá rao tâng-chai chà bòk tâng-tàe mûea-wan láeo",
+      "roman": "mâi dâi tâng-jai jà pìt khun wan ná khá rao tâng-jai jà bòk tâng-tàe mûea-wan láeo",
       "ko": "완 씨한테 숨기려던 게 아니에요. 어제부터 말하려고 했어요.",
       "vocab": [
         [
           "ไม่ได้ตั้งใจ",
-          "mâi dâi tâng-chai",
+          "mâi dâi tâng-jai",
           "일부러 그런 게 아니다"
         ],
         [
@@ -5104,7 +5104,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ไม่อยาก",
-          "mâi yàk",
+          "mâi yàak",
           "~하고 싶지 않다"
         ],
         [
@@ -5129,7 +5129,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "รู้ใช่มั้ย",
-          "rú châi mái",
+          "rúu châi mái",
           "알지?"
         ],
         [
@@ -5164,7 +5164,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ถึงไม่บอก",
-          "thǔeng mâi bòk",
+          "thǔeng mâi bòok",
           "말하지 않았어"
         ]
       ],
@@ -5184,17 +5184,17 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "อยากให้",
-          "yàk hâi",
+          "yàak hâi",
           "~하길 바라다"
         ],
         [
           "รู้สึกว่า",
-          "rú-sùek wâ",
+          "rúu-sùek wâa",
           "~라고 느끼다"
         ],
         [
           "ยังมี...อยู่",
-          "yang mi ... yù",
+          "yang mii ... yùu",
           "여전히 ~가 있다"
         ]
       ],
@@ -5214,7 +5214,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "อย่ามา",
-          "yà ma",
+          "yàa maa",
           "~하러 오지 마/함부로 ~하지 마"
         ],
         [
@@ -5224,7 +5224,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ของฉัน",
-          "khǒng chǎn",
+          "khǒong chǎn",
           "나의"
         ]
       ],
@@ -5269,7 +5269,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ได้เอามาใช้",
-          "dâi ao ma chái",
+          "dâi ao maa chái",
           "가져다 쓸 수 있었다"
         ],
         [
@@ -5289,22 +5289,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 52,
       "spk": "완",
       "th": "ตอนแรกเราคิดว่าเราจะไม่ได้เจอแมวน้ำแล้วอ่ะ",
-      "roman": "ton râek rao khít wâ rao chà mâi dâi choe maeo-nám láeo à",
+      "roman": "ton râek rao khít wâ rao jà mâi dâi joe maeo-nám láeo à",
       "ko": "처음엔 매우남을 못 만날 줄 알았어.",
       "vocab": [
         [
           "ตอนแรก",
-          "ton râek",
+          "toon râek",
           "처음에"
         ],
         [
           "คิดว่า",
-          "khít wâ",
+          "khít wâa",
           "~라고 생각했다"
         ],
         [
           "ไม่ได้เจอ",
-          "mâi dâi choe",
+          "mâi dâi joe",
           "만나지 못하다"
         ]
       ],
@@ -5324,17 +5324,17 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "อยากคุย",
-          "yàk khui",
+          "yàak khui",
           "얘기하고 싶다"
         ],
         [
           "เรื่องนี้",
-          "rûeang ní",
+          "rûeang níi",
           "이 일"
         ],
         [
           "ก่อนเลย",
-          "kòn loei",
+          "kòon loei",
           "먼저 바로"
         ],
         [
@@ -5359,17 +5359,17 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ไม่อยาก",
-          "mâi yàk",
+          "mâi yàak",
           "~하고 싶지 않다"
         ],
         [
           "คิดมากไปเอง",
-          "khít-mâk pai eng",
+          "khít-mâak pai eng",
           "혼자 넘겨짚고 고민하다"
         ],
         [
           "มาถาม",
-          "ma thǎm",
+          "maa thǎm",
           "물어보러 오다"
         ],
         [
@@ -5394,7 +5394,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ยังไม่รู้",
-          "yang mâi rú",
+          "yang mâi rúu",
           "아직 모르다"
         ],
         [
@@ -5404,7 +5404,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ตอบตกลง",
-          "tòp tòk-long",
+          "tòop tòk-long",
           "승낙하다"
         ],
         [
@@ -5424,22 +5424,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 147,
       "spk": "매우남",
       "th": "ถ้าคุณวาฬไม่อยากพูดถึงเรื่องนี้ เราก็จะไม่พูดถึงเรื่องนี้กันอีกค่ะ",
-      "roman": "thâ khun wan mâi yàk phût-thǔeng rûeang ní rao kô chà mâi phût thǔeng rûeang ní kan ìk khâ",
+      "roman": "thâ khun wan mâi yàk phût-thǔeng rûeang ní rao kô jà mâi phût thǔeng rûeang ní kan ìk khâ",
       "ko": "완 씨가 이 얘기 하기 싫으시면 우리 다시는 안 꺼낼게요.",
       "vocab": [
         [
           "ถ้า",
-          "thâ",
+          "thâa",
           "만약"
         ],
         [
           "ไม่อยากพูดถึง",
-          "mâi yàk phût-thǔeng",
+          "mâi yàak phûut-thǔeng",
           "언급하기 싫다"
         ],
         [
           "อีก",
-          "ìk",
+          "ìik",
           "다시"
         ]
       ],
@@ -5454,17 +5454,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 228,
       "spk": "매우남",
       "th": "พอจังหวะมันพลาด มันก็เลยผิดไปหมดเลยอ่ะ",
-      "roman": "pho chang-wà man phlât man kô loei phìt pai mòt loei à",
+      "roman": "pho jang-wà man phlât man kô loei phìt pai mòt loei à",
       "ko": "타이밍을 한번 놓치니까 다 꼬여버렸어요.",
       "vocab": [
         [
           "พอ",
-          "pho",
+          "phoo",
           "~하니까"
         ],
         [
           "จังหวะ",
-          "chang-wà",
+          "jang-wà",
           "타이밍"
         ],
         [
@@ -5494,22 +5494,22 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ขอถาม",
-          "khǒ thǎm",
+          "khǒo thǎm",
           "물어보길 청하다"
         ],
         [
           "อีกคำเดียว",
-          "ìk kham diao",
+          "ìik kham diao",
           "딱 한 마디 더"
         ],
         [
           "ช่วยพูด",
-          "chûai phût",
+          "chûai phûut",
           "말해 주다"
         ],
         [
           "อีกที",
-          "ìk thi",
+          "ìik thii",
           "한 번 더"
         ],
         [
@@ -5529,12 +5529,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 273,
       "spk": "매우남",
       "th": "ถึงแม้ว่าคุณวาฬจะเพิ่งลาออกจากงานประจำ เพิ่งกลับมาทำร้านชำ แต่คุณวาฬก็เป็นคนเก่งเสมอ",
-      "roman": "thǔeng máe wâ khun wan chà phôeng la-òk chàk ngan-prà-cham phôeng klàp ma tham rán-cham tàe khun wan kô pen khon kèng sà-mǒe",
+      "roman": "thǔeng máe wâ khun wan jà phôeng la-òk jàak ngan-prà-jam phôeng klàp ma tham rán-jam tàe khun wan kô pen khon kèng sà-mǒe",
       "ko": "비록 완 씨가 정규직을 막 그만두고 잡화점을 막 다시 시작하셨지만, 완 씨는 언제나 대단한 분이에요.",
       "vocab": [
         [
           "ถึงแม้ว่า",
-          "thǔeng máe wâ",
+          "thǔeng máe wâa",
           "비록 ~하더라도"
         ],
         [
@@ -5544,7 +5544,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "งานประจำ",
-          "ngan-prà-cham",
+          "ngaan-prà-jam",
           "정규직"
         ],
         [
@@ -5564,22 +5564,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 307,
       "spk": "완",
       "th": "ของที่ร้านจะหมดแล้วอ่ะ ไปซื้อของด้วยกันมั้ย",
-      "roman": "khǒng thî rán chà mòt láeo à pai súe khǒng dûai kan mái",
+      "roman": "khǒng thî rán jà mòt láeo à pai súe khǒng dûai kan mái",
       "ko": "가게 물건이 다 떨어져 가는데, 같이 장 보러 갈래?",
       "vocab": [
         [
           "ของที่ร้าน",
-          "khǒng thî rán",
+          "khǒong thîi ráan",
           "가게 물건"
         ],
         [
           "จะหมดแล้ว",
-          "chà mòt láeo",
+          "jà mòt láeo",
           "다 떨어져 간다"
         ],
         [
           "ไปซื้อของ",
-          "pai súe khǒng",
+          "pai súe khǒong",
           "장 보러 가다"
         ],
         [
@@ -5614,7 +5614,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "กลับก่อนนะ",
-          "klàp kòn ná",
+          "klàp kòon ná",
           "먼저 돌아갈게요"
         ]
       ],
@@ -5629,17 +5629,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 403,
       "spk": "완",
       "th": "แมวน้ำ กล้องวงจรปิดที่ร้านเป็นอะไรไม่รู้อ่ะ มาดูให้หน่อยได้มั้ย",
-      "roman": "maeo-nám klông-wong-chon-pìt thî rán pen à-rai mâi rú à ma du hâi nòi dâi mái",
+      "roman": "maeo-nám klông-wong-joon-pìt thî rán pen à-rai mâi rú à ma du hâi nòi dâi mái",
       "ko": "매우남, 가게 CCTV가 이상한데 좀 봐줄 수 있어?",
       "vocab": [
         [
           "เป็นอะไรไม่รู้",
-          "pen à-rai mâi rú",
+          "pen à-rai mâi rúu",
           "무슨 일인지 모르겠다"
         ],
         [
           "มาดูให้หน่อย",
-          "ma du hâi nòi",
+          "maa duu hâi nòi",
           "와서 좀 봐주다"
         ],
         [
@@ -5669,12 +5669,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ยกโทษให้",
-          "yók-thôt hâi",
+          "yók-thôot hâi",
           "용서해 주다"
         ],
         [
           "ง่ายๆ",
-          "ngâi-ngâi",
+          "ngâai-ngâai",
           "쉽게"
         ],
         [
@@ -5694,22 +5694,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 470,
       "spk": "완",
       "th": "ตอนนี้เราก็เลยรู้แล้วว่าการที่คนสองคนชอบกันมากพอ เราไม่จำเป็นต้องทำให้เรื่องมันยาก",
-      "roman": "ton ní rao kô loei rú láeo wâ kan thî khon sǒng khon chôp kan mâk pho rao mâi cham-pen tông tham hâi rûeang man yâk",
+      "roman": "ton ní rao kô loei rú láeo wâ kan thî khon sǒng khon chôp kan mâk pho rao mâi jam-pen tông tham hâi rûeang man yâk",
       "ko": "이제야 알았어, 두 사람이 충분히 서로 좋아하면 굳이 일을 어렵게 만들 필요 없다는 걸.",
       "vocab": [
         [
           "ก็เลยรู้แล้วว่า",
-          "kô loei rú láeo wâ",
+          "kô loei rúu láeo wâa",
           "그래서 이제 알았다"
         ],
         [
           "มากพอ",
-          "mâk pho",
+          "mâak phoo",
           "충분히 많이"
         ],
         [
           "ไม่จำเป็นต้อง",
-          "mâi cham-pen tông",
+          "mâi jam-pen tông",
           "~할 필요가 없다"
         ]
       ],
@@ -5724,7 +5724,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 561,
       "spk": "완",
       "th": "ลีลาเยอะจังเลยนะ อาจารย์สุทธิรักษ์",
-      "roman": "li-la yóe chang loei ná a-chan sùt-thí-rák",
+      "roman": "li-la yóe jang loei ná a-chan sùt-thí-rák",
       "ko": "뜸을 엄청 들이네, 수티락 교수님.",
       "vocab": [
         [
@@ -5734,7 +5734,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "จังเลยนะ",
-          "chang loei ná",
+          "jang loei ná",
           "정말 ~하네"
         ],
         [
@@ -5754,7 +5754,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 87,
       "spk": "매우남",
       "th": "ก็เลยเอานกหวีดมาให้ จะได้เป็นสัญญาณกันขโมย",
-      "roman": "kô loei ao nók-wìt ma hâi chà dâi pen sǎn-yan kan-khà-moi",
+      "roman": "kô loei ao nók-wìt ma hâi jà dâi pen sǎn-yan kan-khà-moi",
       "ko": "그래서 방범 신호로 쓰시라고 호루라기 가져왔어요.",
       "vocab": [
         [
@@ -5789,17 +5789,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 208,
       "spk": "완",
       "th": "งั้นคืนนี้นอนที่นี่มั้ยล่ะ เพราะว่าถ้าเดินไปมันมืดแล้วอ่ะ น่าจะอันตราย",
-      "roman": "ngán khuen ní non thî nî mái lâ phró wâ thâ doen pai man mûet láeo à nâ chà an-tà-rai",
+      "roman": "ngán khuen ní non thî nî mái lâ phró wâ thâ doen pai man mûet láeo à nâ jà an-tà-rai",
       "ko": "그럼 오늘 밤 여기서 자고 갈래? 걸어가기엔 어두워져서 위험할 것 같아.",
       "vocab": [
         [
           "คืนนี้",
-          "khuen ní",
+          "khuen níi",
           "오늘 밤"
         ],
         [
           "นอนที่นี่",
-          "non thî nî",
+          "noon thîi nîi",
           "여기서 자다"
         ],
         [
@@ -5809,7 +5809,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "น่าจะอันตราย",
-          "nâ chà an-tà-rai",
+          "nâa jà an-tà-rai",
           "위험할 것 같다"
         ]
       ],
@@ -5839,7 +5839,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "แค่นี้เอง",
-          "khâe ní eng",
+          "khâe níi eng",
           "바로 여기뿐"
         ],
         [
@@ -5859,17 +5859,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 367,
       "spk": "완 · 독백",
       "th": "นอนด้วยกันนี่นะ จะนอนด้วยกันได้ยังไงอ่ะ",
-      "roman": "non dûai kan nî ná chà non dûai kan dâi yang-ngai à",
+      "roman": "non dûai kan nî ná jà non dûai kan dâi yang-ngai à",
       "ko": "같이 자라고? 어떻게 같이 자!",
       "vocab": [
         [
           "นอนด้วยกัน",
-          "non dûai kan",
+          "noon dûai kan",
           "같이 자다"
         ],
         [
           "จะ...ได้ยังไง",
-          "chà ... dâi yang-ngai",
+          "jà ... dâi yang-ngai",
           "어떻게 ~할 수 있어"
         ]
       ],
@@ -5889,12 +5889,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ยังไม่อยาก",
-          "yang mâi yàk",
+          "yang mâi yàak",
           "아직 ~하고 싶지 않다"
         ],
         [
           "อยากมอง",
-          "yàk mong",
+          "yàak moong",
           "바라보고 싶다"
         ],
         [
@@ -5919,12 +5919,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "มีความสุข",
-          "mi khwam-sùk",
+          "mii khwam-sùk",
           "행복하다"
         ],
         [
           "มากเลย",
-          "mâk loei",
+          "mâak loei",
           "정말 많이"
         ],
         [
@@ -5949,17 +5949,17 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ถ้า",
-          "thâ",
+          "thâa",
           "만약"
         ],
         [
           "นอนไม่หลับ",
-          "non mâi làp",
+          "noon mâi làp",
           "잠이 안 오다"
         ],
         [
           "หาอะไรทำ",
-          "hǎ à-rai tham",
+          "hǎa à-rai tham",
           "할 거리를 찾다"
         ],
         [
@@ -5994,12 +5994,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ง่าย",
-          "ngâi",
+          "ngâai",
           "쉽게"
         ],
         [
           "อย่างงั้น",
-          "yàng ngán",
+          "yàang ngán",
           "그렇게"
         ]
       ],
@@ -6019,12 +6019,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ตอนเด็ก",
-          "ton dèk",
+          "toon dèk",
           "어릴 때"
         ],
         [
           "แต่งหน้าแน่น",
-          "tàeng-nâ nâen",
+          "tàeng-nâa nâen",
           "화장이 진하다"
         ],
         [
@@ -6044,17 +6044,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 610,
       "spk": "매우남",
       "th": "เราว่าป๊าคุณวาฬน่าจะเทรนคุณวาฬให้ไปแฟชั่นวีค",
-      "roman": "rao wâ pá khun wan nâ chà thren khun wan hâi pai fae-chân-wík",
+      "roman": "rao wâ pá khun wan nâ jà thren khun wan hâi pai fae-chân-wík",
       "ko": "완 씨 아버님이 완 씨 패션위크 보내려고 트레이닝하신 것 같아요.",
       "vocab": [
         [
           "เราว่า",
-          "rao wâ",
+          "rao wâa",
           "내 생각엔"
         ],
         [
           "น่าจะ",
-          "nâ chà",
+          "nâa jà",
           "~인 것 같다"
         ],
         [
@@ -6074,22 +6074,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 658,
       "spk": "완",
       "th": "จนตอนนี้จะร้อยวันละ คิดถึงป๊าจัง",
-      "roman": "chon ton ní chà rói wan lá khít-thǔeng pá chang",
+      "roman": "jon ton ní jà rói wan lá khít-thǔeng pá jang",
       "ko": "벌써 백일이 다 되어가네, 아빠가 너무 보고 싶다.",
       "vocab": [
         [
           "จนตอนนี้",
-          "chon ton ní",
+          "jon toon níi",
           "지금까지"
         ],
         [
           "ร้อยวัน",
-          "rói wan",
+          "róoi wan",
           "백일"
         ],
         [
           "คิดถึง...จัง",
-          "khít-thǔeng ... chang",
+          "khít-thǔeng ... jang",
           "~가 너무 그립다"
         ]
       ],
@@ -6134,7 +6134,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 1036,
       "spk": "완",
       "th": "สงสัยคุณสมอ่ะ น่าจะอยากเข้าห้องแน่เลย",
-      "roman": "sǒng-sǎi khun sǒm à nâ chà yàk khâo hông nâe loei",
+      "roman": "sǒng-sǎi khun sǒm à nâ jà yàk khâo hông nâe loei",
       "ko": "아마 솜이가 방에 들어오고 싶은가 봐.",
       "vocab": [
         [
@@ -6144,12 +6144,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "น่าจะ",
-          "nâ chà",
+          "nâa jà",
           "~일 것 같다"
         ],
         [
           "เข้าห้อง",
-          "khâo hông",
+          "khâo hôong",
           "방에 들어가다"
         ],
         [
@@ -6169,7 +6169,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 1075,
       "spk": "매우남",
       "th": "ขอบคุณที่ให้โอกาส เราจะทำให้คุณวาฬเห็นเอง ว่าเราจะซัพพอร์ตคุณวาฬทุกอย่างเลย",
-      "roman": "khòp-khun thî hâi o-kàt rao chà tham hâi khun wan hěn eng wâ rao chà sáp-phòt khun wan thúk yàng loei",
+      "roman": "khòp-khun thî hâi o-kàt rao jà tham hâi khun wan hěn eng wâ rao jà sáp-phòt khun wan thúk yàng loei",
       "ko": "기회 주셔서 감사해요. 제가 완 씨를 모든 면에서 서포트하겠다는 걸 직접 보여드릴게요.",
       "vocab": [
         [
@@ -6189,7 +6189,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ทุกอย่าง",
-          "thúk yàng",
+          "thúk yàang",
           "모든 것"
         ]
       ],
@@ -6209,7 +6209,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "รู้",
-          "rú",
+          "rúu",
           "알다"
         ],
         [
@@ -6219,7 +6219,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "น่า",
-          "nâ",
+          "nâa",
           "~라니까(애교·다짐 어미)"
         ]
       ],
@@ -6234,22 +6234,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 1093,
       "spk": "매우남",
       "th": "เดี๋ยวคืนนี้เรากลับไปนอนบ้านก่อน เดี๋ยวจะลองคุยกับพ่อเรื่องเม้าส์มาร์ทดู",
-      "roman": "dǐao khuen ní rao klàp pai non bân kòn dǐao chà long khui kàp phô rûeang máo-mât du",
+      "roman": "dǐao khuen ní rao klàp pai non bân kòn dǐao jà long khui kàp phô rûeang máo-mât du",
       "ko": "오늘 밤은 일단 집에 가서 자고요, 아빠랑 마우스마트 일 얘기해 볼게요.",
       "vocab": [
         [
           "กลับไปนอนบ้าน",
-          "klàp pai non bân",
+          "klàp pai noon bâan",
           "집에 가서 자다"
         ],
         [
           "ก่อน",
-          "kòn",
+          "kòon",
           "일단/먼저"
         ],
         [
           "ลองคุย...ดู",
-          "long khui ... du",
+          "loong khui ... duu",
           "한번 얘기해 보다"
         ]
       ],
@@ -6264,12 +6264,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 713,
       "spk": "완",
       "th": "วันนี้นอนคนเดียวเหงาจัง",
-      "roman": "wan ní non khon diao ngǎo chang",
+      "roman": "wan ní non khon diao ngǎo jang",
       "ko": "오늘 혼자 자려니 엄청 외롭네.",
       "vocab": [
         [
           "นอนคนเดียว",
-          "non khon diao",
+          "noon khon diao",
           "혼자 자다"
         ],
         [
@@ -6279,7 +6279,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "จัง",
-          "chang",
+          "jang",
           "정말 ~하네"
         ]
       ],
@@ -6294,27 +6294,27 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 300,
       "spk": "매우남",
       "th": "ตกใจหมดเลย นึกว่าคุณวาฬจะปิดร้าน ปิดกิจการ แล้วก็หนีแมวน้ำไปแล้วอ่ะ",
-      "roman": "tòk-chai mòt loei núek wâ khun wan chà pìt rán pìt kìt-chà-kan láeo kô nǐ maeo-nám pai láeo à",
+      "roman": "tòk-jai mòt loei núek wâ khun wan jà pìt rán pìt kìt-jà-kan láeo kô nǐ maeo-nám pai láeo à",
       "ko": "깜짝 놀랐잖아요, 완 씨가 가게 닫고 매우남 두고 도망가신 줄 알았어요.",
       "vocab": [
         [
           "ตกใจหมดเลย",
-          "tòk-chai mòt loei",
+          "tòk-jai mòt loei",
           "완전 깜짝 놀라다"
         ],
         [
           "นึกว่า",
-          "núek wâ",
+          "núek wâa",
           "~인 줄 알았다"
         ],
         [
           "ปิดกิจการ",
-          "pìt kìt-chà-kan",
+          "pìt kìt-jà-kan",
           "폐업하다"
         ],
         [
           "หนีไป",
-          "nǐ pai",
+          "nǐi pai",
           "도망가다"
         ]
       ],
@@ -6329,7 +6329,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 329,
       "spk": "완",
       "th": "ไม่เป็นไร เราเข้าใจแมวน้ำนะ เรารู้ว่าแมวน้ำทำเต็มที่แล้ว ขอบคุณนะ",
-      "roman": "mâi pen rai rao khâo-chai maeo-nám ná rao rú wâ maeo-nám tham tem-thî láeo khòp-khun ná",
+      "roman": "mâi pen rai rao khâo-jai maeo-nám ná rao rú wâ maeo-nám tham tem-thî láeo khòp-khun ná",
       "ko": "괜찮아, 난 매우남 이해해. 매우남이 최선을 다한 거 알아, 고마워.",
       "vocab": [
         [
@@ -6339,12 +6339,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "เข้าใจ",
-          "khâo-chai",
+          "khâo-jai",
           "이해하다"
         ],
         [
           "ทำเต็มที่",
-          "tham tem-thî",
+          "tham tem-thîi",
           "최선을 다하다"
         ]
       ],
@@ -6364,7 +6364,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "เดี๋ยวพรุ่งนี้",
-          "dǐao phrûng-ní",
+          "dǐao phrûng-níi",
           "곧 내일이면"
         ],
         [
@@ -6389,7 +6389,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 299,
       "spk": "매우남",
       "th": "คุณวาฬ มีอะไรเร่งด่วนหรือเปล่าคะ ทำไมมาเช้าจัง",
-      "roman": "khun wan mi à-rai rêng-dùan rǔe plào khá tham-mai ma cháo chang",
+      "roman": "khun wan mi à-rai rêng-dùan rǔe plào khá tham-mai ma cháo jang",
       "ko": "완 씨, 급한 일이라도 있으세요? 왜 이렇게 일찍 오셨어요?",
       "vocab": [
         [
@@ -6404,7 +6404,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "มาเช้าจัง",
-          "ma cháo chang",
+          "maa cháo jang",
           "엄청 일찍 오다"
         ]
       ],
@@ -6459,12 +6459,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "มาคุย",
-          "ma khui",
+          "maa khui",
           "얘기하러 오다"
         ],
         [
           "ดีกว่า",
-          "di kwà",
+          "dii kwà",
           "~하는 게 낫다"
         ]
       ],
@@ -6479,12 +6479,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 339,
       "spk": "완",
       "th": "ก่อนหน้านี้ที่เราไม่ได้คุยกัน เราคิดว่าเราจะปิดร้านชำ",
-      "roman": "kòn nâ ní thî rao mâi dâi khui kan rao khít wâ rao chà pìt rán-cham",
+      "roman": "kòn nâ ní thî rao mâi dâi khui kan rao khít wâ rao jà pìt rán-cham",
       "ko": "전에 우리가 얘기 못 했을 때, 가게를 닫으려고 생각했었어.",
       "vocab": [
         [
           "ก่อนหน้านี้",
-          "kòn nâ ní",
+          "kòon nâa níi",
           "이전에"
         ],
         [
@@ -6494,12 +6494,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "คิดว่า",
-          "khít wâ",
+          "khít wâa",
           "~라고 생각하다"
         ],
         [
           "ปิดร้านชำ",
-          "pìt rán-cham",
+          "pìt ráan-cham",
           "잡화점을 닫다"
         ]
       ],
@@ -6514,7 +6514,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 367,
       "spk": "완",
       "th": "เราคิดได้แล้วว่าคนเรามันจะยอมแพ้ทั้งๆ ที่ไม่สู้ได้ยังไงวะ",
-      "roman": "rao khít dâi láeo wâ khon rao man chà yom-pháe tháng-tháng thî mâi sû dâi yang-ngai wá",
+      "roman": "rao khít dâi láeo wâ khon rao man jà yom-pháe tháng-tháng thî mâi sû dâi yang-ngai wá",
       "ko": "싸워보지도 않고 어떻게 포기하겠어, 그걸 깨달았어.",
       "vocab": [
         [
@@ -6529,7 +6529,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ทั้งๆ ที่",
-          "tháng-tháng thî",
+          "tháng-tháng thîi",
           "~인데도"
         ],
         [
@@ -6559,7 +6559,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "รู้มั้ย",
-          "rú mái",
+          "rúu mái",
           "알아요?"
         ],
         [
@@ -6569,7 +6569,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "โคตรเท่เลย",
-          "khôt thê loei",
+          "khôt thêe loei",
           "진짜 멋지다"
         ]
       ],
@@ -6584,17 +6584,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 419,
       "spk": "매우남",
       "th": "คุณวาฬมีชื่อในใจหรือยังคะ",
-      "roman": "khun wan mi chûe nai chai rǔe yang khá",
+      "roman": "khun wan mi chûe nai jai rǔe yang khá",
       "ko": "완 씨, 마음속에 정해둔 이름 있으세요?",
       "vocab": [
         [
           "มีชื่อ",
-          "mi chûe",
+          "mii chûe",
           "이름이 있다"
         ],
         [
           "ในใจ",
-          "nai chai",
+          "nai jai",
           "마음속에"
         ],
         [
@@ -6619,7 +6619,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "อย่าเช็ด",
-          "yà chét",
+          "yàa chét",
           "닦지 마"
         ],
         [
@@ -6649,12 +6649,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 560,
       "spk": "완",
       "th": "พอดีว่าเสื้อมันเปื้อนสีอ่ะ เราก็เลยจะถอดไปซัก",
-      "roman": "pho-di wâ sûea man pûean sǐ à rao kô loei chà thòt pai sák",
+      "roman": "pho-di wâ sûea man pûean sǐ à rao kô loei jà thòt pai sák",
       "ko": "옷에 페인트가 묻어서 빨려고 벗었어.",
       "vocab": [
         [
           "เปื้อนสี",
-          "pûean sǐ",
+          "pûean sǐi",
           "페인트가 묻다"
         ],
         [
@@ -6664,7 +6664,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ถอด",
-          "thòt",
+          "thòot",
           "벗다"
         ],
         [
@@ -6689,7 +6689,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ถอดเสื้อ",
-          "thòt sûea",
+          "thòot sûea",
           "옷을 벗다"
         ],
         [
@@ -6714,7 +6714,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 93,
       "spk": "매우남",
       "th": "คุณวาฬสวยจัง",
-      "roman": "khun wan sǔai chang",
+      "roman": "khun wan sǔai jang",
       "ko": "완 씨 정말 예쁘네.",
       "vocab": [
         [
@@ -6729,7 +6729,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "จัง",
-          "chang",
+          "jang",
           "정말 ~하네"
         ]
       ],
@@ -6789,7 +6789,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยู่มั้ย",
-          "yù mái",
+          "yùu mái",
           "여전히 ~인가요?"
         ]
       ],
@@ -6839,7 +6839,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ไม่มีอารมณ์",
-          "mâi mi a-rom",
+          "mâi mii a-rom",
           "기분이 안 나다"
         ]
       ],
@@ -6864,7 +6864,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "บอกมาได้เลย",
-          "bòk ma dâi loei",
+          "bòok maa dâi loei",
           "그냥 말해 줘"
         ],
         [
@@ -6884,22 +6884,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 546,
       "spk": "매우남",
       "th": "เชื่อว่าไม่ว่าเราเจอปัญหาใหญ่แค่ไหน เราสองคนก็จะผ่านไปได้",
-      "roman": "chûea wâ mâi wâ rao choe pan-hǎ yài khâe nǎi rao sǒng khon kô chà phàn pai dâi",
+      "roman": "chûea wâ mâi wâ rao joe pan-hǎ yài khâe nǎi rao sǒng khon kô jà phàn pai dâi",
       "ko": "아무리 큰 문제를 만나도 우리 둘이 함께 이겨낼 수 있을 거라 믿어요.",
       "vocab": [
         [
           "ไม่ว่า...แค่ไหน",
-          "mâi wâ ... khâe nǎi",
+          "mâi wâa ... khâe nǎi",
           "아무리 ~해도"
         ],
         [
           "เจอปัญหา",
-          "choe pan-hǎ",
+          "joe pan-hǎa",
           "문제를 만나다"
         ],
         [
           "ผ่านไปได้",
-          "phàn pai dâi",
+          "phàan pai dâi",
           "이겨내다/극복하다"
         ]
       ],
@@ -6919,12 +6919,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "พอมาดูดีๆ",
-          "pho ma du di-di",
+          "phoo maa duu dii-dii",
           "자세히 보니"
         ],
         [
           "น่ากลัว",
-          "nâ-klua",
+          "nâa-klua",
           "무섭다"
         ],
         [
@@ -6949,7 +6949,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ป้ายนี้",
-          "pâi ní",
+          "pâai níi",
           "이 간판"
         ],
         [
@@ -6979,7 +6979,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "คิดว่า",
-          "khít wâ",
+          "khít wâa",
           "~라고 생각하다"
         ],
         [
@@ -6989,12 +6989,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ไปตลอด",
-          "pai tà-lòt",
+          "pai tà-lòot",
           "계속"
         ],
         [
           "สักอย่าง",
-          "sàk yàng",
+          "sàk yàang",
           "단 하나라도"
         ]
       ],
@@ -7009,12 +7009,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 352,
       "spk": "매우남",
       "th": "คุณวาฬจะทำอะไร เดี๋ยวแมวน้ำซัพพอร์ตทุกอย่างเลยค่ะ",
-      "roman": "khun wan chà tham à-rai dǐao maeo-nám sáp-phòt thúk yàng loei khâ",
+      "roman": "khun wan jà tham à-rai dǐao maeo-nám sáp-phòt thúk yàng loei khâ",
       "ko": "완 씨가 뭘 하든 매우남이 다 서포트할게요.",
       "vocab": [
         [
           "จะทำอะไร",
-          "chà tham à-rai",
+          "jà tham à-rai",
           "무엇을 하든"
         ],
         [
@@ -7029,7 +7029,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ทุกอย่างเลย",
-          "thúk yàng loei",
+          "thúk yàang loei",
           "모든 걸 다"
         ]
       ],
@@ -7054,7 +7054,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยู่แล้ว",
-          "yù láeo",
+          "yùu láeo",
           "원래 ~하다"
         ],
         [
@@ -7094,7 +7094,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "กันดีกว่า",
-          "kan di kwà",
+          "kan dii kwà",
           "같이 ~하는 게 좋겠다"
         ]
       ],
@@ -7119,7 +7119,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "กันดีกว่า",
-          "kan di kwà",
+          "kan dii kwà",
           "~하는 게 좋겠다"
         ]
       ],
@@ -7139,7 +7139,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "หายปวด",
-          "hǎi pùat",
+          "hǎai pùat",
           "통증이 사라지다"
         ],
         [
@@ -7169,17 +7169,17 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยู่แล้ว",
-          "yù láeo",
+          "yùu láeo",
           "당연히 ~하다"
         ],
         [
           "เพราะว่า",
-          "phró wâ",
+          "phró wâa",
           "~때문에"
         ],
         [
           "อยู่ข้างๆ",
-          "yù khâng-khâng",
+          "yùu khâang-khâang",
           "곁에 있다"
         ]
       ],
@@ -7199,7 +7199,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "บอกแล้วไงว่า",
-          "bòk láeo ngai wâ",
+          "bòok láeo ngai wâa",
           "~라고 말했잖아요"
         ],
         [
@@ -7234,7 +7234,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "เข้าหา",
-          "khâo hǎ",
+          "khâo hǎa",
           "다가가다"
         ],
         [
@@ -7244,7 +7244,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ดีมั้ย",
-          "di mái",
+          "dii mái",
           "~하는 게 어때요?"
         ]
       ],
@@ -7259,12 +7259,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 123,
       "spk": "완",
       "th": "แมวน้ำดูสิ สองอาทิตย์แล้วอ่ะ นี่ลดลงๆ อย่างเดียวเลย คนน่าจะไปเม้าส์มาร์ทกันหมด",
-      "roman": "maeo-nám du sì sǒng a-thít láeo à nî lót-long lót-long yàng diao loei khon nâ chà pai máo-mât kan mòt",
+      "roman": "maeo-nám du sì sǒng a-thít láeo à nî lót-long lót-long yàng diao loei khon nâ jà pai máo-mât kan mòt",
       "ko": "매우남 이것 좀 봐, 벌써 2주째 계속 줄기만 하잖아. 사람들이 다 마우스마트로 간 것 같아.",
       "vocab": [
         [
           "สองอาทิตย์",
-          "sǒng a-thít",
+          "sǒong a-thít",
           "2주"
         ],
         [
@@ -7274,12 +7274,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อย่างเดียว",
-          "yàng diao",
+          "yàang diao",
           "오직/계속 ~만"
         ],
         [
           "น่าจะ",
-          "nâ chà",
+          "nâa jà",
           "~인 것 같다"
         ]
       ],
@@ -7294,27 +7294,27 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 137,
       "spk": "매우남",
       "th": "มันต้องมีสักวิธีสิคุณวาฬ แต่เราอาจจะยังหาไม่เจออ่ะ",
-      "roman": "man tông mi sàk wí-thi sì khun wan tàe rao àt chà yang hǎ mâi choe à",
+      "roman": "man tông mi sàk wí-thi sì khun wan tàe rao àt jà yang hǎ mâi joe à",
       "ko": "분명 방법이 하나쯤은 있을 거예요 완 씨, 우리가 아직 못 찾았을 뿐일 수도 있어요.",
       "vocab": [
         [
           "ต้องมี",
-          "tông mi",
+          "tông mii",
           "분명 있을 것이다"
         ],
         [
           "สักวิธี",
-          "sàk wí-thi",
+          "sàk wí-thii",
           "방법 하나쯤"
         ],
         [
           "อาจจะ",
-          "àt chà",
+          "àat jà",
           "~일 수도 있다"
         ],
         [
           "หาไม่เจอ",
-          "hǎ mâi choe",
+          "hǎa mâi joe",
           "찾지 못하다"
         ]
       ],
@@ -7334,17 +7334,17 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ยังไม่รู้เลย",
-          "yang mâi rú loei",
+          "yang mâi rúu loei",
           "아직 전혀 모르다"
         ],
         [
           "ตอนนี้",
-          "ton ní",
+          "toon níi",
           "지금"
         ],
         [
           "กำลังทำอะไรอยู่",
-          "kam-lang tham à-rai yù",
+          "kam-lang tham à-rai yùu",
           "무엇을 하고 있는지"
         ]
       ],
@@ -7359,7 +7359,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 154,
       "spk": "매우남",
       "th": "เอางี้มั้ยคุณวาฬ เดี๋ยวแมวน้ำจะลองคิดหาไอเดียใหม่ๆ มานำเสนอคุณวาฬดีมั้ย",
-      "roman": "ao ngí mái khun wan dǐao maeo-nám chà long khít hǎ ai-dia mài-mài ma nam-sà-nǒe khun wan di mái",
+      "roman": "ao ngí mái khun wan dǐao maeo-nám jà long khít hǎ ai-dia mài-mài ma nam-sà-nǒe khun wan di mái",
       "ko": "이렇게 할까요 완 씨? 매우남이 새 아이디어 찾아서 제안해 드릴까요?",
       "vocab": [
         [
@@ -7374,7 +7374,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ลองคิดหา",
-          "long khít hǎ",
+          "loong khít hǎa",
           "생각해 찾아보다"
         ],
         [
@@ -7394,7 +7394,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 172,
       "spk": "매우남",
       "th": "คุณวาฬ ร้านมันยังไม่พังสักหน่อย ตอนนี้เราอาจจะแค่กำลังเจอพายุ",
-      "roman": "khun wan rán man yang mâi phang sàk nòi ton ní rao àt chà khâe kam-lang choe pha-yú",
+      "roman": "khun wan rán man yang mâi phang sàk nòi ton ní rao àt jà khâe kam-lang joe pha-yú",
       "ko": "완 씨, 가게 아직 안 망했잖아요. 지금은 그냥 폭풍을 만났을 뿐이에요.",
       "vocab": [
         [
@@ -7409,7 +7409,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "เจอพายุ",
-          "choe pha-yú",
+          "joe pha-yú",
           "폭풍을 만나다"
         ]
       ],
@@ -7424,27 +7424,27 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 180,
       "spk": "매우남",
       "th": "แต่พอพายุมันหมดไป เราก็แค่ซ่อมแซม ขอแค่อย่าถอดใจ",
-      "roman": "tàe pho pha-yú man mòt pai rao kô khâe sôm-saem khǒ khâe yà thòt-chai",
+      "roman": "tàe pho pha-yú man mòt pai rao kô khâe sôm-saem khǒ khâe yà thòt-jai",
       "ko": "근데 폭풍이 지나가면 다시 고치면 돼요. 포기하지만 마세요.",
       "vocab": [
         [
           "พอ...หมดไป",
-          "pho ... mòt pai",
+          "phoo ... mòt pai",
           "~가 지나가면"
         ],
         [
           "ซ่อมแซม",
-          "sôm-saem",
+          "sôom-saem",
           "수리하다/고치다"
         ],
         [
           "ขอแค่",
-          "khǒ khâe",
+          "khǒo khâe",
           "바라는 건 그저"
         ],
         [
           "อย่าถอดใจ",
-          "yà thòt-chai",
+          "yàa thòot-jai",
           "포기하지 마"
         ]
       ],
@@ -7459,12 +7459,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 193,
       "spk": "매우남",
       "th": "ไม่ว่าพายุมันจะหนักแค่ไหนนะ คุณวาฬก็ยังมีแมวน้ำอยู่เสมอ",
-      "roman": "mâi wâ pha-yú man chà nàk khâe nǎi ná khun wan kô yang mi maeo-nám yù sà-mǒe",
+      "roman": "mâi wâ pha-yú man jà nàk khâe nǎi ná khun wan kô yang mi maeo-nám yù sà-mǒe",
       "ko": "폭풍이 아무리 거세도 완 씨 곁에는 늘 매우남이 있어요.",
       "vocab": [
         [
           "ไม่ว่า...แค่ไหน",
-          "mâi wâ ... khâe nǎi",
+          "mâi wâa ... khâe nǎi",
           "아무리 ~해도"
         ],
         [
@@ -7474,7 +7474,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ยังมี...อยู่เสมอ",
-          "yang mi ... yù sà-mǒe",
+          "yang mii ... yùu sà-mǒe",
           "늘 ~가 있다"
         ]
       ],
@@ -7504,7 +7504,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ขายดี",
-          "khǎi di",
+          "khǎai dii",
           "잘 팔리다"
         ],
         [
@@ -7534,12 +7534,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "เพิ่งรู้",
-          "phôeng rú",
+          "phôeng rúu",
           "방금/막 알았다"
         ],
         [
           "วันนี้",
-          "wan ní",
+          "wan níi",
           "오늘"
         ]
       ],
@@ -7554,12 +7554,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 893,
       "spk": "완",
       "th": "แมวน้ำคิดว่าคนที่เคยเป็นแฟนกัน จะกลับมาเป็นเพื่อนกันได้จริงๆ เหรอ",
-      "roman": "maeo-nám khít wâ khon thî khoei pen faen kan chà klàp ma pen phûean kan dâi ching-ching rǒe",
+      "roman": "maeo-nám khít wâ khon thî khoei pen faen kan jà klàp ma pen phûean kan dâi jing-jing rǒe",
       "ko": "매우남은 연인이었던 사람이 진짜 친구로 돌아갈 수 있다고 생각해?",
       "vocab": [
         [
           "คนที่เคย",
-          "khon thî khoei",
+          "khon thîi khoei",
           "~였던 사람"
         ],
         [
@@ -7569,12 +7569,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "กลับมาเป็นเพื่อน",
-          "klàp ma pen phûean",
+          "klàp maa pen phûean",
           "친구로 돌아가다"
         ],
         [
           "ได้จริงๆ เหรอ",
-          "dâi ching-ching rǒe",
+          "dâi jing-jing rǒe",
           "진짜 될까?"
         ]
       ],
@@ -7589,17 +7589,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 1048,
       "spk": "매우남",
       "th": "ไม่จริงเลย คุณวาฬที่แมวน้ำรู้จักเป็นคนที่เก่งมากๆ แล้วก็ไม่เคยยอมแพ้กับปัญหา",
-      "roman": "mâi ching loei khun wan thî maeo-nám rú-chàk pen khon thî kèng mâk-mâk láeo kô mâi khoei yom-pháe kàp pan-hǎ",
+      "roman": "mâi jing loei khun wan thî maeo-nám rú-chàk pen khon thî kèng mâk-mâk láeo kô mâi khoei yom-pháe kàp pan-hǎ",
       "ko": "전혀 아니에요. 매우남이 아는 완 씨는 정말 능력 있고 문제 앞에서 절대 포기한 적 없는 분이에요.",
       "vocab": [
         [
           "ไม่จริงเลย",
-          "mâi ching loei",
+          "mâi jing loei",
           "전혀 아니다"
         ],
         [
           "ที่...รู้จัก",
-          "thî ... rú-chàk",
+          "thîi ... rúu-chàk",
           "~가 아는"
         ],
         [
@@ -7619,12 +7619,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 1053,
       "spk": "매우남",
       "th": "มันก็อาจจะมีสะดุดไปบ้าง ตกร่องไปบ้าง แต่ว่าตอนนี้มันก็ขายดีขึ้นแล้วไงคะ",
-      "roman": "man kô àt chà mi sà-dùt pai bâng tòk-rông pai bâng tàe wâ ton ní man kô khǎi di khûen láeo ngai khá",
+      "roman": "man kô àt jà mi sà-dùt pai bâng tòk-rông pai bâng tàe wâ ton ní man kô khǎi di khûen láeo ngai khá",
       "ko": "가끔 넘어지고 삐끗할 수도 있죠, 그래도 지금은 더 잘 팔리고 있잖아요.",
       "vocab": [
         [
           "อาจจะ",
-          "àt chà",
+          "àat jà",
           "~일 수도 있다"
         ],
         [
@@ -7639,7 +7639,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ขายดีขึ้น",
-          "khǎi di khûen",
+          "khǎai dii khûen",
           "더 잘 팔리다"
         ]
       ],
@@ -7654,22 +7654,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 1083,
       "spk": "매우남",
       "th": "แมวน้ำว่าเค้าอาจจะรู้สึกผิดกับคุณวาฬจริงๆ ก็ได้",
-      "roman": "maeo-nám wâ kháo àt chà rú-sùek phìt kàp khun wan ching-ching kô dâi",
+      "roman": "maeo-nám wâ kháo àt jà rú-sùek phìt kàp khun wan jing-jing kô dâi",
       "ko": "매우남 생각엔 그분이 진짜 완 씨한테 미안해서일 수도 있어요.",
       "vocab": [
         [
           "แมวน้ำว่า",
-          "maeo-nám wâ",
+          "maeo-nám wâa",
           "매우남 생각엔"
         ],
         [
           "อาจจะ",
-          "àt chà",
+          "àat jà",
           "~일지도 모르다"
         ],
         [
           "รู้สึกผิด",
-          "rú-sùek phìt",
+          "rúu-sùek phìt",
           "죄책감/미안함을 느끼다"
         ],
         [
@@ -7689,7 +7689,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 1108,
       "spk": "매우남",
       "th": "ไปกินพิซซ่ากันมั้ย เดี๋ยวเย็นแล้วจะไม่อร่อยนะ",
-      "roman": "pai kin phít-sâ kan mái dǐao yen láeo chà mâi à-ròi ná",
+      "roman": "pai kin phít-sâ kan mái dǐao yen láeo jà mâi à-ròi ná",
       "ko": "피자 먹으러 갈래요? 식으면 맛없어져요.",
       "vocab": [
         [
@@ -7724,17 +7724,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 1133,
       "spk": "매우남",
       "th": "เอ้า น่ารักจะตาย หันมาเร็ว",
-      "roman": "âo nâ-rák chà tai hǎn ma reo",
+      "roman": "âo nâ-rák jà tai hǎn ma reo",
       "ko": "어, 엄청 귀여운데! 빨리 돌아봐요.",
       "vocab": [
         [
           "น่ารักจะตาย",
-          "nâ-rák chà tai",
+          "nâa-rák jà tai",
           "엄청 귀엽다"
         ],
         [
           "หันมา",
-          "hǎn ma",
+          "hǎn maa",
           "돌아보다"
         ],
         [
@@ -7764,12 +7764,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "มีเรื่องอะไร",
-          "mi rûeang à-rai",
+          "mii rûeang à-rai",
           "무슨 일이 있다"
         ],
         [
           "ไม่บอกกันเลย",
-          "mâi bòk kan loei",
+          "mâi bòok kan loei",
           "전혀 말하지 않다"
         ]
       ],
@@ -7794,7 +7794,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยากรักษา",
-          "yàk rák-sǎ",
+          "yàak rák-sǎ",
           "지키고 싶다"
         ],
         [
@@ -7819,22 +7819,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 76,
       "spk": "완",
       "th": "เราทุ่มเทกับร้านนี้มากเลยนะ อยากให้มันดีขึ้น แต่พอมันจะดีๆ มันก็ต้องมีปัญหาตลอดเลย",
-      "roman": "rao thûm-the kàp rán ní mâk loei ná yàk hâi man di khûen tàe pho man chà di-di man kô tông mi pan-hǎ tà-lòt loei",
+      "roman": "rao thûm-the kàp rán ní mâk loei ná yàk hâi man di khûen tàe pho man jà di-di man kô tông mi pan-hǎ tà-lòt loei",
       "ko": "이 가게에 정말 온 힘을 쏟았는데, 좀 잘될 만하면 꼭 문제가 생기더라.",
       "vocab": [
         [
           "ทุ่มเท",
-          "thûm-the",
+          "thûm-thee",
           "헌신하다/온 힘을 쏟다"
         ],
         [
           "พอ...จะ",
-          "pho ... chà",
+          "phoo ... jà",
           "막 ~하려 하면"
         ],
         [
           "มีปัญหาตลอด",
-          "mi pan-hǎ tà-lòt",
+          "mii pan-hǎa tà-lòot",
           "늘 문제가 생기다"
         ]
       ],
@@ -7864,7 +7864,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ค่าทำขวัญ",
-          "khâ-tham-khwǎn",
+          "khâa-tham-khwǎn",
           "합의금/위로금"
         ]
       ],
@@ -7884,7 +7884,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ไม่รู้แล้ว",
-          "mâi rú láeo",
+          "mâi rúu láeo",
           "이제 모르겠다"
         ],
         [
@@ -7909,7 +7909,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 119,
       "spk": "완",
       "th": "เรายังไม่รู้เลยว่าเราจะสามารถรักษาร้านป๊าได้มั้ย",
-      "roman": "rao yang mâi rú loei wâ rao chà sǎ-mât rák-sǎ rán pá dâi mái",
+      "roman": "rao yang mâi rú loei wâ rao jà sǎ-mât rák-sǎ rán pá dâi mái",
       "ko": "내가 아빠 가게를 지킬 수 있을지조차 모르겠어.",
       "vocab": [
         [
@@ -7939,22 +7939,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 122,
       "spk": "매우남",
       "th": "คุณวาฬอย่าลืมสิว่ายังมีแมวน้ำอยู่ทั้งคน แมวน้ำจะช่วยคิดหาทางออกให้เอง",
-      "roman": "khun wan yà luem sì wâ yang mi maeo-nám yù tháng khon maeo-nám chà chûai khít hǎ thang-òk hâi eng",
+      "roman": "khun wan yà luem sì wâ yang mi maeo-nám yù tháng khon maeo-nám jà chûai khít hǎ thang-òk hâi eng",
       "ko": "완 씨, 매우남이 있다는 거 잊지 마세요. 매우남이 같이 해결책을 찾아드릴게요.",
       "vocab": [
         [
           "อย่าลืมสิว่า",
-          "yà luem sì wâ",
+          "yàa luem sì wâa",
           "~라는 걸 잊지 마세요"
         ],
         [
           "อยู่ทั้งคน",
-          "yù tháng khon",
+          "yùu tháng khon",
           "버젓이/든든히 있다"
         ],
         [
           "คิดหาทางออก",
-          "khít hǎ thang-òk",
+          "khít hǎa thaang-òk",
           "해결책을 찾다"
         ]
       ],
@@ -7974,7 +7974,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "อย่าเครียดสิ",
-          "yà khrîat sì",
+          "yàa khrîat sì",
           "스트레스받지 마요"
         ],
         [
@@ -7994,12 +7994,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 148,
       "spk": "매우남",
       "th": "ถ้าเราสดใส สมองเราก็จะแล่น เดี๋ยวเราก็คิดออกเอง",
-      "roman": "thâ rao sòt-sǎi sà-mǒng rao kô chà lâen dǐao rao kô khít òk eng",
+      "roman": "thâ rao sòt-sǎi sà-mǒng rao kô jà lâen dǐao rao kô khít òk eng",
       "ko": "우리가 밝아야 머리도 잘 돌아가고 곧 방법이 떠오를 거예요.",
       "vocab": [
         [
           "ถ้า",
-          "thâ",
+          "thâa",
           "만약"
         ],
         [
@@ -8029,22 +8029,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 262,
       "spk": "매우남",
       "th": "เห็นว่าคุณวาฬกำลังจะเป่า ก็เลยรอจังหวะ",
-      "roman": "hěn wâ khun wan kam-lang chà pào kô loei ro chang-wà",
+      "roman": "hěn wâ khun wan kam-lang jà pào kô loei ro jang-wà",
       "ko": "완 씨가 불려고 하시는 게 보여서 타이밍 기다렸어요.",
       "vocab": [
         [
           "เห็นว่า",
-          "hěn wâ",
+          "hěn wâa",
           "~하는 게 보이다"
         ],
         [
           "กำลังจะเป่า",
-          "kam-lang chà pào",
+          "kam-lang jà pào",
           "막 불려고 하다"
         ],
         [
           "รอจังหวะ",
-          "ro chang-wà",
+          "roo jang-wà",
           "타이밍을 기다리다"
         ]
       ],
@@ -8059,17 +8059,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 274,
       "spk": "매우남",
       "th": "ทำไมใจร้ายจังอ่ะ อุตส่าห์มาพร้อมข่าวดี",
-      "roman": "tham-mai chai-rái chang à ùt-sà ma phróm khào di",
+      "roman": "tham-mai jai-rái jang à ùt-sà ma phróm khào di",
       "ko": "왜 그렇게 매정해요? 일부러 좋은 소식 들고 왔는데.",
       "vocab": [
         [
           "ใจร้าย",
-          "chai-rái",
+          "jai-ráai",
           "매정하다/못되다"
         ],
         [
           "จัง",
-          "chang",
+          "jang",
           "정말 ~하네"
         ],
         [
@@ -8079,7 +8079,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ข่าวดี",
-          "khào di",
+          "khào dii",
           "좋은 소식"
         ]
       ],
@@ -8154,17 +8154,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 76,
       "spk": "매우남",
       "th": "มีอะไรหรือเปล่าคะ หน้าเครียดจัง",
-      "roman": "mi à-rai rǔe plào khá nâ khrîat chang",
+      "roman": "mi à-rai rǔe plào khá nâ khrîat jang",
       "ko": "무슨 일 있으세요? 표정이 왜 그렇게 굳었어요?",
       "vocab": [
         [
           "มีอะไรหรือเปล่า",
-          "mi à-rai rǔe plào",
+          "mii à-rai rǔe plào",
           "무슨 일 있나요"
         ],
         [
           "หน้าเครียดจัง",
-          "nâ khrîat chang",
+          "nâa khrîat jang",
           "표정이 엄청 굳다"
         ]
       ],
@@ -8179,17 +8179,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 234,
       "spk": "완",
       "th": "แมวน้ำรู้ใช่มั้ย ว่าถ้าเรารู้ เราก็จะไม่รับเงิน",
-      "roman": "maeo-nám rú châi mái wâ thâ rao rú rao kô chà mâi ráp ngoen",
+      "roman": "maeo-nám rú châi mái wâ thâ rao rú rao kô jà mâi ráp ngoen",
       "ko": "내가 알았으면 돈 안 받았을 거라는 거 알지?",
       "vocab": [
         [
           "รู้ใช่มั้ย",
-          "rú châi mái",
+          "rúu châi mái",
           "알지?"
         ],
         [
           "ถ้าเรารู้",
-          "thâ rao rú",
+          "thâa rao rúu",
           "내가 알았더라면"
         ],
         [
@@ -8209,17 +8209,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 244,
       "spk": "매우남",
       "th": "แมวน้ำไม่ได้โกหกจริงๆ นะคุณวาฬ",
-      "roman": "maeo-nám mâi dâi ko-hòk ching-ching ná khun wan",
+      "roman": "maeo-nám mâi dâi ko-hòk jing-jing ná khun wan",
       "ko": "매우남 진짜 거짓말한 거 아니에요, 완 씨.",
       "vocab": [
         [
           "ไม่ได้โกหก",
-          "mâi dâi ko-hòk",
+          "mâi dâi koo-hòk",
           "거짓말한 게 아니다"
         ],
         [
           "จริงๆ นะ",
-          "ching-ching ná",
+          "jing-jing ná",
           "정말이에요"
         ]
       ],
@@ -8234,17 +8234,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 266,
       "spk": "매우남",
       "th": "แมวน้ำอยากใช้ชีวิตกับคุณวาฬจริงๆ นะ",
-      "roman": "maeo-nám yàk chái chi-wít kàp khun wan ching-ching ná",
+      "roman": "maeo-nám yàk chái chi-wít kàp khun wan jing-jing ná",
       "ko": "매우남은 정말 완 씨와 함께 살고 싶어요.",
       "vocab": [
         [
           "อยาก",
-          "yàk",
+          "yàak",
           "~하고 싶다"
         ],
         [
           "ใช้ชีวิต",
-          "chái chi-wít",
+          "chái chii-wít",
           "삶을 살다/함께 지내다"
         ],
         [
@@ -8274,7 +8274,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ไม่อยาก",
-          "mâi yàk",
+          "mâi yàak",
           "~하고 싶지 않다"
         ],
         [
@@ -8294,17 +8294,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 336,
       "spk": "완",
       "th": "แต่ตอนเนี้ย เราไม่อยากได้รับความช่วยเหลือจากแมวน้ำแล้ว",
-      "roman": "tàe ton nía rao mâi yàk dâi-ráp khwam-chûai-lǔea chàk maeo-nám láeo",
+      "roman": "tàe ton nía rao mâi yàk dâi-ráp khwam-chûai-lǔea jàak maeo-nám láeo",
       "ko": "근데 지금은 이제 매우남의 도움은 받고 싶지 않아.",
       "vocab": [
         [
           "ตอนเนี้ย",
-          "ton nía",
+          "toon nía",
           "지금은"
         ],
         [
           "ไม่อยากได้รับ",
-          "mâi yàk dâi-ráp",
+          "mâi yàak dâi-ráp",
           "받고 싶지 않다"
         ],
         [
@@ -8329,12 +8329,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 151,
       "spk": "완 · 독백",
       "th": "จนได้มาเจอแมวน้ำ คนที่ทำให้เราเปลี่ยนความรู้สึกนั้นไปโดยที่เราไม่รู้ตัว",
-      "roman": "chon dâi ma choe maeo-nám khon thî tham hâi rao plìan khwam-rú-sùek nán pai doi thî rao mâi rú-tua",
+      "roman": "jon dâi ma joe maeo-nám khon thî tham hâi rao plìan khwam-rú-sùek nán pai doi thî rao mâi rú-tua",
       "ko": "나도 모르게 그 마음을 바꾸게 만든 매우남을 만나기 전까지.",
       "vocab": [
         [
           "จนได้มาเจอ",
-          "chon dâi ma choe",
+          "jon dâi maa joe",
           "만나게 되기까지"
         ],
         [
@@ -8344,12 +8344,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ความรู้สึก",
-          "khwam-rú-sùek",
+          "khwam-rúu-sùek",
           "감정"
         ],
         [
           "ไม่รู้ตัว",
-          "mâi rú-tua",
+          "mâi rúu-tua",
           "자신도 모르게"
         ]
       ],
@@ -8364,12 +8364,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 199,
       "spk": "완 · 독백",
       "th": "เราคิดว่าเราเปลี่ยนไปแล้ว แต่จริงๆ เราก็ยังคงเป็นวาฬที่ไม่ได้เรื่องเหมือนเดิม",
-      "roman": "rao khít wâ rao plìan pai láeo tàe ching-ching rao kô yang khong pen wan thî mâi dâi rûeang mǔean doem",
+      "roman": "rao khít wâ rao plìan pai láeo tàe jing-jing rao kô yang khong pen wan thî mâi dâi rûeang mǔean doem",
       "ko": "내가 변했다고 생각했는데, 사실 난 여전히 한심한 완 그대로였어.",
       "vocab": [
         [
           "คิดว่า",
-          "khít wâ",
+          "khít wâa",
           "~라고 생각했다"
         ],
         [
@@ -8424,17 +8424,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 395,
       "spk": "매우남",
       "th": "คุณสมต้องดีใจแน่ๆ เพราะแมวน้ำกับคุณวาฬตั้งใจทำให้มากๆ ใช่มั้ย",
-      "roman": "khun sǒm tông di-chai nâe-nâe phró maeo-nám kàp khun wan tâng-chai tham hâi mâk-mâk châi mái",
+      "roman": "khun sǒm tông di-jai nâe-nâe phró maeo-nám kàp khun wan tâng-jai tham hâi mâk-mâk châi mái",
       "ko": "솜이 분명 엄청 좋아할 거예요, 매우남이랑 완 씨가 정성껏 만들어줬으니까요, 맞죠?",
       "vocab": [
         [
           "ต้องดีใจแน่ๆ",
-          "tông di-chai nâe-nâe",
+          "tông dii-jai nâe-nâe",
           "분명 기뻐할 것이다"
         ],
         [
           "ตั้งใจทำให้",
-          "tâng-chai tham hâi",
+          "tâng-jai tham hâi",
           "정성껏 만들어 주다"
         ],
         [
@@ -8464,7 +8464,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "น่ารักมากเลย",
-          "nâ-rák mâk loei",
+          "nâa-rák mâak loei",
           "너무 귀엽다"
         ]
       ],
@@ -8494,7 +8494,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "เลยมา",
-          "loei ma",
+          "loei maa",
           "그래서 왔다"
         ]
       ],
@@ -8509,22 +8509,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 73,
       "spk": "매우남",
       "th": "ไหนบอกว่าไม่อยากรับความช่วยเหลือจากใครไง",
-      "roman": "nǎi bòk wâ mâi yàk ráp khwam-chûai-lǔea chàk khrai ngai",
+      "roman": "nǎi bòk wâ mâi yàk ráp khwam-chûai-lǔea jàak khrai ngai",
       "ko": "누구 도움도 받기 싫다고 하셨잖아요.",
       "vocab": [
         [
           "ไหนบอกว่า",
-          "nǎi bòk wâ",
+          "nǎi bòok wâa",
           "분명 ~라고 했잖아요"
         ],
         [
           "ไม่อยากรับ",
-          "mâi yàk ráp",
+          "mâi yàak ráp",
           "받고 싶지 않다"
         ],
         [
           "จากใคร",
-          "chàk khrai",
+          "jàak khrai",
           "누구로부터"
         ]
       ],
@@ -8544,7 +8544,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "แค่นี้",
-          "khâe ní",
+          "khâe níi",
           "이 정도"
         ],
         [
@@ -8569,7 +8569,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 92,
       "spk": "완",
       "th": "ไม่แน่นะ เขาอาจจะเป็นเพื่อนที่ดีให้เราได้ก็ได้ อย่างที่แมวน้ำบอก",
-      "roman": "mâi nâe ná khǎo àt chà pen phûean thî di hâi rao dâi kô dâi yàng thî maeo-nám bòk",
+      "roman": "mâi nâe ná khǎo àt jà pen phûean thî di hâi rao dâi kô dâi yàng thî maeo-nám bòk",
       "ko": "모르지, 매우남 말대로 우리한테 좋은 친구가 되어줄 수도 있잖아.",
       "vocab": [
         [
@@ -8579,17 +8579,17 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อาจจะเป็น",
-          "àt chà pen",
+          "àat jà pen",
           "~일 수도 있다"
         ],
         [
           "เพื่อนที่ดี",
-          "phûean thî di",
+          "phûean thîi dii",
           "좋은 친구"
         ],
         [
           "อย่างที่...บอก",
-          "yàng thî ... bòk",
+          "yàang thîi ... bòok",
           "~가 말한 대로"
         ]
       ],
@@ -8604,17 +8604,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 421,
       "spk": "매우남 · 독백",
       "th": "คุณวาฬจะโกรธมากมั้ยเนี่ย ไม่น่าไปประชดแบบนั้นเลย",
-      "roman": "khun wan chà kròt mâk mái nîa mâi nâ pai prà-chót bàep nán loei",
+      "roman": "khun wan jà kròt mâk mái nîa mâi nâ pai prà-chót bàep nán loei",
       "ko": "완 씨가 많이 화나셨을까, 그렇게 비꼬지 말걸.",
       "vocab": [
         [
           "โกรธ",
-          "kròt",
+          "kròot",
           "화나다"
         ],
         [
           "ไม่น่า...เลย",
-          "mâi nâ ... loei",
+          "mâi nâa ... loei",
           "~하지 말걸 그랬다"
         ],
         [
@@ -8644,7 +8644,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ไม่อยากให้",
-          "mâi yàk hâi",
+          "mâi yàak hâi",
           "~하게 하기 싫다"
         ],
         [
@@ -8664,17 +8664,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 32,
       "spk": "완 · 독백",
       "th": "เราเสียใจมากเลยที่ทำตัวแบบนั้น",
-      "roman": "rao sǐa-chai mâk loei thî tham-tua bàep nán",
+      "roman": "rao sǐa-jai mâk loei thî tham-tua bàep nán",
       "ko": "그렇게 굴어서 너무 미안하고 속상해.",
       "vocab": [
         [
           "เสียใจ",
-          "sǐa-chai",
+          "sǐa-jai",
           "속상하다/후회되다"
         ],
         [
           "มากเลย",
-          "mâk loei",
+          "mâak loei",
           "정말 많이"
         ],
         [
@@ -8694,17 +8694,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 73,
       "spk": "매우남",
       "th": "เราจะยังไม่ยกโทษให้คุณวาฬ แล้วก็จะไม่ช่วยเหลืออะไรคุณวาฬอีก",
-      "roman": "rao chà yang mâi yók-thôt hâi khun wan láeo kô chà mâi chûai-lǔea à-rai khun wan ìk",
+      "roman": "rao jà yang mâi yók-thôt hâi khun wan láeo kô jà mâi chûai-lǔea à-rai khun wan ìk",
       "ko": "완 씨 아직 용서 안 할 거고, 앞으로 아무것도 안 도와드릴 거예요.",
       "vocab": [
         [
           "จะยังไม่",
-          "chà yang mâi",
+          "jà yang mâi",
           "아직 ~하지 않을 것이다"
         ],
         [
           "ยกโทษให้",
-          "yók-thôt hâi",
+          "yók-thôot hâi",
           "용서하다"
         ],
         [
@@ -8734,12 +8734,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ทำงาน",
-          "tham-ngan",
+          "tham-ngaan",
           "일하다"
         ],
         [
           "ใช้หนี้",
-          "chái-nî",
+          "chái-nîi",
           "빚을 갚다"
         ]
       ],
@@ -8754,12 +8754,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 197,
       "spk": "매우남",
       "th": "ไม่ได้จะให้นวด จะให้ติดผ้าม่าน",
-      "roman": "mâi dâi chà hâi nûat chà hâi tìt phâ-mân",
+      "roman": "mâi dâi jà hâi nûat jà hâi tìt phâ-mân",
       "ko": "마사지하라는 게 아니라 커튼 달아달라는 거예요.",
       "vocab": [
         [
           "ไม่ได้จะ",
-          "mâi dâi chà",
+          "mâi dâi jà",
           "~하려는 게 아니다"
         ],
         [
@@ -8769,7 +8769,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ติดผ้าม่าน",
-          "tìt phâ-mân",
+          "tìt phâa-mâan",
           "커튼을 달다"
         ]
       ],
@@ -8819,17 +8819,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 377,
       "spk": "완",
       "th": "พี่ขอโทษนะ แล้วพี่ก็สัญญาว่าพี่จะไม่ทำให้แมวน้ำต้องร้องไห้อีก",
-      "roman": "phî khǒ-thôt ná láeo phî kô sǎn-ya wâ phî chà mâi tham hâi maeo-nám tông róng-hâi ìk",
+      "roman": "phî khǒ-thôt ná láeo phî kô sǎn-ya wâ phî jà mâi tham hâi maeo-nám tông róng-hâi ìk",
       "ko": "언니가 미안해, 그리고 다시는 매우남 울리지 않겠다고 약속할게.",
       "vocab": [
         [
           "พี่",
-          "phî",
+          "phîi",
           "언니"
         ],
         [
           "สัญญาว่า",
-          "sǎn-ya wâ",
+          "sǎn-ya wâa",
           "~라고 약속하다"
         ],
         [
@@ -8839,7 +8839,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ร้องไห้อีก",
-          "róng-hâi ìk",
+          "róong-hâi ìik",
           "다시 울다"
         ]
       ],
@@ -8869,7 +8869,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อีกนะ",
-          "ìk ná",
+          "ìik ná",
           "다시는 ~요"
         ]
       ],
@@ -8884,27 +8884,27 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 190,
       "spk": "매우남",
       "th": "คุณวาฬจำตอนที่เราเอารูปแม่ตอนแต่งงานใหม่ให้ดูได้มั้ย",
-      "roman": "khun wan cham ton thî rao ao rûp mâe ton tàeng-ngan mài hâi du dâi mái",
+      "roman": "khun wan jam ton thî rao ao rûp mâe ton tàeng-ngan mài hâi du dâi mái",
       "ko": "제가 엄마 재혼 사진 보여드렸던 때 기억하세요?",
       "vocab": [
         [
           "จำ...ได้มั้ย",
-          "cham ... dâi mái",
+          "jam ... dâi mái",
           "~기억할 수 있나요?"
         ],
         [
           "รูปแม่",
-          "rûp mâe",
+          "rûup mâe",
           "엄마 사진"
         ],
         [
           "แต่งงานใหม่",
-          "tàeng-ngan mài",
+          "tàeng-ngaan mài",
           "재혼하다"
         ],
         [
           "ให้ดู",
-          "hâi du",
+          "hâi duu",
           "보여주다"
         ]
       ],
@@ -8919,22 +8919,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 217,
       "spk": "완",
       "th": "จำได้สิ แมวน้ำอยากจะเล่าอะไรให้พี่ฟังหรือเปล่า",
-      "roman": "cham dâi sì maeo-nám yàk chà lâo à-rai hâi phî fang rǔe plào",
+      "roman": "jam dâi sì maeo-nám yàk jà lâo à-rai hâi phî fang rǔe plào",
       "ko": "기억하지, 매우남 언니한테 무슨 얘기 해주고 싶은 거 있어?",
       "vocab": [
         [
           "จำได้สิ",
-          "cham dâi sì",
+          "jam dâi sì",
           "당연히 기억하지"
         ],
         [
           "อยากจะเล่า",
-          "yàk chà lâo",
+          "yàak jà lâo",
           "이야기하고 싶다"
         ],
         [
           "ให้พี่ฟัง",
-          "hâi phî fang",
+          "hâi phîi fang",
           "언니한테 들려주다"
         ],
         [
@@ -8954,7 +8954,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 259,
       "spk": "매우남",
       "th": "เราไม่เคยได้รับคำชมจากเขาเลยอ่ะ ไม่ว่าจะดีแค่ไหน",
-      "roman": "rao mâi khoei dâi-ráp kham-chom chàk khǎo loei à mâi wâ chà di khâe nǎi",
+      "roman": "rao mâi khoei dâi-ráp kham-chom jàak khǎo loei à mâi wâ jà di khâe nǎi",
       "ko": "아무리 잘해도 그분한테 칭찬받아본 적이 한 번도 없어요.",
       "vocab": [
         [
@@ -8969,7 +8969,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ไม่ว่าจะ...แค่ไหน",
-          "mâi wâ chà ... khâe nǎi",
+          "mâi wâa jà ... khâe nǎi",
           "아무리 ~해도"
         ]
       ],
@@ -8999,7 +8999,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "มีประโยชน์",
-          "mi prà-yòt",
+          "mii prà-yòt",
           "쓸모 있다"
         ],
         [
@@ -9034,7 +9034,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "มากเลยนะ",
-          "mâk loei ná",
+          "mâak loei ná",
           "정말 많이 ~야"
         ]
       ],
@@ -9054,7 +9054,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "อีกทีนึง",
-          "ìk thi nueng",
+          "ìik thii nueng",
           "한 번 더"
         ],
         [
@@ -9074,7 +9074,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 473,
       "spk": "매우남",
       "th": "หอมจัง",
-      "roman": "hǒm chang",
+      "roman": "hǒm jang",
       "ko": "냄새 좋다.",
       "vocab": [
         [
@@ -9084,7 +9084,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "จัง",
-          "chang",
+          "jang",
           "정말 ~하네"
         ]
       ],
@@ -9099,22 +9099,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 478,
       "spk": "완",
       "th": "เงินที่แมวน้ำให้มา เดี๋ยวพี่จะรีบคืนนะ ช่วงนี้ร้านกำลังไปได้ดี",
-      "roman": "ngoen thî maeo-nám hâi ma dǐao phî chà rîp khuen ná chûang ní rán kam-lang pai dâi di",
+      "roman": "ngoen thî maeo-nám hâi ma dǐao phî jà rîp khuen ná chûang ní rán kam-lang pai dâi di",
       "ko": "매우남이 준 돈 언니가 얼른 갚을게, 요즘 가게가 잘되고 있어.",
       "vocab": [
         [
           "เดี๋ยวพี่จะรีบคืน",
-          "dǐao phî chà rîp khuen",
+          "dǐao phîi jà rîip khuen",
           "언니가 얼른 갚을게"
         ],
         [
           "ช่วงนี้",
-          "chûang ní",
+          "chûang níi",
           "요즘"
         ],
         [
           "กำลังไปได้ดี",
-          "kam-lang pai dâi di",
+          "kam-lang pai dâi dii",
           "잘되어 가고 있다"
         ]
       ],
@@ -9129,7 +9129,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 497,
       "spk": "완",
       "th": "นี่แมวน้ำหึงเหรอ พี่บอกแล้วไงว่าพี่กับม่านมุกอ่ะ ไม่มีอะไรจริงๆ",
-      "roman": "nî maeo-nám hǔeng rǒe phî bòk láeo ngai wâ phî kàp mân-múk à mâi mi à-rai ching-ching",
+      "roman": "nî maeo-nám hǔeng rǒe phî bòk láeo ngai wâ phî kàp mân-múk à mâi mi à-rai jing-jing",
       "ko": "어, 매우남 질투하는 거야? 언니랑 만묵은 진짜 아무 사이 아니라고 했잖아.",
       "vocab": [
         [
@@ -9139,12 +9139,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "บอกแล้วไงว่า",
-          "bòk láeo ngai wâ",
+          "bòok láeo ngai wâa",
           "~라고 말했잖아"
         ],
         [
           "ไม่มีอะไรจริงๆ",
-          "mâi mi à-rai ching-ching",
+          "mâi mii à-rai jing-jing",
           "정말 아무것도 없다"
         ]
       ],
@@ -9169,7 +9169,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "รูดซิป",
-          "rût síp",
+          "rûut síp",
           "지퍼를 올리다"
         ],
         [
@@ -9189,7 +9189,7 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 783,
       "spk": "완",
       "th": "ไม่ต้องกังวลนะ เราจะผ่านมันไปด้วยกัน พี่จะอยู่เคียงข้างแมวน้ำเสมอนะ",
-      "roman": "mâi tông kang-won ná rao chà phàn man pai dûai kan phî chà yù khiang-khâng maeo-nám sà-mǒe ná",
+      "roman": "mâi tông kang-won ná rao jà phàn man pai dûai kan phî jà yù khiang-khâng maeo-nám sà-mǒe ná",
       "ko": "걱정하지 마, 우리 같이 이겨낼 거야. 언니가 늘 매우남 곁에 있을게.",
       "vocab": [
         [
@@ -9199,7 +9199,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "ผ่านมันไป",
-          "phàn man pai",
+          "phàan man pai",
           "그걸 이겨내다"
         ],
         [
@@ -9209,7 +9209,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยู่เคียงข้าง",
-          "yù khiang-khâng",
+          "yùu khiang-khâang",
           "곁에 있다"
         ]
       ],
@@ -9229,7 +9229,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ที่ผ่านมา",
-          "thî phàn ma",
+          "thîi phàan maa",
           "그동안"
         ],
         [
@@ -9244,7 +9244,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยากช่วยซ่อม",
-          "yàk chûai sôm",
+          "yàak chûai sôom",
           "고쳐주고 싶다"
         ]
       ],
@@ -9259,22 +9259,22 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 609,
       "spk": "완",
       "th": "หลังจากเนี้ย เราอาจจะไม่ต้องซื้อของเข้าร้านแล้วนะ",
-      "roman": "lǎng chàk nía rao àt chà mâi tông súe khǒng khâo rán láeo ná",
+      "roman": "lǎng jàak nía rao àt jà mâi tông súe khǒng khâo rán láeo ná",
       "ko": "앞으로는 가게에 물건 안 들여놔도 될지도 몰라.",
       "vocab": [
         [
           "หลังจากเนี้ย",
-          "lǎng chàk nía",
+          "lǎng jàak nía",
           "앞으로/이 다음부터"
         ],
         [
           "อาจจะไม่ต้อง",
-          "àt chà mâi tông",
+          "àat jà mâi tông",
           "~할 필요 없을지도 모른다"
         ],
         [
           "ซื้อของเข้าร้าน",
-          "súe khǒng khâo rán",
+          "súe khǒong khâo ráan",
           "가게에 물건을 들여놓다"
         ]
       ],
@@ -9304,7 +9304,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "งานออฟฟิศ",
-          "ngan-òf-fít",
+          "ngaan-òf-fít",
           "회사 일"
         ],
         [
@@ -9334,7 +9334,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "เรื่องนี้",
-          "rûeang ní",
+          "rûeang níi",
           "이 일"
         ],
         [
@@ -9344,7 +9344,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "มากกว่า",
-          "mâk kwà",
+          "mâak kwà",
           "~보다 더"
         ]
       ],
@@ -9364,7 +9364,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ไม่อยากให้...ไป",
-          "mâi yàk hâi ... pai",
+          "mâi yàak hâi ... pai",
           "~가 가지 않았으면 좋겠다"
         ],
         [
@@ -9389,12 +9389,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "เราว่า",
-          "rao wâ",
+          "rao wâa",
           "제 생각엔"
         ],
         [
           "อย่าไปเลยนะ",
-          "yà pai loei ná",
+          "yàa pai loei ná",
           "제발 가지 마세요"
         ]
       ],
@@ -9409,17 +9409,17 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 815,
       "spk": "매우남 · 독백",
       "th": "เราว่าเดี๋ยวเรามาตั้งใจทำร้านชำกัน มันก็น่าจะซัคเซสนะ",
-      "roman": "rao wâ dǐao rao ma tâng-chai tham rán-cham kan man kô nâ chà sák-sêt ná",
+      "roman": "rao wâ dǐao rao ma tâng-jai tham rán-cham kan man kô nâ jà sák-sêt ná",
       "ko": "우리 열심히 잡화점 하면 분명 성공할 것 같은데.",
       "vocab": [
         [
           "ตั้งใจทำ",
-          "tâng-chai tham",
+          "tâng-jai tham",
           "열심히 하다"
         ],
         [
           "น่าจะ",
-          "nâ chà",
+          "nâa jà",
           "~일 것 같다"
         ],
         [
@@ -9444,7 +9444,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ถ้า",
-          "thâ",
+          "thâa",
           "만약"
         ],
         [
@@ -9454,7 +9454,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อยากให้...ไปมั้ย",
-          "yàk hâi ... pai mái",
+          "yàak hâi ... pai mái",
           "갔으면 좋겠어?"
         ]
       ],
@@ -9474,12 +9474,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ไม่ว่าใคร",
-          "mâi wâ khrai",
+          "mâi wâa khrai",
           "그 누구도"
         ],
         [
           "ไม่มีสิทธิ์",
-          "mâi mi sìt",
+          "mâi mii sìt",
           "권리가 없다"
         ],
         [
@@ -9509,17 +9509,17 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "อยากไปไหน",
-          "yàk pai nǎi",
+          "yàak pai nǎi",
           "어디 가고 싶은지"
         ],
         [
           "อยากทำอะไร",
-          "yàk tham à-rai",
+          "yàak tham à-rai",
           "뭘 하고 싶은지"
         ],
         [
           "ลิสต์มา",
-          "lít ma",
+          "lít maa",
           "리스트로 적어 오다"
         ]
       ],
@@ -9539,7 +9539,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "พร้อม",
-          "phróm",
+          "phróom",
           "준비되다"
         ],
         [
@@ -9554,7 +9554,7 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "พี่สาวคนสวย",
-          "phî-sǎo khon sǔai",
+          "phîi-sǎo khon sǔai",
           "예쁜 언니"
         ]
       ],
@@ -9574,7 +9574,7 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "พร้อมแล้ว",
-          "phróm láeo",
+          "phróom láeo",
           "준비됐다"
         ],
         [
@@ -9629,12 +9629,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "อย่า",
-          "yà",
+          "yàa",
           "~하지 마"
         ],
         [
           "ทำหน้า",
-          "tham nâ",
+          "tham nâa",
           "표정을 짓다"
         ],
         [
@@ -9664,12 +9664,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "อันนี้",
-          "an ní",
+          "an níi",
           "이것"
         ],
         [
           "ต้องหา",
-          "tông hǎ",
+          "tông hǎa",
           "찾아야 한다"
         ]
       ],
@@ -9689,17 +9689,17 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "กำลัง...อยู่",
-          "kam-lang ... yù",
+          "kam-lang ... yùu",
           "~하고 있는 중이다"
         ],
         [
           "หา",
-          "hǎ",
+          "hǎa",
           "찾다"
         ],
         [
           "อันนี้",
-          "an ní",
+          "an níi",
           "이것"
         ],
         [
@@ -9724,12 +9724,12 @@ window.DRAMA_DATA["whale-store"] = {
       "vocab": [
         [
           "ร้านนี้",
-          "rán ní",
+          "ráan níi",
           "이 가게"
         ],
         [
           "มี...ขาย",
-          "mi ... khǎi",
+          "mii ... khǎai",
           "~을 팔다"
         ],
         [
@@ -9779,12 +9779,12 @@ window.DRAMA_DATA["whale-store"] = {
       "sec": 565,
       "spk": "완 · 독백",
       "th": "อย่ากลัวการเปลี่ยนแปลงเลยค่ะ เพราะทุกการเปลี่ยนแปลงจะมีสิ่งดีๆ อยู่เสมอ",
-      "roman": "yà klua kan-plìan-plaeng loei khâ phró thúk kan-plìan-plaeng chà mi sìng di-di yù sà-mǒe",
+      "roman": "yà klua kan-plìan-plaeng loei khâ phró thúk kan-plìan-plaeng jà mi sìng di-di yù sà-mǒe",
       "ko": "변화를 두려워하지 마세요, 모든 변화 속엔 늘 좋은 일이 있으니까요.",
       "vocab": [
         [
           "อย่ากลัว",
-          "yà klua",
+          "yàa klua",
           "두려워하지 마"
         ],
         [
@@ -9794,12 +9794,12 @@ window.DRAMA_DATA["whale-store"] = {
         ],
         [
           "สิ่งดีๆ",
-          "sìng di-di",
+          "sìng dii-dii",
           "좋은 것들"
         ],
         [
           "อยู่เสมอ",
-          "yù sà-mǒe",
+          "yùu sà-mǒe",
           "늘 있다"
         ]
       ],

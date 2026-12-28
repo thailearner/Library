@@ -729,7 +729,7 @@ window.DRAMA_DATA["pluto"] = {
         ],
         [
           "มองไม่เห็น",
-          "mong mâi hěn",
+          "moong mâi hěn",
           "보이지 않다"
         ],
         [
@@ -1334,7 +1334,7 @@ window.DRAMA_DATA["pluto"] = {
         ],
         [
           "ตามองเห็น",
-          "taa mong hěn",
+          "taa moong hěn",
           "눈이 보이다"
         ]
       ],
@@ -2414,7 +2414,7 @@ window.DRAMA_DATA["pluto"] = {
         ],
         [
           "น้อยใจ",
-          "nói-jai",
+          "nóoi-jai",
           "서운하다, 토라지다"
         ]
       ],
@@ -2734,7 +2734,7 @@ window.DRAMA_DATA["pluto"] = {
         ],
         [
           "น้องสาว",
-          "nóng-sǎao",
+          "nóong-sǎao",
           "여동생"
         ],
         [
@@ -3554,7 +3554,7 @@ window.DRAMA_DATA["pluto"] = {
         ],
         [
           "แอบมอง",
-          "àep mong",
+          "àep moong",
           "몰래 쳐다보다"
         ]
       ],
@@ -3799,7 +3799,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 208,
       "spk": "아이운",
       "th": "ก็เวลาเรารู้สึกกับใคร เราก็มักจะมองว่าเขาดี เขาสูงส่ง จนกลายมากดตัวเองแบบไม่รู้ตัวไง",
-      "roman": "gɔ̂ɔ wee-laa rao rúu-sʉ̀k gàp khrai, rao gɔ̂ɔ mák jà mɔɔng wâa khǎo dii khǎo sǔung-sòng, jon glaai maa gòt dtua-eeng bɛ̀ɛp mâi rúu-dtua ngai",
+      "roman": "kô wee-laa rao rúu-sùek kàp khrai, rao kô mák jà moong wâa khǎo dii khǎo sǔung-sòng, jon klaai maa kòt tua-eeng bàep mâi rúu-tua ngai",
       "ko": "누군가한테 마음이 생기면 그 사람이 너무 좋고 대단해 보여서 나도 모르게 자신을 낮추게 되잖아.",
       "vocab": [
         [
@@ -3809,12 +3809,12 @@ window.DRAMA_DATA["pluto"] = {
         ],
         [
           "กดตัวเอง",
-          "gòt dtua-eeng",
+          "kòt tua-eeng",
           "스스로를 낮추다"
         ],
         [
           "ไม่รู้ตัว",
-          "mâi rúu-dtua",
+          "mâi rúu-tua",
           "자기도 모르게"
         ]
       ],
