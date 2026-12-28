@@ -3058,21 +3058,25 @@
       });
 
       card.querySelector('.btn-bm').addEventListener('click', () => {
+        const prevY = window.scrollY;
+        const prevCount = Math.max(SCENE_PAGE_SIZE, renderedSceneCount);
         const dst = getDramaState(currentDrama.id);
         const idx = dst.bookmarks.indexOf(s.id);
         if (idx >= 0) dst.bookmarks.splice(idx, 1);
         else dst.bookmarks.push(s.id);
         saveGlobalState();
-        renderStudy();
+        renderStudy({ minScenes: prevCount, preserveScrollY: prevY });
       });
 
       card.querySelector('.btn-lrn').addEventListener('click', () => {
+        const prevY = window.scrollY;
+        const prevCount = Math.max(SCENE_PAGE_SIZE, renderedSceneCount);
         const dst = getDramaState(currentDrama.id);
         const idx = dst.learned.indexOf(s.id);
         if (idx >= 0) dst.learned.splice(idx, 1);
         else dst.learned.push(s.id);
         saveGlobalState();
-        renderStudy();
+        renderStudy({ minScenes: prevCount, preserveScrollY: prevY });
       });
 
       card.querySelector('.tts-btn').addEventListener('click', () => {
@@ -3220,8 +3224,130 @@
       drawerArrow.textContent = drawerOpen ? '▴' : '▾';
     }
 
-    function renderStudy() {
+    const SCENE_PAGE_SIZE = 30;
+    let pendingRenderItems = [];
+    let pendingRenderCursor = 0;
+    let renderedSceneCount = 0;
+    let currentRenderCounts = null;
+    let listObserver = null;
+    let listSentinel = null;
+
+    function resetLazyList() {
+      if (listObserver) {
+        listObserver.disconnect();
+        listObserver = null;
+      }
+      if (listSentinel && listSentinel.parentNode) {
+        listSentinel.parentNode.removeChild(listSentinel);
+      }
+      listSentinel = null;
+      pendingRenderItems = [];
+      pendingRenderCursor = 0;
+      renderedSceneCount = 0;
+      currentRenderCounts = null;
+    }
+
+    function appendNextSceneBatch(targetSceneCount) {
+      if (!currentRenderCounts || pendingRenderCursor >= pendingRenderItems.length) {
+        if (listObserver) {
+          listObserver.disconnect();
+          listObserver = null;
+        }
+        if (listSentinel && listSentinel.parentNode) {
+          listSentinel.parentNode.removeChild(listSentinel);
+        }
+        listSentinel = null;
+        return;
+      }
+
+      const limit = typeof targetSceneCount === 'number'
+        ? targetSceneCount
+        : (renderedSceneCount + SCENE_PAGE_SIZE);
+      const frag = document.createDocumentFragment();
+
+      while (pendingRenderCursor < pendingRenderItems.length && renderedSceneCount < limit) {
+        const item = pendingRenderItems[pendingRenderCursor++];
+        if (item.type === 'banner') {
+          const p = item.pattern;
+          const banner = document.createElement('div');
+          banner.className = 'pattern-banner';
+          banner.innerHTML =
+            '<div class="pattern-banner-top">' +
+              '<span class="pattern-num-badge">' + p.id + '</span>' +
+              '<span class="pattern-banner-th">' + escHtml(p.th) + '</span>' +
+              '<span class="pattern-banner-roman">' + escHtml(p.roman) + '</span>' +
+            '</div>' +
+            '<div class="pattern-banner-ko">' + escHtml(p.ko) + '</div>';
+          frag.appendChild(banner);
+        } else {
+          frag.appendChild(buildSceneCard(item.scene, currentRenderCounts));
+          renderedSceneCount++;
+        }
+      }
+
+      if (listSentinel && listSentinel.parentNode === contentList) {
+        contentList.insertBefore(frag, listSentinel);
+      } else {
+        contentList.appendChild(frag);
+      }
+
+      if (pendingRenderCursor >= pendingRenderItems.length) {
+        if (listObserver) {
+          listObserver.disconnect();
+          listObserver = null;
+        }
+        if (listSentinel && listSentinel.parentNode) {
+          listSentinel.parentNode.removeChild(listSentinel);
+        }
+        listSentinel = null;
+      }
+    }
+
+    function startLazyRender(items, counts, initialScenes) {
+      pendingRenderItems = items;
+      pendingRenderCursor = 0;
+      renderedSceneCount = 0;
+      currentRenderCounts = counts;
+
+      listSentinel = document.createElement('div');
+      listSentinel.className = 'list-sentinel';
+      listSentinel.style.height = '1px';
+      contentList.appendChild(listSentinel);
+
+      appendNextSceneBatch(Math.max(SCENE_PAGE_SIZE, initialScenes || SCENE_PAGE_SIZE));
+
+      if (pendingRenderCursor < pendingRenderItems.length && listSentinel && 'IntersectionObserver' in window) {
+        listObserver = new IntersectionObserver(entries => {
+          if (entries.some(entry => entry.isIntersecting)) {
+            appendNextSceneBatch();
+          }
+        }, { rootMargin: '300px 0px' });
+        listObserver.observe(listSentinel);
+      } else if (pendingRenderCursor < pendingRenderItems.length) {
+        appendNextSceneBatch(items.length);
+      }
+    }
+
+    function ensureSceneRenderedAndScroll(sceneId) {
+      if (!sceneId) return;
+      let el = contentList.querySelector('.scene-card[data-scene-id="' + sceneId + '"]');
+      if (!el && pendingRenderCursor < pendingRenderItems.length) {
+        const targetPos = pendingRenderItems.findIndex(item => item.type === 'scene' && item.scene.id === sceneId);
+        if (targetPos >= 0) {
+          let neededScenes = 0;
+          for (let i = 0; i <= targetPos; i++) {
+            if (pendingRenderItems[i].type === 'scene') neededScenes++;
+          }
+          appendNextSceneBatch(Math.max(renderedSceneCount, neededScenes));
+          el = contentList.querySelector('.scene-card[data-scene-id="' + sceneId + '"]');
+        }
+      }
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function renderStudy(options) {
       if (!currentDrama) return;
+      const opts = options || {};
       const d = currentDrama;
       const c = getCounts();
       studyProgressPill.textContent = '익힘 ' + c.learnedCount + ' / ' + c.total;
@@ -3246,6 +3372,7 @@
       patternDrawer.classList.toggle('is-hidden', nav.tab !== 'patterns');
       subFilterBar.classList.toggle('is-hidden', nav.tab !== 'episodes' && nav.tab !== 'review');
 
+      resetLazyList();
       contentList.innerHTML = '';
 
       if (nav.tab === 'patterns') {
@@ -3262,7 +3389,7 @@
 
         const targetPatterns = nav.patternId === 'ALL' ? d.patterns : (PATTERN_MAP[nav.patternId] ? [PATTERN_MAP[nav.patternId]] : d.patterns);
         let shown = 0;
-        const frag = document.createDocumentFragment();
+        const items = [];
         targetPatterns.forEach(p => {
           const matched = d.scenes.filter(s =>
             s.p === p.id &&
@@ -3271,18 +3398,9 @@
             matchesSearch(s, qNorm)
           );
           if (!matched.length) return;
-          const banner = document.createElement('div');
-          banner.className = 'pattern-banner';
-          banner.innerHTML =
-            '<div class="pattern-banner-top">' +
-              '<span class="pattern-num-badge">' + p.id + '</span>' +
-              '<span class="pattern-banner-th">' + escHtml(p.th) + '</span>' +
-              '<span class="pattern-banner-roman">' + escHtml(p.roman) + '</span>' +
-            '</div>' +
-            '<div class="pattern-banner-ko">' + escHtml(p.ko) + '</div>';
-          frag.appendChild(banner);
+          items.push({ type: 'banner', pattern: p });
           matched.forEach(s => {
-            frag.appendChild(buildSceneCard(s, c));
+            items.push({ type: 'scene', scene: s });
             shown++;
           });
         });
@@ -3290,7 +3408,7 @@
         if (!shown) {
           contentList.innerHTML = '<div class="empty-state">검색 조건에 맞는 대사가 없습니다.</div>';
         } else {
-          contentList.appendChild(frag);
+          startLazyRender(items, c, opts.minScenes);
         }
       } else if (nav.tab === 'episodes') {
         let matched = [];
@@ -3351,9 +3469,8 @@
         if (!matched.length) {
           contentList.innerHTML = '<div class="empty-state">조건에 맞는 장면이 없습니다.</div>';
         } else {
-          const frag = document.createDocumentFragment();
-          matched.forEach(s => frag.appendChild(buildSceneCard(s, c)));
-          contentList.appendChild(frag);
+          const items = matched.map(s => ({ type: 'scene', scene: s }));
+          startLazyRender(items, c, opts.minScenes);
         }
       } else if (nav.tab === 'review') {
         studyTitle.textContent = '복습함';
@@ -3391,9 +3508,8 @@
             : (nav.reviewMode === 'learned' ? '익힘 완료한 문장이 아직 없습니다.' : '모든 문장을 익혔습니다.');
           contentList.innerHTML = '<div class="empty-state">' + msg + '</div>';
         } else {
-          const frag = document.createDocumentFragment();
-          matched.forEach(s => frag.appendChild(buildSceneCard(s, c)));
-          contentList.appendChild(frag);
+          const items = matched.map(s => ({ type: 'scene', scene: s }));
+          startLazyRender(items, c, opts.minScenes);
         }
       } else if (nav.tab === 'videos') {
         const partCount = d.episodes.reduce((a, e) => a + e.parts.length, 0);
@@ -3428,6 +3544,10 @@
           frag.appendChild(box);
         });
         contentList.appendChild(frag);
+      }
+
+      if (typeof opts.preserveScrollY === 'number') {
+        window.scrollTo(0, opts.preserveScrollY);
       }
     }
 
@@ -3564,7 +3684,34 @@
       reader.onload = () => {
         try {
           const parsed = JSON.parse(String(reader.result || ''));
-          if (!parsed || typeof parsed !== 'object' || !parsed.dramas) throw new Error('Invalid format');
+          if (!parsed || typeof parsed !== 'object' || !parsed.dramas || typeof parsed.dramas !== 'object' || Array.isArray(parsed.dramas)) {
+            throw new Error('Invalid format');
+          }
+          const dramaEntries = Object.values(parsed.dramas);
+          for (const d of dramaEntries) {
+            if (!d || typeof d !== 'object' || !Array.isArray(d.learned) || !Array.isArray(d.bookmarks)) {
+              throw new Error('Invalid format');
+            }
+          }
+          const countRecords = dramasObj => {
+            let learned = 0;
+            let bookmarks = 0;
+            Object.values(dramasObj || {}).forEach(d => {
+              if (d && typeof d === 'object') {
+                if (Array.isArray(d.learned)) learned += d.learned.length;
+                if (Array.isArray(d.bookmarks)) bookmarks += d.bookmarks.length;
+              }
+            });
+            return { learned, bookmarks };
+          };
+          const curCount = countRecords(globalState.dramas);
+          const newCount = countRecords(parsed.dramas);
+          const ok = confirm(
+            '현재 학습 기록을 백업 파일로 덮어쓸까요?\n\n' +
+            '현재 기록: 익힘 ' + curCount.learned + '개 · 북마크 ' + curCount.bookmarks + '개\n' +
+            '백업 파일: 익힘 ' + newCount.learned + '개 · 북마크 ' + newCount.bookmarks + '개'
+          );
+          if (!ok) return;
           globalState = {
             prefs: { ...defaultGlobalState.prefs, ...(parsed.prefs || {}) },
             dramas: parsed.dramas
@@ -3575,9 +3722,10 @@
           if (nav.view === 'dramaHome') renderDramaHome();
           else if (nav.view === 'study') renderStudy();
         } catch (err) {
-          alert('올바른 백업 JSON 파일이 아닙니다.');
+          alert('올바른 백업 파일이 아닙니다.');
+        } finally {
+          backupFileInput.value = '';
         }
-        backupFileInput.value = '';
       };
       reader.readAsText(file);
     });
@@ -3598,6 +3746,7 @@
       navigateTo({ view: 'study', dramaId: currentDrama.id, tab: 'patterns', patternId: target.p, pairId: 'ALL', workId: 'ALL' }, true);
       const lbl = 'EP.' + target.ep + ' (' + target.part + '/' + getPartCountForEp(target.ep) + ') · ' + fmtTime(target.sec) + ' · ' + target.spk;
       playVideoAt(target.vid, target.sec, target.id, lbl);
+      setTimeout(() => ensureSceneRenderedAndScroll(target.id), 120);
     });
 
     $('btnHomeReview').addEventListener('click', () => {
@@ -3634,8 +3783,16 @@
       renderPatternDrawer();
     });
 
-    searchInput.addEventListener('input', () => renderStudy());
+    let searchDebounceTimer = null;
+    searchInput.addEventListener('input', () => {
+      btnSearchClear.classList.toggle('visible', searchInput.value.length > 0);
+      clearTimeout(searchDebounceTimer);
+      searchDebounceTimer = setTimeout(() => {
+        renderStudy();
+      }, 200);
+    });
     btnSearchClear.addEventListener('click', () => {
+      clearTimeout(searchDebounceTimer);
       searchInput.value = '';
       searchInput.focus();
       renderStudy();
@@ -3827,8 +3984,7 @@
               if (sc) {
                 setTimeout(() => {
                   playVideoAt(sc.vid, sc.sec, sc.id, 'EP.' + sc.ep + (sc.part ? ' [' + sc.part + ']' : '') + ' · ' + sc.spk);
-                  const el = document.querySelector('.scene-card[data-scene-id="' + sc.id + '"]');
-                  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                  ensureSceneRenderedAndScroll(sc.id);
                 }, 220);
               }
             } catch (e) {}
