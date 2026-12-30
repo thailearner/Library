@@ -2,7 +2,7 @@
   "id": "./index.html",
   "name": "Library · 시청각자료실",
   "short_name": "Library",
-  "description": "태국 드라마 패턴 학습 통합 PWA 아카이브 (The Loyal Pin · Whale Store xoxo · Pluto · Us)",
+  "description": "태국 드라마 14편 패턴 학습 통합 PWA 아카이브",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
